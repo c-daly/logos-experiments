@@ -1,0 +1,6 @@
+[project]
+name = "selective-retention-20261231"
+version = "0.1.0"
+description = "Replay selective retention of two sensor streams"
+requires-python = ">=3.12,<3.13"
+dependencies = []

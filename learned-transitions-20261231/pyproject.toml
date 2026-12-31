@@ -1,0 +1,14 @@
+[project]
+name = "learned-transitions-20261231"
+version = "0.1.0"
+description = "Replay predictions from learned state transitions"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==1.26.4", "torch==2.8.0"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
