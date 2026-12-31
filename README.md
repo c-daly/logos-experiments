@@ -46,4 +46,44 @@ logos-experiments/
 
 | Experiment | Question | Status |
 |---|---|---|
+| [Selective retention](selective-retention-20261231/README.md) | Which peripheral observations survive a four-slot limit? | The filter lost the first of two interruptions. |
+| [Trained attention](trained-attention-20261231/README.md) | Can practice improve which body gets a read? | Longer practice tied a range-change rule. |
+| [Learned transitions](learned-transitions-20261231/README.md) | Can a predictably wrong source help forecast the next state? | Yes for the binary trials. The starting state remained a challenge. |
+| [Contextual transitions](contextual-transitions-20261231/README.md) | Can a reader revise one interpretation while keeping another? | The trained reader adapted sooner. Filtering by state led later. |
+| [Source recognition](source-recognition-20261231/README.md) | Can a reader link range scans to silhouettes? | Learned calibration tied known geometry. |
 | `naming-driven-typing/` | Does a catalog-aware LLM naming pass beat the embedding wall for emergent typing? | Planned — spec at vault `10-projects/LOGOS/sophia/plans/naming-driven-typing/`, epic c-daly/logos#553 |
+
+## Replay the Sophia studies
+
+The five synthetic studies above came from [workspace PR #27](https://github.com/c-daly/logos-workspace/pull/27).
+Their original protocol, training and capture revisions refer to that repository.
+The nine recorded runs include the failures and controls. Each study has its
+own Python 3.12 environment. The following checks use saved observations and
+need no live services. Run from the repository root with Bash and uv.
+
+```bash
+set -eu
+export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2
+for study in selective-retention trained-attention learned-transitions contextual-transitions source-recognition; do
+  (
+    cd "$study-20261231"
+    uv sync --locked
+    if [ "$study" = contextual-transitions ]; then
+      export PYTHONPATH="$PWD/../learned-transitions-20261231"
+    fi
+    for run in run-*; do
+      (cd "$run" && sha256sum -c SHA256SUMS)
+    done
+    .venv/bin/python -B -m unittest discover
+  )
+done
+```
+
+Open each `report.html` locally to inspect individual decisions. To run
+the commands in a study's README, activate its environment with
+`source .venv/bin/activate`. The contextual study uses models and helpers
+from the learned transitions directory. Fresh attention runs also use
+the retention probes. For new native observations, install the specified
+Sophia checkout into that study's environment with
+`uv pip install -e "$SOPHIA_SRC" pytest` and follow its capture instructions.
+Keep new output separate from the recorded runs.

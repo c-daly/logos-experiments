@@ -138,6 +138,10 @@ credit and a recent-success table on the same feedback.
 
 ## Evidence and reproduction
 
+The original study revisions are in [workspace PR #27](https://github.com/c-daly/logos-workspace/pull/27/commits).
+Use the [local replay environment](../README.md#replay-the-sophia-studies)
+for the saved runs. Fresh sensor or memory capture requires Sophia.
+
 | Run | Frozen protocol revision | Measured runner revision | Evidence |
 | --- | --- | --- | --- |
 | 01 | `52a8b5570ad04976d5a04d50d7a073a16105a5ae` | `c259648a4cd566d5ebcfe07d3161f4a21410726a` | [Summary](run-01/summary.json) · [Manifest](run-01/SHA256SUMS) |

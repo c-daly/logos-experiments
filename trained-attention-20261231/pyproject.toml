@@ -1,0 +1,6 @@
+[project]
+name = "trained-attention-20261231"
+version = "0.1.0"
+description = "Replay attention decisions under a one-read budget"
+requires-python = ">=3.12,<3.13"
+dependencies = []

@@ -136,6 +136,10 @@ research harness. No production Sophia or Cliste policy changed.
 
 ## Reproduce
 
+The original study revisions are in [workspace PR #27](https://github.com/c-daly/logos-workspace/pull/27/commits).
+Use the [local replay environment](../README.md#replay-the-sophia-studies)
+for the saved runs. The comparison also reads the sibling transition study.
+
 For run 01 the [plan](protocol.md) was committed at
 `52ba1a658d28840467459546ff2076fd7e2b3157`, training at
 `7254ef4257e5f7f7e38f2e95368e8f66d6b6182b` and evaluation at

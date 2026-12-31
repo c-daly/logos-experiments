@@ -10,11 +10,6 @@ from pathlib import Path
 from uuid import uuid4
 
 import torch
-from sophia.cognition.continuing_memory import ContinuingMemory
-from sophia.cognition.experience import Experience, ExperienceKind, WIDTH
-from sophia.cognition.experience_content import content_cue
-from sophia.cognition.experience_service import ExperienceService
-from tests.unit.cognition.test_continuing_memory import JournalDouble
 
 from policies import Policy, histories
 from trial import Row, check, lines, readers
@@ -58,6 +53,13 @@ def memories(events: list[Row]) -> list[list[int]]:
 
 
 async def through_memory(rows: list[list[int]]) -> list[Row]:
+    # Only a fresh capture needs Sophia. Recorded journals replay offline.
+    from sophia.cognition.continuing_memory import ContinuingMemory
+    from sophia.cognition.experience import Experience, ExperienceKind, WIDTH
+    from sophia.cognition.experience_content import content_cue
+    from sophia.cognition.experience_service import ExperienceService
+    from tests.unit.cognition.test_continuing_memory import JournalDouble
+
     journal = JournalDouble("transition")
     cue = content_cue({"scene": "observation"}, WIDTH)[None]
     owner = ExperienceService(ContinuingMemory(journal, "transition"))

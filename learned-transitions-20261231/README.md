@@ -159,6 +159,10 @@ table restricted to the last 24. Counts discard order.
 
 ## Sophia integration and reproducibility
 
+The original study revisions are in [workspace PR #27](https://github.com/c-daly/logos-workspace/pull/27/commits).
+Use the [local replay environment](../README.md#replay-the-sophia-studies)
+for the saved runs. Fresh sensor or memory capture requires Sophia.
+
 Training and the large statistical test used generated tensors outside
 production Sophia. [native.py](native.py) separately admitted two readings
 and one linked later observation per transition through Sophia's

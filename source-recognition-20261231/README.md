@@ -103,6 +103,10 @@ pairings, generalize to unconstrained scenes or distinguish identical copies.
 
 ## Reproduce
 
+The original study revisions are in [workspace PR #27](https://github.com/c-daly/logos-workspace/pull/27/commits).
+Use the [local replay environment](../README.md#replay-the-sophia-studies)
+for the saved runs. Fresh sensor or memory capture requires Sophia.
+
 The [protocol](protocol.md) was frozen at `ab35dbb`. Capture used
 `d6e408a`. The [observations](run-01/observations.jsonl) and reader
 were recorded at `b69c0ba`. See the [versions](run-01/versions.json)

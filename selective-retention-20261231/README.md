@@ -166,6 +166,10 @@ network or conversation latency.
 
 ## Reproduce
 
+The original study revisions are in [workspace PR #27](https://github.com/c-daly/logos-workspace/pull/27/commits).
+Use the [local replay environment](../README.md#replay-the-sophia-studies)
+for the saved runs. Fresh sensor or memory capture requires Sophia.
+
 From this directory, use Python 3.12.14 and PyTorch 2.8.0+cpu. To verify
 the recorded decisions only, Python's standard library suffices.
 

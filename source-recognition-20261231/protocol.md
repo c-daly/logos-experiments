@@ -1,7 +1,7 @@
 # Can two observations identify a previously unseen profile?
 
 Multi-source recognition experiment for [workspace #16](https://github.com/c-daly/logos-workspace/issues/16).
-Freeze before generating observations. The earlier [body memory study](../body-memories-20261231/README.md)
+Freeze before generating observations. The earlier [body memory study](https://github.com/c-daly/logos-workspace/blob/779e3114dbf44a8cab7872d7ef390faca198e8a0/experiments/body-memories-20261231/README.md)
 demonstrated simultaneous recall. This test asks which, if any, of four
 camera observations corresponds to a separate range scan. No motion,
 production changes or physical sensing.
