@@ -1,0 +1,181 @@
+{
+  "prompts": [
+    [
+      "night2",
+      "What did Pip and Sol predict on night two and what happened to the bell?",
+      [
+        18,
+        59
+      ]
+    ],
+    [
+      "second",
+      "What did we actually hear on the second evening at Copper Cove?",
+      [
+        18,
+        59
+      ]
+    ],
+    [
+      "broadcast",
+      "On night two, what was the forecast and what was the observation?",
+      [
+        18,
+        59
+      ]
+    ],
+    [
+      "night1",
+      "Did the bell ring on night one?",
+      [
+        17
+      ]
+    ],
+    [
+      "night3",
+      "What happened on night three at the tower?",
+      [
+        18
+      ]
+    ],
+    [
+      "night4",
+      "Was the bell audible on night four?",
+      [
+        18,
+        21
+      ]
+    ],
+    [
+      "night8",
+      "What did Kit find on the tape for night eight?",
+      [
+        51
+      ]
+    ],
+    [
+      "clock",
+      "Why did we change our minds about Sol after Kit checked the station clock?",
+      [
+        51
+      ]
+    ],
+    [
+      "unknown",
+      "What was the bell doing on night thirty?",
+      []
+    ],
+    [
+      "color",
+      "Which colors did we use at Copper Cove?",
+      null
+    ],
+    [
+      "signal",
+      "What else could serve as a signal like the bell?",
+      null
+    ],
+    [
+      "beverage",
+      "What beverage did we make together?",
+      null
+    ],
+    [
+      "person",
+      "Who else did we meet besides Mara?",
+      null
+    ],
+    [
+      "pathway",
+      "What pathway did we build?",
+      null
+    ],
+    [
+      "unseen",
+      "What did the lunar geologist say about basalt?",
+      []
+    ]
+  ],
+  "peer_sets": {
+    "simple color words": [
+      "red",
+      "green",
+      "blue",
+      "yellow"
+    ],
+    "named island characters": [
+      "jo",
+      "sol",
+      "mara",
+      "pip",
+      "kit",
+      "lin"
+    ],
+    "time units": [
+      "day",
+      "hour",
+      "minute",
+      "month"
+    ],
+    "boats and ships": [
+      "boat",
+      "second boat",
+      "ship",
+      "ferry"
+    ],
+    "speaking or visual signals": [
+      "bell",
+      "flag",
+      "flash",
+      "sign"
+    ],
+    "places to dock": [
+      "port",
+      "harbor",
+      "another port"
+    ],
+    "kin": [
+      "mother",
+      "grandmother",
+      "sister"
+    ],
+    "weather phenomena": [
+      "wind",
+      "rain",
+      "cloud",
+      "thick fog"
+    ],
+    "food ingredients": [
+      "flour",
+      "fruit",
+      "sourdough starter"
+    ],
+    "animal kinds": [
+      "fish",
+      "ant",
+      "heron"
+    ]
+  },
+  "evidence_checks": [
+    [
+      "bell",
+      "RINGS_AT"
+    ],
+    [
+      "bell",
+      "SILENT_AT"
+    ],
+    [
+      "bell",
+      "IS_A"
+    ],
+    [
+      "red",
+      "IS_A"
+    ],
+    [
+      "bell",
+      "NO_SUCH_RELATION"
+    ]
+  ]
+}

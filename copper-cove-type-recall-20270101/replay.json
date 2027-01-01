@@ -1,0 +1,8830 @@
+{
+ "original": {
+  "speech": {
+   "night2": {
+    "all_count": 159,
+    "maintenance_hits": 0,
+    "overall_order": "73a06aec3447eadcfbae746185f1d87c2be401d7fdfc5fa1bd6108e2979ab2ee",
+    "conversation_order": "73a06aec3447eadcfbae746185f1d87c2be401d7fdfc5fa1bd6108e2979ab2ee",
+    "quotes": [
+     [
+      "assistant",
+      21
+     ],
+     [
+      "user",
+      17
+     ],
+     [
+      "assistant",
+      18
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 18,
+     "59": 13
+    }
+   },
+   "second": {
+    "all_count": 154,
+    "maintenance_hits": 0,
+    "overall_order": "56fe9e0ffc5a51b6555d2229b4122da26360e344955dfd58022a7c328bb04db9",
+    "conversation_order": "56fe9e0ffc5a51b6555d2229b4122da26360e344955dfd58022a7c328bb04db9",
+    "quotes": [
+     [
+      "user",
+      61
+     ],
+     [
+      "user",
+      2
+     ],
+     [
+      "user",
+      80
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 138,
+     "59": 66
+    }
+   },
+   "broadcast": {
+    "all_count": 158,
+    "maintenance_hits": 0,
+    "overall_order": "d38074c03bbc90e463b6209178802fa982a20e141a8f8e7a470de584eb2f5a5e",
+    "conversation_order": "d38074c03bbc90e463b6209178802fa982a20e141a8f8e7a470de584eb2f5a5e",
+    "quotes": [
+     [
+      "user",
+      50
+     ],
+     [
+      "assistant",
+      51
+     ],
+     [
+      "assistant",
+      58
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 45,
+     "59": 48
+    }
+   },
+   "night1": {
+    "all_count": 156,
+    "maintenance_hits": 0,
+    "overall_order": "8d1d016d404f57a92eaef82640f73bac0173c4e7eec0b4655542c173890ca349",
+    "conversation_order": "8d1d016d404f57a92eaef82640f73bac0173c4e7eec0b4655542c173890ca349",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      17
+     ],
+     [
+      "user",
+      70
+     ]
+    ],
+    "direct": true,
+    "target_ranks": {
+     "17": 2
+    }
+   },
+   "night3": {
+    "all_count": 153,
+    "maintenance_hits": 0,
+    "overall_order": "98b439859eecf8ef24e277411e4bf1ce2f27033b0c0cc12ef826f15cd4eb51f9",
+    "conversation_order": "98b439859eecf8ef24e277411e4bf1ce2f27033b0c0cc12ef826f15cd4eb51f9",
+    "quotes": [
+     [
+      "assistant",
+      18
+     ],
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      48
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 4
+    }
+   },
+   "night4": {
+    "all_count": 154,
+    "maintenance_hits": 0,
+    "overall_order": "27353cea8a90006998e3138b1c4b9b4b1dae3c21ed307cb59f9e719ae09c0301",
+    "conversation_order": "27353cea8a90006998e3138b1c4b9b4b1dae3c21ed307cb59f9e719ae09c0301",
+    "quotes": [
+     [
+      "assistant",
+      21
+     ],
+     [
+      "user",
+      70
+     ],
+     [
+      "assistant",
+      3
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 25,
+     "21": 40
+    }
+   },
+   "night8": {
+    "all_count": 156,
+    "maintenance_hits": 0,
+    "overall_order": "59171e0d15e3836707fdf565e3a58147244216b18b1c035bdb89ec0cefdf12aa",
+    "conversation_order": "59171e0d15e3836707fdf565e3a58147244216b18b1c035bdb89ec0cefdf12aa",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      48
+     ],
+     [
+      "assistant",
+      51
+     ]
+    ],
+    "direct": true,
+    "target_ranks": {
+     "51": 1
+    }
+   },
+   "clock": {
+    "all_count": 155,
+    "maintenance_hits": 0,
+    "overall_order": "0d84370d5611b63fd5b20763884559c994c5f6dd811d163036262235943fbd9c",
+    "conversation_order": "0d84370d5611b63fd5b20763884559c994c5f6dd811d163036262235943fbd9c",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      53
+     ],
+     [
+      "assistant",
+      51
+     ]
+    ],
+    "direct": true,
+    "target_ranks": {
+     "51": 1
+    }
+   },
+   "unknown": {
+    "all_count": 153,
+    "maintenance_hits": 0,
+    "overall_order": "86361e6174efbafec6930c0985c6c5bb1e879fb8c47d5289ec7355f8356d4f21",
+    "conversation_order": "86361e6174efbafec6930c0985c6c5bb1e879fb8c47d5289ec7355f8356d4f21",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      5
+     ],
+     [
+      "assistant",
+      21
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "color": {
+    "all_count": 92,
+    "maintenance_hits": 0,
+    "overall_order": "160a13a9d7b010f5c646fd393144260b8f4c54298c567a451e1b3712ce482f32",
+    "conversation_order": "160a13a9d7b010f5c646fd393144260b8f4c54298c567a451e1b3712ce482f32",
+    "quotes": [
+     [
+      "assistant",
+      80
+     ],
+     [
+      "user",
+      2
+     ],
+     [
+      "assistant",
+      40
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "signal": {
+    "all_count": 157,
+    "maintenance_hits": 0,
+    "overall_order": "964d9794a0265834604d021080bef645aa694bacfabe7000532081e2e4c351c0",
+    "conversation_order": "964d9794a0265834604d021080bef645aa694bacfabe7000532081e2e4c351c0",
+    "quotes": [
+     [
+      "assistant",
+      9
+     ],
+     [
+      "assistant",
+      60
+     ],
+     [
+      "assistant",
+      5
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "beverage": {
+    "all_count": 82,
+    "maintenance_hits": 0,
+    "overall_order": "b5f6066492e7e3eac46a71a3be30ad2e0cebc1aa852e7f8d0d3f2e10435e0b18",
+    "conversation_order": "b5f6066492e7e3eac46a71a3be30ad2e0cebc1aa852e7f8d0d3f2e10435e0b18",
+    "quotes": [
+     [
+      "assistant",
+      73
+     ],
+     [
+      "user",
+      74
+     ],
+     [
+      "user",
+      51
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "person": {
+    "all_count": 87,
+    "maintenance_hits": 0,
+    "overall_order": "a0fd736c282a75f22bc0241683bb00a52ad992128595bf0c5aa4b54e1440710b",
+    "conversation_order": "a0fd736c282a75f22bc0241683bb00a52ad992128595bf0c5aa4b54e1440710b",
+    "quotes": [
+     [
+      "user",
+      11
+     ],
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      3
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "pathway": {
+    "all_count": 78,
+    "maintenance_hits": 0,
+    "overall_order": "d8e8920b35e3b833dc8a969c485be264537ea722f75671fe77b99a010b14c1b6",
+    "conversation_order": "d8e8920b35e3b833dc8a969c485be264537ea722f75671fe77b99a010b14c1b6",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      67
+     ],
+     [
+      "user",
+      61
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "unseen": {
+    "all_count": 152,
+    "maintenance_hits": 0,
+    "overall_order": "d47fe98ad7356956640e31581f7c58f2a4b557638c0c22e970f1a2048290d1eb",
+    "conversation_order": "d47fe98ad7356956640e31581f7c58f2a4b557638c0c22e970f1a2048290d1eb",
+    "quotes": [
+     [
+      "user",
+      63
+     ],
+     [
+      "user",
+      60
+     ],
+     [
+      "assistant",
+      7
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "exact18": {
+    "all_count": 160,
+    "maintenance_hits": 0,
+    "overall_order": "0a0b3d71b4489ea034b21af720d06ffdaef286e7c5d6ca623a3b42ec8a17606e",
+    "conversation_order": "0a0b3d71b4489ea034b21af720d06ffdaef286e7c5d6ca623a3b42ec8a17606e",
+    "quotes": [
+     [
+      "user",
+      18
+     ],
+     [
+      "user",
+      59
+     ],
+     [
+      "assistant",
+      24
+     ]
+    ],
+    "direct": true,
+    "target_ranks": {
+     "18": 1
+    }
+   },
+   "original58": {
+    "all_count": 114,
+    "maintenance_hits": 0,
+    "overall_order": "61f628f8b3372cf62fc9ba93c71f6774945520ce70c1ea5a86b468d74cc11988",
+    "conversation_order": "61f628f8b3372cf62fc9ba93c71f6774945520ce70c1ea5a86b468d74cc11988",
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      17
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 92
+    }
+   }
+  },
+  "bindings": {
+   "00fd28f7-796d-4afd-bfc0-fb429d11f666": {
+    "name": "kitchen table",
+    "outer": [
+     582
+    ],
+    "eligible": [
+     582
+    ]
+   },
+   "028253d8-a9a6-4aa4-b88d-2ec301404ca4": {
+    "name": "sol",
+    "outer": [
+     240,
+     247,
+     257,
+     266,
+     276,
+     281,
+     290,
+     296,
+     302,
+     309,
+     317,
+     325,
+     334,
+     340,
+     346,
+     355,
+     362,
+     702,
+     710,
+     717,
+     723,
+     728,
+     731,
+     734,
+     737,
+     776
+    ],
+    "eligible": [
+     240,
+     247,
+     257,
+     266,
+     276,
+     281,
+     290,
+     296,
+     302,
+     309,
+     317,
+     325,
+     334,
+     340,
+     346,
+     355,
+     362,
+     702,
+     710,
+     717,
+     723,
+     728,
+     731,
+     734,
+     737,
+     776
+    ]
+   },
+   "03969c8d-588d-4884-8322-999810359b75": {
+    "name": "infinitely many room",
+    "outer": [
+     590
+    ],
+    "eligible": [
+     590
+    ]
+   },
+   "043e39ad-c316-4718-a7b7-c7a5ec3e6324": {
+    "name": "embroidery",
+    "outer": [
+     497,
+     566
+    ],
+    "eligible": [
+     497,
+     566
+    ]
+   },
+   "048b09aa-357d-4aeb-a7cf-a2ee52fed1bf": {
+    "name": "safety",
+    "outer": [
+     466,
+     489,
+     504,
+     538
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     538
+    ]
+   },
+   "04f4b7ef-d7ca-4a25-873c-eea54235ba5b": {
+    "name": "traveler",
+    "outer": [
+     456,
+     466,
+     474,
+     638,
+     652
+    ],
+    "eligible": [
+     456,
+     466,
+     474,
+     638,
+     652
+    ]
+   },
+   "051578d1-c1be-4b2a-82fe-0f408a3b02b2": {
+    "name": "community",
+    "outer": [
+     803,
+     809,
+     821
+    ],
+    "eligible": [
+     803,
+     809,
+     821
+    ]
+   },
+   "064d1ac6-5f9f-455c-95b8-c4483618c4a2": {
+    "name": "celebration",
+    "outer": [
+     466,
+     474,
+     489,
+     504,
+     538
+    ],
+    "eligible": [
+     466,
+     474,
+     489,
+     504,
+     538
+    ]
+   },
+   "068b5a76-4de4-41a4-935e-1244ef435ae0": {
+    "name": "evening",
+    "outer": [
+     773
+    ],
+    "eligible": [
+     773
+    ]
+   },
+   "0717429a-85d4-4e0c-b2b8-fd1c09b9619e": {
+    "name": "observation",
+    "outer": [
+     773,
+     779
+    ],
+    "eligible": [
+     773,
+     779
+    ]
+   },
+   "07a74fea-e414-4b9f-b2de-e11f7d6f9766": {
+    "name": "mara tower",
+    "outer": [
+     137
+    ],
+    "eligible": [
+     137
+    ]
+   },
+   "09a943c1-9676-44f4-9ba6-152f4a6551a0": {
+    "name": "bell",
+    "outer": [
+     48,
+     57,
+     77,
+     84,
+     87,
+     240,
+     247,
+     266,
+     276,
+     290,
+     302,
+     309,
+     317,
+     334,
+     399,
+     408,
+     414,
+     419,
+     428,
+     445,
+     566,
+     702,
+     710,
+     723,
+     749,
+     842,
+     845,
+     848,
+     851
+    ],
+    "eligible": [
+     48,
+     57,
+     77,
+     84,
+     87,
+     240,
+     247,
+     266,
+     276,
+     290,
+     302,
+     309,
+     317,
+     334,
+     399,
+     408,
+     414,
+     419,
+     428,
+     445,
+     566,
+     702,
+     710,
+     723,
+     749,
+     842,
+     845,
+     848,
+     851
+    ]
+   },
+   "0a345351-e7b4-48a7-849c-63d53dbbad54": {
+    "name": "month",
+    "outer": [
+     818
+    ],
+    "eligible": [
+     818
+    ]
+   },
+   "0b248ba6-e23d-42d5-9c59-dbc30f372225": {
+    "name": "spare bed",
+    "outer": [
+     590
+    ],
+    "eligible": [
+     590
+    ]
+   },
+   "0b2669cf-79fc-4829-8284-2587d2d36952": {
+    "name": "station",
+    "outer": [
+     230
+    ],
+    "eligible": [
+     230
+    ]
+   },
+   "0b593969-954e-4ad5-bf14-b7444d540714": {
+    "name": "ground",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "0e114292-efbc-4ece-b2a0-8ee5b88e563c": {
+    "name": "ambient sound",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "0e88e3c3-250a-48d9-aef4-40a4fb51d256": {
+    "name": "jo",
+    "outer": [
+     872,
+     875,
+     878,
+     881,
+     884,
+     890,
+     893,
+     899
+    ],
+    "eligible": [
+     872,
+     875,
+     878,
+     881,
+     884,
+     890,
+     893,
+     899
+    ]
+   },
+   "0ea3df1a-f221-4b25-b222-13e4a4e4a389": {
+    "name": "dot",
+    "outer": [
+     497
+    ],
+    "eligible": [
+     497
+    ]
+   },
+   "0edd32a7-1c2e-496e-acd6-4f2c62daf86f": {
+    "name": "red",
+    "outer": [
+     466,
+     489,
+     504,
+     516,
+     538
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     516,
+     538
+    ]
+   },
+   "1082c23e-b248-4967-b8bb-a4ca02a58424": {
+    "name": "team",
+    "outer": [
+     375
+    ],
+    "eligible": [
+     375
+    ]
+   },
+   "127d3c48-cd3b-4b8f-a6d5-b5ede0ed3a62": {
+    "name": "understand i",
+    "outer": [
+     527
+    ],
+    "eligible": [
+     527
+    ]
+   },
+   "131e5417-07d1-4d79-af50-df90fee83023": {
+    "name": "rain",
+    "outer": [
+     355,
+     362,
+     384,
+     392
+    ],
+    "eligible": [
+     355,
+     362,
+     384,
+     392
+    ]
+   },
+   "13ae17b4-704b-404b-9daa-7db12aeea342": {
+    "name": "bowl of water",
+    "outer": [
+     414,
+     419
+    ],
+    "eligible": [
+     414,
+     419
+    ]
+   },
+   "1413601d-9630-4de7-ab3c-caebea56c41d": {
+    "name": "tap",
+    "outer": [
+     896,
+     899
+    ],
+    "eligible": [
+     896,
+     899
+    ]
+   },
+   "14d68cd6-d7cf-472b-92a7-3b927c14ebfc": {
+    "name": "silence",
+    "outer": [
+     317,
+     346,
+     546,
+     558,
+     710,
+     770,
+     773,
+     779
+    ],
+    "eligible": [
+     317,
+     346,
+     546,
+     558,
+     710,
+     770,
+     773,
+     779
+    ]
+   },
+   "1535c08c-538e-4200-a55a-2df85d276d90": {
+    "name": "connection",
+    "outer": [
+     710
+    ],
+    "eligible": [
+     710
+    ]
+   },
+   "15594881-d577-46ea-a9e5-ea790e20b128": {
+    "name": "infinite hotel",
+    "outer": [
+     615
+    ],
+    "eligible": [
+     615
+    ]
+   },
+   "1586adc3-a4ea-4b55-8f77-65e10e6bfcc0": {
+    "name": "grandmother",
+    "outer": [
+     582
+    ],
+    "eligible": [
+     582
+    ]
+   },
+   "15fab88c-2a4b-4ace-a846-1a7c98f88dcf": {
+    "name": "tomorrow",
+    "outer": [
+     346
+    ],
+    "eligible": [
+     346
+    ]
+   },
+   "17ecb90a-b922-4731-af89-c9198409d01b": {
+    "name": "crew",
+    "outer": [
+     375
+    ],
+    "eligible": [
+     375
+    ]
+   },
+   "1932e25b-4e8a-4f76-a86b-08606ae399da": {
+    "name": "kit",
+    "outer": [
+     670,
+     678,
+     686,
+     694,
+     728,
+     740,
+     743,
+     770,
+     773,
+     776
+    ],
+    "eligible": [
+     670,
+     678,
+     686,
+     694,
+     728,
+     740,
+     743,
+     770,
+     773,
+     776
+    ]
+   },
+   "1a08e7ef-2ade-4b66-98ca-e6e3e416f955": {
+    "name": "collaboration",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "1a65969c-f49e-4572-9fe3-02c0497049e6": {
+    "name": "explanation",
+    "outer": [
+     702
+    ],
+    "eligible": [
+     702
+    ]
+   },
+   "1b44818b-73db-475c-8520-0f1563faa23d": {
+    "name": "school",
+    "outer": [
+     48,
+     57,
+     77,
+     761,
+     806
+    ],
+    "eligible": [
+     48,
+     57,
+     77,
+     761,
+     806
+    ]
+   },
+   "1c8c66b1-2c3b-45d3-9305-0c0f41c641da": {
+    "name": "village postmaster",
+    "outer": [
+     481
+    ],
+    "eligible": [
+     481
+    ]
+   },
+   "1d64b66d-36f9-4562-8e73-6885ad219e6e": {
+    "name": "mara",
+    "outer": [
+     39,
+     84,
+     87,
+     95,
+     146,
+     355,
+     362,
+     670,
+     678,
+     686,
+     694,
+     812
+    ],
+    "eligible": [
+     39,
+     84,
+     87,
+     95,
+     146,
+     355,
+     362,
+     670,
+     678,
+     686,
+     694,
+     812
+    ]
+   },
+   "1df25c38-6a25-46a0-b799-d06885b58c5a": {
+    "name": "sleeper",
+    "outer": [
+     606,
+     615
+    ],
+    "eligible": [
+     606,
+     615
+    ]
+   },
+   "1e44053d-17f3-4d25-94a5-683766ec196f": {
+    "name": "1",
+    "outer": [
+     851
+    ],
+    "eligible": [
+     851
+    ]
+   },
+   "1ef13d53-cf6e-4c5f-a9f6-7f565572a1da": {
+    "name": "yesterday bell",
+    "outer": [
+     740
+    ],
+    "eligible": [
+     740
+    ]
+   },
+   "1f6a53e4-8809-4fcf-a1ba-22b66ff4ad65": {
+    "name": "prize",
+    "outer": [
+     84
+    ],
+    "eligible": [
+     84
+    ]
+   },
+   "1fbc8aea-6bfe-4474-b63e-f465b2fddd4c": {
+    "name": "theoretical concept",
+    "outer": [
+     633
+    ],
+    "eligible": [
+     633
+    ]
+   },
+   "2011482f-87da-4adb-be4c-d39aff03b65d": {
+    "name": "60 time",
+    "outer": [
+     791
+    ],
+    "eligible": [
+     791
+    ]
+   },
+   "21717e52-c0a9-4bd7-906b-ce70bb53d0d4": {
+    "name": "day",
+    "outer": [
+     794
+    ],
+    "eligible": [
+     794
+    ]
+   },
+   "238e1262-a3d4-437d-be11-ce7489642d9f": {
+    "name": "campana",
+    "outer": [
+     746,
+     749,
+     752
+    ],
+    "eligible": [
+     746,
+     749,
+     752
+    ]
+   },
+   "23a9be70-76b7-4eba-92ff-69ed06473c4c": {
+    "name": "weight",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "24429ef8-e42e-4029-8ffa-3c552589270c": {
+    "name": "clock error",
+    "outer": [
+     731
+    ],
+    "eligible": [
+     731
+    ]
+   },
+   "256ac781-6dbf-425d-b3c0-d260b296e399": {
+    "name": "vibration",
+    "outer": [
+     399,
+     408,
+     435,
+     445
+    ],
+    "eligible": [
+     399,
+     408,
+     435,
+     445
+    ]
+   },
+   "260dd3d5-b72f-4bc9-adde-37aafc0ee30a": {
+    "name": "gangway",
+    "outer": [
+     827,
+     833,
+     845
+    ],
+    "eligible": [
+     827,
+     833,
+     845
+    ]
+   },
+   "268e717a-ac30-4b15-8b74-6f89dd43b90a": {
+    "name": "belonging",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "26b6f9f8-883e-4d66-8e6e-1cca6c1b4630": {
+    "name": "school bell",
+    "outer": [
+     818,
+     821
+    ],
+    "eligible": [
+     818,
+     821
+    ]
+   },
+   "27bc60d1-89df-4d28-b37a-fd2c2954c55d": {
+    "name": "museum label",
+    "outer": [
+     764
+    ],
+    "eligible": [
+     764
+    ]
+   },
+   "2a79ae7f-665b-4ee0-8454-a0d7662b4fea": {
+    "name": "original meaning",
+    "outer": [
+     527
+    ],
+    "eligible": [
+     527
+    ]
+   },
+   "2b158c37-04d5-4333-aa89-9ebd23862905": {
+    "name": "hospitality",
+    "outer": [
+     598
+    ],
+    "eligible": [
+     598
+    ]
+   },
+   "2bf7e10a-6a65-492c-844b-df7944e8c413": {
+    "name": "grater",
+    "outer": [
+     878,
+     881
+    ],
+    "eligible": [
+     878,
+     881
+    ]
+   },
+   "2ce9f2c0-8205-4578-8a4b-e58b1fc439ab": {
+    "name": "grandmother kitchen table",
+    "outer": [
+     574,
+     662
+    ],
+    "eligible": [
+     574,
+     662
+    ]
+   },
+   "2dfb6469-f97d-4055-9f54-f062775ec095": {
+    "name": "boat name",
+    "outer": [
+     764
+    ],
+    "eligible": [
+     764
+    ]
+   },
+   "2e61e3d4-90a1-450c-9099-e8fd280ab17a": {
+    "name": "flag",
+    "outer": [
+     456,
+     474,
+     566
+    ],
+    "eligible": [
+     456,
+     474,
+     566
+    ]
+   },
+   "2ea7a708-ffe0-44ed-a0ec-3c890befca20": {
+    "name": "conversation",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "2eb0ed46-68ad-4362-a5c2-a61a56f128f8": {
+    "name": "sourdough starter",
+    "outer": [
+     812,
+     815
+    ],
+    "eligible": [
+     812,
+     815
+    ]
+   },
+   "2ede2651-513f-47f2-81b3-8f4bfd8aca82": {
+    "name": "history",
+    "outer": [
+     821
+    ],
+    "eligible": [
+     821
+    ]
+   },
+   "2f6e2209-35d8-49fb-86bd-189b100dd997": {
+    "name": "different frequency",
+    "outer": [
+     222
+    ],
+    "eligible": [
+     222
+    ]
+   },
+   "31c65b35-a227-4c5a-8b08-151eb679a338": {
+    "name": "ringing of the bell",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "32757e93-c5a0-45e3-be8b-c02bbf66c00d": {
+    "name": "air",
+    "outer": [
+     408,
+     428,
+     435,
+     445,
+     466
+    ],
+    "eligible": [
+     408,
+     428,
+     435,
+     445,
+     466
+    ]
+   },
+   "32b88ecd-ee8b-4722-8a8c-492489ad1c38": {
+    "name": "lighthouse beam",
+    "outer": [
+     899
+    ],
+    "eligible": [
+     899
+    ]
+   },
+   "336fe531-5f74-4be0-9380-95fc0cc1e648": {
+    "name": "waves lapping at the shore",
+    "outer": [
+     797
+    ],
+    "eligible": [
+     797
+    ]
+   },
+   "35b86807-3c40-408e-ab54-2dd3318a4144": {
+    "name": "five-second gull call",
+    "outer": [
+     788
+    ],
+    "eligible": [
+     788
+    ]
+   },
+   "35eee89f-1874-44f0-8abe-5d1ca4843a9e": {
+    "name": "sound installation",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "36e53e39-b623-4a77-b35d-4a0043b47994": {
+    "name": "house",
+    "outer": [
+     806
+    ],
+    "eligible": [
+     806
+    ]
+   },
+   "370983ec-6a17-4182-a024-9e6c7e11a5bd": {
+    "name": "hotel",
+    "outer": [
+     590,
+     638,
+     652
+    ],
+    "eligible": [
+     590,
+     638,
+     652
+    ]
+   },
+   "381c2bf8-455a-4efb-9fe0-28ac6a869ef5": {
+    "name": "smoother performance",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "38395a36-60d9-4a24-ab07-c9fab73733ea": {
+    "name": "la campana de ayer",
+    "outer": [
+     743
+    ],
+    "eligible": [
+     743
+    ]
+   },
+   "3a2586d0-a374-45d7-b125-5f95a074d061": {
+    "name": "mirror",
+    "outer": [
+     546
+    ],
+    "eligible": [
+     546
+    ]
+   },
+   "3a3b1b89-cffc-4e1d-901a-78cdaf0be348": {
+    "name": "kitchen",
+    "outer": [
+     678
+    ],
+    "eligible": [
+     678
+    ]
+   },
+   "3c4502d9-4734-479b-b1c6-7dc8acdfbbce": {
+    "name": "copper cove",
+    "outer": [
+     26,
+     122,
+     749,
+     767,
+     797,
+     902,
+     905
+    ],
+    "eligible": [
+     26,
+     122,
+     749,
+     767,
+     797,
+     902,
+     905
+    ]
+   },
+   "3d51539d-1e0a-416e-bb63-d5539aea7928": {
+    "name": "juicer",
+    "outer": [
+     878,
+     881
+    ],
+    "eligible": [
+     878,
+     881
+    ]
+   },
+   "3d9963be-21af-4b6d-9f8e-4079dd63d65f": {
+    "name": "peacock tail",
+    "outer": [
+     222,
+     230
+    ],
+    "eligible": [
+     222,
+     230
+    ]
+   },
+   "3ee4b463-e74a-4066-99bb-929067b3142d": {
+    "name": "performance",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "4044841a-45c7-44cd-8845-9853529d75a8": {
+    "name": "heron",
+    "outer": [
+     137,
+     146,
+     746,
+     758
+    ],
+    "eligible": [
+     137,
+     146,
+     746,
+     758
+    ]
+   },
+   "40e03d6f-0c54-4433-9881-aa8a91cea8ff": {
+    "name": "lin",
+    "outer": [
+     872,
+     875,
+     878,
+     881,
+     884,
+     890,
+     893,
+     899
+    ],
+    "eligible": [
+     872,
+     875,
+     878,
+     881,
+     884,
+     890,
+     893,
+     899
+    ]
+   },
+   "410ee973-85fd-427a-a33c-a9723c4b0138": {
+    "name": "word 'now",
+    "outer": [
+     686
+    ],
+    "eligible": [
+     686
+    ]
+   },
+   "41987988-04c9-4ae5-a9b2-8271108e559e": {
+    "name": "one-twelfth of a second",
+    "outer": [
+     791
+    ],
+    "eligible": [
+     791
+    ]
+   },
+   "41b3bce0-202c-499b-a698-9e3adc49da0e": {
+    "name": "carpenter",
+    "outer": [
+     818,
+     821
+    ],
+    "eligible": [
+     818,
+     821
+    ]
+   },
+   "426d4564-ebb0-4bae-9979-7e2d36be46e3": {
+    "name": "night two",
+    "outer": [
+     247,
+     257,
+     266,
+     276
+    ],
+    "eligible": [
+     247,
+     257,
+     266,
+     276
+    ]
+   },
+   "43666d4f-c37d-45a2-984f-ce74db9b5917": {
+    "name": "listening station",
+    "outer": [
+     770,
+     773
+    ],
+    "eligible": [
+     770,
+     773
+    ]
+   },
+   "4435eca2-4eb2-438f-966d-d08382682e2a": {
+    "name": "wood",
+    "outer": [
+     428,
+     435
+    ],
+    "eligible": [
+     428,
+     435
+    ]
+   },
+   "47289312-1e25-4ec8-b3be-1b3ef79e56ea": {
+    "name": "map",
+    "outer": [
+     168
+    ],
+    "eligible": [
+     168
+    ]
+   },
+   "49619dd3-8364-4f72-afc9-d7a386710b17": {
+    "name": "present moment",
+    "outer": [
+     694
+    ],
+    "eligible": [
+     694
+    ]
+   },
+   "49bdeac8-7568-4a69-9ffc-b03ac5443652": {
+    "name": "star",
+    "outer": [
+     686,
+     694
+    ],
+    "eligible": [
+     686,
+     694
+    ]
+   },
+   "4a0dc769-abcb-4e1d-9532-8dde3f62446f": {
+    "name": "fish",
+    "outer": [
+     57,
+     755,
+     758
+    ],
+    "eligible": [
+     57,
+     755,
+     758
+    ]
+   },
+   "4a6e6002-a1c8-4838-857f-674e865c7472": {
+    "name": "ferry",
+    "outer": [
+     678,
+     812,
+     878
+    ],
+    "eligible": [
+     678,
+     812,
+     878
+    ]
+   },
+   "4af492b1-cfb5-49ab-abaf-942ee3674477": {
+    "name": "lack of communication",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "4b0d1fe5-76c8-4af1-a851-af576c5d92cd": {
+    "name": "repetition",
+    "outer": [
+     761
+    ],
+    "eligible": [
+     761
+    ]
+   },
+   "4b77cd03-d467-494e-a885-f4d48b3ea67b": {
+    "name": "group",
+    "outer": [
+     375
+    ],
+    "eligible": [
+     375
+    ]
+   },
+   "4c959b6e-83fd-49dc-b931-f7f42e3b1630": {
+    "name": "clear raincoat",
+    "outer": [
+     527
+    ],
+    "eligible": [
+     527
+    ]
+   },
+   "4d52b9b2-8458-48f7-92b2-85267c4b798f": {
+    "name": "evidence",
+    "outer": [
+     702
+    ],
+    "eligible": [
+     702
+    ]
+   },
+   "4d6fe603-5a9d-4b3e-8958-cab05df28ee2": {
+    "name": "wooden pole",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "4e7b9825-08b0-4ae7-92fc-01e7f2e1db61": {
+    "name": "table",
+    "outer": [
+     428,
+     445
+    ],
+    "eligible": [
+     428,
+     445
+    ]
+   },
+   "4e87b9bb-4bc3-4b9d-a1ca-abff29d4812f": {
+    "name": "danger",
+    "outer": [
+     466,
+     489,
+     504,
+     538
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     538
+    ]
+   },
+   "4ec6a2d2-f698-4f4a-b668-f57c9b44f63b": {
+    "name": "hand",
+    "outer": [
+     408,
+     435
+    ],
+    "eligible": [
+     408,
+     435
+    ]
+   },
+   "4ef2b5c2-b4f3-4fd1-8ffe-8a466df3ce35": {
+    "name": "night",
+    "outer": [
+     247,
+     686
+    ],
+    "eligible": [
+     247,
+     686
+    ]
+   },
+   "4f431971-59eb-42b7-ac03-9fb686852c99": {
+    "name": "lighthouse keeper",
+    "outer": [
+     26,
+     95,
+     146
+    ],
+    "eligible": [
+     26,
+     95,
+     146
+    ]
+   },
+   "4fa018e1-b620-4315-9046-eb207e800638": {
+    "name": "sea",
+    "outer": [
+     384,
+     392,
+     758
+    ],
+    "eligible": [
+     384,
+     392,
+     758
+    ]
+   },
+   "4fdb22ac-73b1-4fbe-ad17-b76c156a1ddf": {
+    "name": "access",
+    "outer": [
+     652
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "50957dbe-6a2f-4333-84e3-6dc89039d562": {
+    "name": "un reloj lento",
+    "outer": [
+     743
+    ],
+    "eligible": [
+     743
+    ]
+   },
+   "50db3cab-011c-4ef1-a932-29d1e07c44e5": {
+    "name": "distance",
+    "outer": [
+     839
+    ],
+    "eligible": [
+     839
+    ]
+   },
+   "51de0a9b-de72-4b94-a553-2b8321165624": {
+    "name": "path of stone",
+    "outer": [
+     137
+    ],
+    "eligible": [
+     137
+    ]
+   },
+   "52472f2e-8159-4a3a-bfe0-65d54cf2aa1a": {
+    "name": "photo",
+    "outer": [
+     77
+    ],
+    "eligible": [
+     77
+    ]
+   },
+   "52d08933-384d-4cd3-8966-72068dbe17ec": {
+    "name": "sophia",
+    "outer": [
+     905
+    ],
+    "eligible": [
+     905
+    ]
+   },
+   "5503307b-e611-4677-b1a3-d6846ade96a2": {
+    "name": "scale",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "554c9b1d-7821-4701-ae42-ad5108f1749b": {
+    "name": "visitor",
+    "outer": [
+     428,
+     435,
+     785
+    ],
+    "eligible": [
+     428,
+     435,
+     785
+    ]
+   },
+   "577cbf32-f9c1-41de-a37e-efdaa2dbc246": {
+    "name": "please touch",
+    "outer": [
+     770
+    ],
+    "eligible": [
+     770
+    ]
+   },
+   "5811a560-3f40-40f7-b62b-f0a759744868": {
+    "name": "station clock",
+    "outer": [
+     728,
+     731
+    ],
+    "eligible": [
+     728,
+     731
+    ]
+   },
+   "581a40ee-42bd-4550-a76c-79873b77785a": {
+    "name": "confusion",
+    "outer": [
+     466,
+     710
+    ],
+    "eligible": [
+     466,
+     710
+    ]
+   },
+   "58c2e5a9-b3a8-436b-a5c7-ece70fb5d593": {
+    "name": "traditions, memories, and connection",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "59af11e2-64ce-4c77-b20b-89ee0e8f468a": {
+    "name": "village",
+    "outer": [
+     456,
+     800,
+     806,
+     809
+    ],
+    "eligible": [
+     456,
+     800,
+     806,
+     809
+    ]
+   },
+   "5a44242f-5402-4e73-b68d-1927b7e4d859": {
+    "name": "safe",
+    "outer": [
+     546,
+     558
+    ],
+    "eligible": [
+     546,
+     558
+    ]
+   },
+   "5aa682c7-b35d-48b9-aa17-42d9d11408aa": {
+    "name": "odd stair",
+    "outer": [
+     606,
+     615
+    ],
+    "eligible": [
+     606,
+     615
+    ]
+   },
+   "5ce235b4-2184-47a7-a874-02d0d5c161c8": {
+    "name": "head",
+    "outer": [
+     392
+    ],
+    "eligible": [
+     392
+    ]
+   },
+   "5ce2a03a-9a60-4d67-8d96-522110ca9f26": {
+    "name": "lift",
+    "outer": [
+     633,
+     652
+    ],
+    "eligible": [
+     633,
+     652
+    ]
+   },
+   "5d199aed-9ee9-4c89-b8ef-a9b3e2c8e47d": {
+    "name": "ship",
+    "outer": [
+     39,
+     95
+    ],
+    "eligible": [
+     39,
+     95
+    ]
+   },
+   "5de293ae-eb4a-412e-a9cb-f43fdae1b178": {
+    "name": "previous evening",
+    "outer": [
+     702
+    ],
+    "eligible": [
+     702
+    ]
+   },
+   "5ea69f79-a752-46fd-9abd-7d4fc807c317": {
+    "name": "squeezed half",
+    "outer": [
+     884
+    ],
+    "eligible": [
+     884
+    ]
+   },
+   "5ff6fa7c-21b7-4b6c-9a2e-443a4e34aece": {
+    "name": "color",
+    "outer": [
+     481,
+     566
+    ],
+    "eligible": [
+     481,
+     566
+    ]
+   },
+   "606920e4-9525-416d-ae0e-1d5b3668024d": {
+    "name": "past",
+    "outer": [
+     694,
+     821
+    ],
+    "eligible": [
+     694,
+     821
+    ]
+   },
+   "61612b3a-e986-4361-a52d-3f162a8af68c": {
+    "name": "wave",
+    "outer": [
+     384,
+     800
+    ],
+    "eligible": [
+     384,
+     800
+    ]
+   },
+   "61626d63-613d-404c-b8d7-49191c567cfb": {
+    "name": "frequency",
+    "outer": [
+     212,
+     230
+    ],
+    "eligible": [
+     212,
+     230
+    ]
+   },
+   "62831be3-2cae-4ec7-98ae-5b0057ccc443": {
+    "name": "garden",
+    "outer": [
+     95,
+     161
+    ],
+    "eligible": [
+     95,
+     161
+    ]
+   },
+   "656a806a-d9a5-4018-bffb-8b104c16c9b5": {
+    "name": "again",
+    "outer": [
+     113,
+     761
+    ],
+    "eligible": [
+     113,
+     761
+    ]
+   },
+   "65fe4059-7745-4d9c-a338-bc401a73d962": {
+    "name": "el misterio de hoy",
+    "outer": [
+     743
+    ],
+    "eligible": [
+     743
+    ]
+   },
+   "6695b9c9-d521-4fe4-9a4c-817914b94a4e": {
+    "name": "path",
+    "outer": [
+     212
+    ],
+    "eligible": [
+     212
+    ]
+   },
+   "66c1c729-ff18-4338-82db-117eddbcb6bf": {
+    "name": "boat",
+    "outer": [
+     48,
+     57,
+     77,
+     806,
+     827,
+     833,
+     839,
+     842,
+     845,
+     860,
+     863
+    ],
+    "eligible": [
+     48,
+     57,
+     77,
+     806,
+     827,
+     833,
+     839,
+     842,
+     845,
+     860,
+     863
+    ]
+   },
+   "670caddb-6cd5-4509-84a8-d041ac6ea82c": {
+    "name": "complex piece",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "673a1b4b-aa86-4569-914d-e91bb85b1179": {
+    "name": "music",
+    "outer": [
+     884,
+     887
+    ],
+    "eligible": [
+     884,
+     887
+    ]
+   },
+   "688676cf-2838-4037-90f5-dc5c78294cd6": {
+    "name": "slow clock",
+    "outer": [
+     740
+    ],
+    "eligible": [
+     740
+    ]
+   },
+   "69502780-3401-4615-8b30-a9eda6d2af7c": {
+    "name": "sol weather report",
+    "outer": [
+     355
+    ],
+    "eligible": [
+     355
+    ]
+   },
+   "6962045d-fe91-40a6-b610-e82b3b184f08": {
+    "name": "exhibit",
+    "outer": [
+     770,
+     785
+    ],
+    "eligible": [
+     770,
+     785
+    ]
+   },
+   "6a030793-c338-4c97-9fb9-59632fe2e0e4": {
+    "name": "three five-second sound",
+    "outer": [
+     794
+    ],
+    "eligible": [
+     794
+    ]
+   },
+   "6c560235-4c02-4d17-a5f4-350245cd2f1a": {
+    "name": "rope",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "6e0b4180-f197-40a4-856b-6c2dae6c17e1": {
+    "name": "agreement",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "6e49a84f-45be-4c84-b07e-da0ac12c1f92": {
+    "name": "six-second meeting",
+    "outer": [
+     896
+    ],
+    "eligible": [
+     896
+    ]
+   },
+   "6e5c0faf-8a03-4a84-ba77-b78b4e62aa28": {
+    "name": "green",
+    "outer": [
+     466,
+     489,
+     504,
+     516,
+     538,
+     546
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     516,
+     538,
+     546
+    ]
+   },
+   "6ff50147-64e3-4f27-b741-6a0f4b3daf12": {
+    "name": "today mystery",
+    "outer": [
+     740
+    ],
+    "eligible": [
+     740
+    ]
+   },
+   "70547160-ff16-4ad1-bc3c-3f195363b8be": {
+    "name": "everyday situation",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "707c0d34-45f2-4394-a32b-aebaa46460e3": {
+    "name": "spoon",
+    "outer": [
+     890
+    ],
+    "eligible": [
+     890
+    ]
+   },
+   "71412d4f-83f0-4a60-9336-c2d01895a20e": {
+    "name": "gull call",
+    "outer": [
+     791
+    ],
+    "eligible": [
+     791
+    ]
+   },
+   "71a280da-4aae-4158-a8a9-1cc806e721c4": {
+    "name": "night one",
+    "outer": [
+     240,
+     276
+    ],
+    "eligible": [
+     240,
+     276
+    ]
+   },
+   "71d2d500-7777-4c06-aabb-f61e0247bac9": {
+    "name": "sensory experience",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "72df09e2-caf8-433f-abd7-e7cee557b140": {
+    "name": "chemical signal",
+    "outer": [
+     178
+    ],
+    "eligible": [
+     178
+    ]
+   },
+   "73377eb6-66d2-478d-8e69-20602609bb98": {
+    "name": "display",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "734be508-d8f9-4a95-a1a6-e73099e8d011": {
+    "name": "stone path",
+    "outer": [
+     201
+    ],
+    "eligible": [
+     201
+    ]
+   },
+   "73c303e6-2823-4b2d-bb28-e025c33a8c1d": {
+    "name": "bet",
+    "outer": [
+     77
+    ],
+    "eligible": [
+     77
+    ]
+   },
+   "73ee4f0b-b9f9-4824-afba-fbad884012f2": {
+    "name": "cup",
+    "outer": [
+     582,
+     686
+    ],
+    "eligible": [
+     582,
+     686
+    ]
+   },
+   "749f3784-8982-487b-bac0-00c7af879f26": {
+    "name": "glass of juice",
+    "outer": [
+     872
+    ],
+    "eligible": [
+     872
+    ]
+   },
+   "7546bc55-e592-4b4c-9320-fe5c69db9446": {
+    "name": "flash",
+    "outer": [
+     497
+    ],
+    "eligible": [
+     497
+    ]
+   },
+   "763f6d3b-c964-4d26-9d42-6a46efc3a4ab": {
+    "name": "school photo",
+    "outer": [
+     57
+    ],
+    "eligible": [
+     57
+    ]
+   },
+   "764d9c4c-6f71-424e-ab5e-7ce90ff1a937": {
+    "name": "second boat",
+    "outer": [
+     818,
+     821
+    ],
+    "eligible": [
+     818,
+     821
+    ]
+   },
+   "76557e88-9eef-4c16-8460-75d7bb3d673a": {
+    "name": "assumption",
+    "outer": [
+     624
+    ],
+    "eligible": [
+     624
+    ]
+   },
+   "76ffedb5-0305-43e6-a75d-1a41525ead6b": {
+    "name": "thing",
+    "outer": [
+     456
+    ],
+    "eligible": [
+     456
+    ]
+   },
+   "779b875b-eccb-4b6d-9159-bcfd9a77d7da": {
+    "name": "environment",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "77d17ad5-bfe7-4e6c-888f-6f213af3fab2": {
+    "name": "noise",
+    "outer": [
+     384
+    ],
+    "eligible": [
+     384
+    ]
+   },
+   "7911b835-2e5e-4d15-b5e5-02c32c49fb66": {
+    "name": "fan",
+    "outer": [
+     212
+    ],
+    "eligible": [
+     212
+    ]
+   },
+   "79484c42-a4e2-4417-bb57-266af978b694": {
+    "name": "observatory",
+    "outer": [
+     686
+    ],
+    "eligible": [
+     686
+    ]
+   },
+   "79a2aafc-8e7d-40e8-82d2-4322ebfd664e": {
+    "name": "bell behavior",
+    "outer": [
+     710
+    ],
+    "eligible": [
+     710
+    ]
+   },
+   "7b16b44d-1d1f-4623-b90b-f2a273e47420": {
+    "name": "wind",
+    "outer": [
+     842,
+     845,
+     848
+    ],
+    "eligible": [
+     842,
+     845,
+     848
+    ]
+   },
+   "7b801baf-5d8d-4669-8fd2-641d58ae2371": {
+    "name": "dash",
+    "outer": [
+     497
+    ],
+    "eligible": [
+     497
+    ]
+   },
+   "7c63143d-b565-4adb-b4e1-ebdce838a09d": {
+    "name": "infinite set",
+    "outer": [
+     598
+    ],
+    "eligible": [
+     598
+    ]
+   },
+   "7c6f01b9-050b-41b8-b140-4c49e6d01806": {
+    "name": "broadcast",
+    "outer": [
+     309,
+     317,
+     702
+    ],
+    "eligible": [
+     309,
+     317,
+     702
+    ]
+   },
+   "7ce6293d-eb7a-439a-8196-e3412fc866f9": {
+    "name": "second evening",
+    "outer": [
+     770
+    ],
+    "eligible": [
+     770
+    ]
+   },
+   "7f7b3bdd-cdf1-4176-9c68-29d950fbecf2": {
+    "name": "musician",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "8021d8e0-368c-4515-ac38-5215695549d7": {
+    "name": "12 second",
+    "outer": [
+     893,
+     899
+    ],
+    "eligible": [
+     893,
+     899
+    ]
+   },
+   "814a4cc7-2427-4f59-bc93-3ad3a9813399": {
+    "name": "beam",
+    "outer": [
+     896
+    ],
+    "eligible": [
+     896
+    ]
+   },
+   "821f1b6f-9d73-40d2-af30-c215443f4f6d": {
+    "name": "6 second",
+    "outer": [
+     893,
+     899
+    ],
+    "eligible": [
+     893,
+     899
+    ]
+   },
+   "82b2e78b-9c68-4214-af9c-c1115dc2cdaa": {
+    "name": "airflow",
+    "outer": [
+     212
+    ],
+    "eligible": [
+     212
+    ]
+   },
+   "84e2c7ce-2606-47e6-86be-703ffa4a58b2": {
+    "name": "tension",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "8862ecf5-fb00-4af6-a946-048af2e65ff5": {
+    "name": "million tiny foot",
+    "outer": [
+     606,
+     615
+    ],
+    "eligible": [
+     606,
+     615
+    ]
+   },
+   "89393e49-d27d-4ea5-b4ca-27887ea7619e": {
+    "name": "minute",
+    "outer": [
+     794
+    ],
+    "eligible": [
+     794
+    ]
+   },
+   "894c0de7-3076-4cc4-8e31-9dfd2a914b6c": {
+    "name": "comfort",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "89d9c4f4-5d9c-4398-b559-d9dc12f22d30": {
+    "name": "sister",
+    "outer": [
+     866
+    ],
+    "eligible": [
+     866
+    ]
+   },
+   "89e44988-5943-4416-8c01-83de9ac28191": {
+    "name": "quality",
+    "outer": [
+     435
+    ],
+    "eligible": [
+     435
+    ]
+   },
+   "8be9144f-1634-472c-a7e5-e2b1aafa2410": {
+    "name": "content",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "8cd4e644-d771-459b-af3e-d98ce73259d7": {
+    "name": "short and long flash",
+    "outer": [
+     481
+    ],
+    "eligible": [
+     481
+    ]
+   },
+   "8d9cd9f0-3f3a-4011-a950-ece81db9d1c3": {
+    "name": "cake",
+    "outer": [
+     872,
+     875,
+     881
+    ],
+    "eligible": [
+     872,
+     875,
+     881
+    ]
+   },
+   "8e490aa6-47ac-46ce-96c9-c30efb3c74ee": {
+    "name": "bite",
+    "outer": [
+     755
+    ],
+    "eligible": [
+     755
+    ]
+   },
+   "8e689a1a-6e8e-4798-aa02-c1087d2f51ac": {
+    "name": "scenario",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "8ecb8a1f-535d-4ef5-b345-086ee16c41fb": {
+    "name": "night four",
+    "outer": [
+     257,
+     276
+    ],
+    "eligible": [
+     257,
+     276
+    ]
+   },
+   "8f31228e-0f1c-460d-8546-646bf8453285": {
+    "name": "sol prediction",
+    "outer": [
+     779
+    ],
+    "eligible": [
+     779
+    ]
+   },
+   "8fd334bb-8500-476e-b230-fa03862cf145": {
+    "name": "index",
+    "outer": [
+     770
+    ],
+    "eligible": [
+     770
+    ]
+   },
+   "8fe274fc-3dba-480b-be8c-248493cbb110": {
+    "name": "brightly colored flag",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "909bed27-670d-4176-9a1a-8f5064f79b3a": {
+    "name": "strength",
+    "outer": [
+     435
+    ],
+    "eligible": [
+     435
+    ]
+   },
+   "90d0e13b-e874-4c11-85df-71220e0ef854": {
+    "name": "sand",
+    "outer": [
+     414,
+     419
+    ],
+    "eligible": [
+     414,
+     419
+    ]
+   },
+   "90f82af7-817d-460f-8ae7-41dac4efb46b": {
+    "name": "crew of ant",
+    "outer": [
+     161
+    ],
+    "eligible": [
+     161
+    ]
+   },
+   "910ec32e-a218-4d7d-9976-7831f8b41c37": {
+    "name": "physical house",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "910f3537-18ef-440e-a5c4-39fb58edd792": {
+    "name": "theme of communication",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "92d73816-d539-4c74-923d-f2f829f30981": {
+    "name": "space",
+    "outer": [
+     652
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "9329e2a7-a37e-4d34-8eb1-db779fb59be8": {
+    "name": "captain mara",
+    "outer": [
+     161,
+     606
+    ],
+    "eligible": [
+     161,
+     606
+    ]
+   },
+   "93b86027-fe6b-4982-9b8f-08c2a58420e5": {
+    "name": "worst forecaster",
+    "outer": [
+     734
+    ],
+    "eligible": [
+     734
+    ]
+   },
+   "9483580c-5d3b-4ef4-85a0-88131b5d4720": {
+    "name": "weather condition",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "96d92461-97b2-4be5-bc2e-97d56f3240ea": {
+    "name": "four",
+    "outer": [
+     497
+    ],
+    "eligible": [
+     497
+    ]
+   },
+   "973e8355-0d77-4d9a-8bf1-75be751a672f": {
+    "name": "docking maneuver",
+    "outer": [
+     860,
+     887
+    ],
+    "eligible": [
+     860,
+     887
+    ]
+   },
+   "97b5d79c-b6bb-4b3c-b2a3-499820dbc9b4": {
+    "name": "sharp jolt",
+    "outer": [
+     414
+    ],
+    "eligible": [
+     414
+    ]
+   },
+   "97fa0db3-2ea8-4284-8b08-c3012ab12d5a": {
+    "name": "spirit of the village",
+    "outer": [
+     803,
+     809
+    ],
+    "eligible": [
+     803,
+     809
+    ]
+   },
+   "9805a5e1-a655-4b4a-a735-cef2d88e060e": {
+    "name": "chao",
+    "outer": [
+     201
+    ],
+    "eligible": [
+     201
+    ]
+   },
+   "980eb34c-f42b-4a64-b9e4-196e544c61ff": {
+    "name": "water",
+    "outer": [
+     384,
+     428,
+     445,
+     755,
+     815,
+     863
+    ],
+    "eligible": [
+     384,
+     428,
+     445,
+     755,
+     815,
+     863
+    ]
+   },
+   "98334b94-ccec-4266-8da5-956f3faf300e": {
+    "name": "person",
+    "outer": [
+     582,
+     800
+    ],
+    "eligible": [
+     582,
+     800
+    ]
+   },
+   "99d3611c-32e4-40b7-9bfb-f632c88af894": {
+    "name": "4",
+    "outer": [
+     851
+    ],
+    "eligible": [
+     851
+    ]
+   },
+   "9a47449b-7688-4d95-adba-1dfc57ea3a16": {
+    "name": "laughter of child playing in the street",
+    "outer": [
+     803
+    ],
+    "eligible": [
+     803
+    ]
+   },
+   "9ac23e2d-c73e-417b-acdb-ac139edaefba": {
+    "name": "taut cloth",
+    "outer": [
+     399
+    ],
+    "eligible": [
+     399
+    ]
+   },
+   "9c0480bd-2f4f-4aa0-a153-ffd9bbf882c0": {
+    "name": "texture",
+    "outer": [
+     399
+    ],
+    "eligible": [
+     399
+    ]
+   },
+   "9c05f2ff-4a6b-4629-aa41-0377cfd6a879": {
+    "name": "gap",
+    "outer": [
+     186,
+     201,
+     839
+    ],
+    "eligible": [
+     186,
+     201,
+     839
+    ]
+   },
+   "9c1a98e5-8606-469b-a618-4ac093bddc10": {
+    "name": "historian",
+    "outer": [
+     734
+    ],
+    "eligible": [
+     734
+    ]
+   },
+   "9d4513c6-55b5-4adb-a3ca-7c75922537a3": {
+    "name": "villager",
+    "outer": [
+     466,
+     474,
+     803,
+     821
+    ],
+    "eligible": [
+     466,
+     474,
+     803,
+     821
+    ]
+   },
+   "9db7ae63-8df8-41e2-80db-d5e46eeaa100": {
+    "name": "stone",
+    "outer": [
+     168,
+     186,
+     201
+    ],
+    "eligible": [
+     168,
+     186,
+     201
+    ]
+   },
+   "9ef6492a-1eb0-4268-a05d-a444af44ee2b": {
+    "name": "practical constraint",
+    "outer": [
+     633
+    ],
+    "eligible": [
+     633
+    ]
+   },
+   "9ef8aa0e-a4a8-44de-ad8e-7ab223cd259d": {
+    "name": "blue",
+    "outer": [
+     466,
+     489,
+     504,
+     516,
+     538
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     516,
+     538
+    ]
+   },
+   "9f68d5e7-6124-4a02-affa-f760b99af584": {
+    "name": "listener",
+    "outer": [
+     230
+    ],
+    "eligible": [
+     230
+    ]
+   },
+   "a0035070-323b-441e-b29b-bde596079895": {
+    "name": "applause",
+    "outer": [
+     392
+    ],
+    "eligible": [
+     392
+    ]
+   },
+   "a0867f64-fe4b-4997-af97-2ddc798f9e1d": {
+    "name": "-.",
+    "outer": [
+     516
+    ],
+    "eligible": [
+     516
+    ]
+   },
+   "a134a552-9b52-4c54-b190-be54b69eb010": {
+    "name": "number above 99",
+    "outer": [
+     624
+    ],
+    "eligible": [
+     624
+    ]
+   },
+   "a1910bc0-2b09-443b-bae9-5bab6ed20edf": {
+    "name": "badge",
+    "outer": [
+     497,
+     785
+    ],
+    "eligible": [
+     497,
+     785
+    ]
+   },
+   "a1f533c5-a6a7-4eee-aecb-964e03504b13": {
+    "name": "door",
+    "outer": [
+     57
+    ],
+    "eligible": [
+     57
+    ]
+   },
+   "a2448ec0-5b2e-4751-bb62-1c2a0d846dde": {
+    "name": "cloud",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "a2e31c18-64e4-4440-8dee-1203e82bc3d6": {
+    "name": "mother",
+    "outer": [
+     812
+    ],
+    "eligible": [
+     812
+    ]
+   },
+   "a2fc70e5-fc46-4c5c-948a-d3dd7000d25d": {
+    "name": "umbrella",
+    "outer": [
+     392
+    ],
+    "eligible": [
+     392
+    ]
+   },
+   "a3173b42-b221-4f7c-a9fa-19530d215ea5": {
+    "name": "method",
+    "outer": [
+     334
+    ],
+    "eligible": [
+     334
+    ]
+   },
+   "a4c66c8a-5bee-482a-be5a-17970cd0699b": {
+    "name": "experience of infinity",
+    "outer": [
+     652
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "a4e2a4f2-0c12-4b90-ab8a-949417136401": {
+    "name": "finger",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "a69004dd-7eb3-46b5-ac1b-5cc015c64ebf": {
+    "name": "juice",
+    "outer": [
+     875,
+     881
+    ],
+    "eligible": [
+     875,
+     881
+    ]
+   },
+   "a6dfdaf6-cbaa-4e49-bf62-cf9a84f2413c": {
+    "name": "misinterpretation",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "a8305180-2962-44e7-b513-86d9406d1433": {
+    "name": "extra cup",
+    "outer": [
+     574,
+     662,
+     678
+    ],
+    "eligible": [
+     574,
+     662,
+     678
+    ]
+   },
+   "a875bd84-1a09-4134-889a-86cc01159777": {
+    "name": "captain",
+    "outer": [
+     137,
+     146,
+     866,
+     890
+    ],
+    "eligible": [
+     137,
+     146,
+     866,
+     890
+    ]
+   },
+   "a92092c7-51c0-46f1-a17c-3bee797651b9": {
+    "name": "future prediction",
+    "outer": [
+     334
+    ],
+    "eligible": [
+     334
+    ]
+   },
+   "a9f2d15f-a626-47f9-affb-a98edb866340": {
+    "name": "vibrant life",
+    "outer": [
+     803
+    ],
+    "eligible": [
+     803
+    ]
+   },
+   "a9f4dff0-0bf9-4f01-9494-fbef91e2477f": {
+    "name": "harbor",
+    "outer": [
+     863
+    ],
+    "eligible": [
+     863
+    ]
+   },
+   "ab279e5c-ce94-4711-8580-55ed81016b79": {
+    "name": "context",
+    "outer": [
+     474,
+     566
+    ],
+    "eligible": [
+     474,
+     566
+    ]
+   },
+   "acbddb1d-072f-499b-ac81-90132585a6ad": {
+    "name": "night eight",
+    "outer": [
+     717,
+     723,
+     728,
+     731
+    ],
+    "eligible": [
+     717,
+     723,
+     728,
+     731
+    ]
+   },
+   "ae3b73b0-f6b5-466e-ba2b-5347991e5b8e": {
+    "name": "energy",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "ae65667c-5f79-4047-955c-5596d2506554": {
+    "name": "time",
+    "outer": [
+     694,
+     737,
+     890
+    ],
+    "eligible": [
+     694,
+     737,
+     890
+    ]
+   },
+   "ae6a1931-df80-4970-a59d-3fff2853a5da": {
+    "name": "another port",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "aee0164b-0ff5-427e-9bb9-f1a14db6fe0a": {
+    "name": "reality",
+    "outer": [
+     694
+    ],
+    "eligible": [
+     694
+    ]
+   },
+   "af550717-abcf-4c65-853a-9c6ff0b41898": {
+    "name": "scent",
+    "outer": [
+     178,
+     186,
+     201
+    ],
+    "eligible": [
+     178,
+     186,
+     201
+    ]
+   },
+   "af59be38-b21f-4253-b323-894f18d5f874": {
+    "name": "yellow umbrella",
+    "outer": [
+     137,
+     146,
+     355,
+     362,
+     375,
+     474
+    ],
+    "eligible": [
+     137,
+     146,
+     355,
+     362,
+     375,
+     474
+    ]
+   },
+   "afbdbe38-1412-484d-b90e-80f72d0571d4": {
+    "name": "pheromone",
+    "outer": [
+     178
+    ],
+    "eligible": [
+     178
+    ]
+   },
+   "aff0dbb9-d7da-4864-bb51-254a227ce578": {
+    "name": "yellow",
+    "outer": [
+     456
+    ],
+    "eligible": [
+     456
+    ]
+   },
+   "b19886f8-bd16-4a19-b73e-15ae7483b0f8": {
+    "name": "bakery",
+    "outer": [
+     866
+    ],
+    "eligible": [
+     866
+    ]
+   },
+   "b19be7ec-5a52-4c5e-909e-d10e4fabb5c2": {
+    "name": "same game",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "b1e8a9f7-7dd4-4036-8571-8d92f5fd6bad": {
+    "name": "unsure",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "b2058617-716b-4b1b-81ff-5d953a23dd5e": {
+    "name": "sound",
+    "outer": [
+     384,
+     428,
+     435,
+     445,
+     785
+    ],
+    "eligible": [
+     384,
+     428,
+     435,
+     445,
+     785
+    ]
+   },
+   "b22b56eb-7a43-4188-9454-cc12e936d5cb": {
+    "name": "visiting captain",
+    "outer": [
+     869
+    ],
+    "eligible": [
+     869
+    ]
+   },
+   "b310af31-77a7-4a0c-9f3e-73f32d18e3dc": {
+    "name": "postcard",
+    "outer": [
+     113,
+     456,
+     746
+    ],
+    "eligible": [
+     113,
+     456,
+     746
+    ]
+   },
+   "b37dc0f8-a08f-46f5-88b7-2673a87e64a2": {
+    "name": "festival",
+    "outer": [
+     474
+    ],
+    "eligible": [
+     474
+    ]
+   },
+   "b3d915fb-204e-40e0-95d4-12c42b1b0a27": {
+    "name": "important message",
+    "outer": [
+     474
+    ],
+    "eligible": [
+     474
+    ]
+   },
+   "b49760aa-53e9-43c8-ae3e-94d7c7664d94": {
+    "name": "obstacle",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "b5443b7f-54ed-43fd-a6ca-2b49a6c33ba1": {
+    "name": "recorder",
+    "outer": [
+     281,
+     290
+    ],
+    "eligible": [
+     281,
+     290
+    ]
+   },
+   "b6e2ac1c-2476-45b5-bc36-89aa6dd68496": {
+    "name": "voice",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "ba707965-891d-4c07-8a3d-ddf07107e9e2": {
+    "name": "fruit",
+    "outer": [
+     881,
+     884
+    ],
+    "eligible": [
+     881,
+     884
+    ]
+   },
+   "ba98d123-9513-49dd-9da5-1ab43c74af1e": {
+    "name": "flour",
+    "outer": [
+     815
+    ],
+    "eligible": [
+     815
+    ]
+   },
+   "bae7f457-7791-4759-9c2f-1ad1dc020d02": {
+    "name": "visual element",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "bb7766a5-5b17-431b-87a7-b74a8b052fbd": {
+    "name": "port",
+    "outer": [
+     806,
+     866
+    ],
+    "eligible": [
+     806,
+     866
+    ]
+   },
+   "bc8f25a5-e572-4224-9846-f39c80964507": {
+    "name": "child",
+    "outer": [
+     806,
+     809,
+     827
+    ],
+    "eligible": [
+     806,
+     809,
+     827
+    ]
+   },
+   "bcbacd06-664e-435b-b25a-596fe41ce3ab": {
+    "name": "mathematician",
+    "outer": [
+     590,
+     606,
+     624
+    ],
+    "eligible": [
+     590,
+     606,
+     624
+    ]
+   },
+   "bd759a19-6554-4834-af52-90ff80e3499e": {
+    "name": "lack of understanding",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "bdec82b0-51ab-4b66-b2cb-6b9ce9630200": {
+    "name": "minnow",
+    "outer": [
+     65,
+     77,
+     767,
+     818,
+     821
+    ],
+    "eligible": [
+     65,
+     77,
+     767,
+     818,
+     821
+    ]
+   },
+   "bf33d9d4-cb5a-4bba-a95a-2cdf5da69639": {
+    "name": "uncertainty",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "bff4f76e-aee3-41ab-931f-378508cd75b2": {
+    "name": "pulse",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "c11b50fa-7b99-4760-8bc1-871db81ffc11": {
+    "name": "curl",
+    "outer": [
+     881
+    ],
+    "eligible": [
+     881
+    ]
+   },
+   "c2d28935-b6b5-4a2b-bf05-ea37f46a4515": {
+    "name": "hilbert hotel",
+    "outer": [
+     598,
+     633
+    ],
+    "eligible": [
+     598,
+     633
+    ]
+   },
+   "c3dc073b-c045-414c-a9f7-59c48546e924": {
+    "name": "prediction",
+    "outer": [
+     334,
+     710,
+     737,
+     773
+    ],
+    "eligible": [
+     334,
+     710,
+     737,
+     773
+    ]
+   },
+   "c3fc31e3-98a8-4ed1-88b1-6d77d6bd53f9": {
+    "name": "expedition",
+    "outer": [
+     375
+    ],
+    "eligible": [
+     375
+    ]
+   },
+   "c49b08d6-fb40-45b9-b7ac-332dc5b1e252": {
+    "name": "outcome",
+    "outer": [
+     281,
+     710
+    ],
+    "eligible": [
+     281,
+     710
+    ]
+   },
+   "c4d502bf-f24c-4b10-9fb5-dab0b2a94af7": {
+    "name": "empty space",
+    "outer": [
+     803
+    ],
+    "eligible": [
+     803
+    ]
+   },
+   "c4d7d30d-b146-4427-93bf-52d1f5444e97": {
+    "name": "ten listener",
+    "outer": [
+     222
+    ],
+    "eligible": [
+     222
+    ]
+   },
+   "c587ab6d-2bbe-4676-84d5-78e72a37cfed": {
+    "name": "warning",
+    "outer": [
+     474
+    ],
+    "eligible": [
+     474
+    ]
+   },
+   "c58a2be7-0f72-4104-9056-5e96c33df445": {
+    "name": "specific location",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "c5e88f28-b1f0-478a-ac37-114905b34df4": {
+    "name": "windowsill",
+    "outer": [
+     678
+    ],
+    "eligible": [
+     678
+    ]
+   },
+   "c658e9b2-93b1-4ea2-a392-4b48583eccf5": {
+    "name": "new path",
+    "outer": [
+     201
+    ],
+    "eligible": [
+     201
+    ]
+   },
+   "c66621cb-64fc-4d5e-be4e-572816fc7154": {
+    "name": "real treasure",
+    "outer": [
+     755
+    ],
+    "eligible": [
+     755
+    ]
+   },
+   "c66e1720-afdf-4f11-a176-6d32212017a7": {
+    "name": "number",
+    "outer": [
+     633
+    ],
+    "eligible": [
+     633
+    ]
+   },
+   "c7119d57-4bb1-41aa-9d85-f0c95f418924": {
+    "name": "hotel lift",
+    "outer": [
+     624
+    ],
+    "eligible": [
+     624
+    ]
+   },
+   "c750f629-e2b5-43cd-8383-ec0827c60165": {
+    "name": "walnut shell",
+    "outer": [
+     392
+    ],
+    "eligible": [
+     392
+    ]
+   },
+   "c803899a-2eba-4fab-a4fa-76bb4b796918": {
+    "name": "pattern",
+    "outer": [
+     334,
+     481
+    ],
+    "eligible": [
+     334,
+     481
+    ]
+   },
+   "c817719d-4b44-4a2a-a4e2-00c0161029cb": {
+    "name": "ring",
+    "outer": [
+     281,
+     325,
+     334,
+     346,
+     770,
+     773
+    ],
+    "eligible": [
+     281,
+     325,
+     334,
+     346,
+     770,
+     773
+    ]
+   },
+   "c91f7c01-db82-4a4b-89bf-7ae27fecf2c6": {
+    "name": "game",
+    "outer": [
+     806
+    ],
+    "eligible": [
+     806
+    ]
+   },
+   "c9b9d55c-a8bf-4558-a0c2-2ae1467c5d62": {
+    "name": "rim",
+    "outer": [
+     428
+    ],
+    "eligible": [
+     428
+    ]
+   },
+   "ca042da5-898f-42eb-ac49-82a971ac324b": {
+    "name": "cove",
+    "outer": [
+     113,
+     702,
+     710,
+     734,
+     785,
+     788
+    ],
+    "eligible": [
+     113,
+     702,
+     710,
+     734,
+     785,
+     788
+    ]
+   },
+   "ca28b1b7-f72c-405d-b4e1-048c7edabea9": {
+    "name": "old school bell",
+    "outer": [
+     39,
+     95
+    ],
+    "eligible": [
+     39,
+     95
+    ]
+   },
+   "ca33d4ea-e928-4c85-8c96-62d1c694475f": {
+    "name": "theoretical concept of infinity",
+    "outer": [
+     652
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "cafd3b79-7a95-4c13-ba24-0f6fa53a98ce": {
+    "name": "1932",
+    "outer": [
+     65
+    ],
+    "eligible": [
+     65
+    ]
+   },
+   "cb77da2f-6271-416e-bf1f-1d01e35e85b1": {
+    "name": "movement points",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "cc134ea4-9ab2-46b6-99c3-d7f53efadb02": {
+    "name": "orange",
+    "outer": [
+     866,
+     869,
+     872,
+     875,
+     878,
+     881
+    ],
+    "eligible": [
+     866,
+     869,
+     872,
+     875,
+     878,
+     881
+    ]
+   },
+   "cc77308e-72ff-4791-8de4-b5f30c3fd81f": {
+    "name": "even number",
+    "outer": [
+     606
+    ],
+    "eligible": [
+     606
+    ]
+   },
+   "cd211ef8-532e-4687-befe-54ab98143a9a": {
+    "name": "shiny bell",
+    "outer": [
+     755
+    ],
+    "eligible": [
+     755
+    ]
+   },
+   "ce9084ba-e95b-48d0-a0cc-7d9a9744ae4f": {
+    "name": "old plank",
+    "outer": [
+     818,
+     821
+    ],
+    "eligible": [
+     818,
+     821
+    ]
+   },
+   "ceb6d274-fd69-425f-9b63-4af13983729d": {
+    "name": "tiny fish",
+    "outer": [
+     39
+    ],
+    "eligible": [
+     39
+    ]
+   },
+   "cf4ca1ad-9003-4314-b253-d3a660b0e366": {
+    "name": "sign",
+    "outer": [
+     57,
+     624,
+     633,
+     827
+    ],
+    "eligible": [
+     57,
+     624,
+     633,
+     827
+    ]
+   },
+   "cf9c23db-9650-4169-a035-8c6a2586ffbc": {
+    "name": "two flash",
+    "outer": [
+     481
+    ],
+    "eligible": [
+     481
+    ]
+   },
+   "d0d448a5-d410-4406-a185-026c27d67678": {
+    "name": "dusk",
+    "outer": [
+     240
+    ],
+    "eligible": [
+     240
+    ]
+   },
+   "d25aa4e4-4877-4218-88e9-4aebe58bf1be": {
+    "name": "simple exercise",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "d26041f0-6378-4e4f-84ab-aff9bcd0d273": {
+    "name": "brass",
+    "outer": [
+     752,
+     755
+    ],
+    "eligible": [
+     752,
+     755
+    ]
+   },
+   "d2733481-a386-4b8d-9e11-2022eaaaac5f": {
+    "name": "cluster of ant",
+    "outer": [
+     201
+    ],
+    "eligible": [
+     201
+    ]
+   },
+   "d3239882-6200-48a3-b9e7-7a1af708ffae": {
+    "name": "signal",
+    "outer": [
+     212,
+     230,
+     566
+    ],
+    "eligible": [
+     212,
+     230,
+     566
+    ]
+   },
+   "d3f44a3a-47c4-416f-9a91-6881592228e5": {
+    "name": "gathering",
+    "outer": [
+     662
+    ],
+    "eligible": [
+     662
+    ]
+   },
+   "d4a49e06-a3f6-4367-a7c3-e9e03991a6ed": {
+    "name": "winter",
+    "outer": [
+     678
+    ],
+    "eligible": [
+     678
+    ]
+   },
+   "d4bd8629-af0e-4fe5-9bc7-5313403ce198": {
+    "name": "sensation",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "d59176f8-ba5a-45e5-8354-0eef4c7f19e6": {
+    "name": "2 second",
+    "outer": [
+     893,
+     899
+    ],
+    "eligible": [
+     893,
+     899
+    ]
+   },
+   "d6766e45-ed55-4448-bbe7-cd39c6e9fc57": {
+    "name": "stitch",
+    "outer": [
+     497,
+     566
+    ],
+    "eligible": [
+     497,
+     566
+    ]
+   },
+   "d6d37c0b-e371-40e6-be22-482c6751f2c6": {
+    "name": "rowan notebook",
+    "outer": [
+     590
+    ],
+    "eligible": [
+     590
+    ]
+   },
+   "d7fd9935-6934-4ae3-9cc4-b55b8047038e": {
+    "name": "eight light-year",
+    "outer": [
+     686,
+     694
+    ],
+    "eligible": [
+     686,
+     694
+    ]
+   },
+   "d9b59160-f568-4413-96cf-18402d41db4a": {
+    "name": "plank",
+    "outer": [
+     818
+    ],
+    "eligible": [
+     818
+    ]
+   },
+   "da9afd16-264c-4fb6-a90d-9663ba93ff99": {
+    "name": "pip",
+    "outer": [
+     240,
+     247,
+     257,
+     266,
+     276,
+     281,
+     290,
+     296,
+     302,
+     776
+    ],
+    "eligible": [
+     240,
+     247,
+     257,
+     266,
+     276,
+     281,
+     290,
+     296,
+     302,
+     776
+    ]
+   },
+   "dbc2e7dd-c017-443f-b71d-f4c495f4ee61": {
+    "name": "resource management",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "dbcec756-1094-4623-857c-208e6051a2c4": {
+    "name": "tower",
+    "outer": [
+     281,
+     290
+    ],
+    "eligible": [
+     281,
+     290
+    ]
+   },
+   "dbfefaf2-852e-4449-a698-b70262445ae9": {
+    "name": "fan shape",
+    "outer": [
+     222
+    ],
+    "eligible": [
+     222
+    ]
+   },
+   "dcb2ff09-1756-4494-8e85-5941877a704f": {
+    "name": "brass bell",
+    "outer": [
+     26,
+     95,
+     758,
+     785
+    ],
+    "eligible": [
+     26,
+     95,
+     758,
+     785
+    ]
+   },
+   "dd1b0f43-5fc0-4730-a650-bb5803154f80": {
+    "name": "hour",
+    "outer": [
+     794
+    ],
+    "eligible": [
+     794
+    ]
+   },
+   "dd467aea-3461-422f-8a11-24eb401b9fa5": {
+    "name": "radio station",
+    "outer": [
+     212
+    ],
+    "eligible": [
+     212
+    ]
+   },
+   "de09e5d0-6b61-4840-b9e5-f70196a5a097": {
+    "name": "disengaged",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "df26e53e-8cef-4cb0-8bab-ba77b7afb8c2": {
+    "name": "5",
+    "outer": [
+     851
+    ],
+    "eligible": [
+     851
+    ]
+   },
+   "dfa9489d-c0ce-49a4-975f-bbbcd8ab6f60": {
+    "name": "peel",
+    "outer": [
+     881
+    ],
+    "eligible": [
+     881
+    ]
+   },
+   "dfd5ff5a-a132-4d07-80e4-fa9fadc84e78": {
+    "name": "oar",
+    "outer": [
+     842
+    ],
+    "eligible": [
+     842
+    ]
+   },
+   "e23b864d-ee75-401a-8c89-7ca1ed4fff3b": {
+    "name": "thick fog",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "e258618b-82c2-4975-a23e-93a7e851beaf": {
+    "name": "cove forecaster",
+    "outer": [
+     737
+    ],
+    "eligible": [
+     737
+    ]
+   },
+   "e2ae108f-27af-40a2-a35a-5a0b0a815530": {
+    "name": "3",
+    "outer": [
+     839,
+     851
+    ],
+    "eligible": [
+     839,
+     851
+    ]
+   },
+   "e32686bb-520a-4680-b709-31fef32e246f": {
+    "name": "wooden table",
+    "outer": [
+     414,
+     419,
+     435
+    ],
+    "eligible": [
+     414,
+     419,
+     435
+    ]
+   },
+   "e3919a1a-e25a-411f-a9d2-4e3ba71a2b90": {
+    "name": "island",
+    "outer": [
+     122
+    ],
+    "eligible": [
+     122
+    ]
+   },
+   "e48c82ec-7b62-4ccf-9313-42c188d555ee": {
+    "name": "colony",
+    "outer": [
+     178
+    ],
+    "eligible": [
+     178
+    ]
+   },
+   "e5a42f7d-69e0-44f2-9174-b9ac542401e3": {
+    "name": "tracing paper",
+    "outer": [
+     325
+    ],
+    "eligible": [
+     325
+    ]
+   },
+   "e793f0b7-721e-40ae-a212-9ff4d7b51635": {
+    "name": "question",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "e7f910d1-c932-448e-9e1f-f0496ff707ee": {
+    "name": "tabletop game",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "e90fc3b3-eefc-4131-8040-3f3ae7b02191": {
+    "name": "tonight",
+    "outer": [
+     290,
+     325
+    ],
+    "eligible": [
+     290,
+     325
+    ]
+   },
+   "e93d6cb1-853e-47bb-b10c-733e0d31c85c": {
+    "name": "ant",
+    "outer": [
+     168,
+     178,
+     186,
+     201,
+     212,
+     230,
+     375,
+     392,
+     606,
+     615
+    ],
+    "eligible": [
+     168,
+     178,
+     186,
+     201,
+     212,
+     230,
+     375,
+     392,
+     606,
+     615
+    ]
+   },
+   "e99830e1-dff4-4999-8160-56f1af38ac6c": {
+    "name": "three known message",
+    "outer": [
+     481
+    ],
+    "eligible": [
+     481
+    ]
+   },
+   "e99c606d-91eb-48df-9d41-25f9609708fc": {
+    "name": "drum",
+    "outer": [
+     399
+    ],
+    "eligible": [
+     399
+    ]
+   },
+   "e9b6896f-902e-4913-b97c-518c205078dc": {
+    "name": "nature",
+    "outer": [
+     615
+    ],
+    "eligible": [
+     615
+    ]
+   },
+   "ebac1424-a85c-4d4e-abe7-22c00ac2af68": {
+    "name": "five out of five",
+    "outer": [
+     317
+    ],
+    "eligible": [
+     317
+    ]
+   },
+   "ebce72ba-f3b0-4c85-a1d7-80dba36eb352": {
+    "name": "remote mountain village",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "ec8a7b97-8ca1-4228-a18a-1ca79e2a1d8a": {
+    "name": "paper",
+    "outer": [
+     728
+    ],
+    "eligible": [
+     728
+    ]
+   },
+   "ecaee34d-5fdd-4025-b920-184c970af820": {
+    "name": "food",
+    "outer": [
+     230
+    ],
+    "eligible": [
+     230
+    ]
+   },
+   "f02d81ba-bad0-4342-a0d4-8faa8c33fcd6": {
+    "name": "tide",
+    "outer": [
+     186
+    ],
+    "eligible": [
+     186
+    ]
+   },
+   "f0f3a74e-41c7-4e6b-a1ff-a721c6e4fa66": {
+    "name": "first night",
+    "outer": [
+     702
+    ],
+    "eligible": [
+     702
+    ]
+   },
+   "f16ff19c-87b1-4ac3-af14-874dc6128557": {
+    "name": "coincidence",
+    "outer": [
+     334
+    ],
+    "eligible": [
+     334
+    ]
+   },
+   "f3781152-60f1-4d3e-a477-2c0c3b8ae277": {
+    "name": "path of sound travel",
+    "outer": [
+     435
+    ],
+    "eligible": [
+     435
+    ]
+   },
+   "f5cfbe51-25d2-4ab4-8c75-e3afe77e05fa": {
+    "name": "surface",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "f6b94131-7d7d-436e-96f9-9591e0d98a14": {
+    "name": "tactile museum exhibit",
+    "outer": [
+     414
+    ],
+    "eligible": [
+     414
+    ]
+   },
+   "f7352c88-d4ef-4c96-a72d-820237275786": {
+    "name": "five-second",
+    "outer": [
+     791
+    ],
+    "eligible": [
+     791
+    ]
+   },
+   "f8519953-b54a-4d07-8169-5bc2741cb321": {
+    "name": "window",
+    "outer": [
+     896
+    ],
+    "eligible": [
+     896
+    ]
+   },
+   "f895afca-2046-47a5-b489-690fab04fbf8": {
+    "name": "infinite possibility",
+    "outer": [
+     652
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "f92b5587-d7cb-410a-85e2-71351a4dbaa7": {
+    "name": "pip prediction",
+    "outer": [
+     779
+    ],
+    "eligible": [
+     779
+    ]
+   },
+   "f93b99f9-30de-4e76-b969-ccf4e19b34fb": {
+    "name": "message",
+    "outer": [
+     558,
+     566
+    ],
+    "eligible": [
+     558,
+     566
+    ]
+   },
+   "f973a363-5d29-4787-be78-1a6b6de59b64": {
+    "name": "hum",
+    "outer": [
+     408,
+     414
+    ],
+    "eligible": [
+     408,
+     414
+    ]
+   },
+   "fa2fa95e-a0c3-46b1-a925-a04ffa0dad6b": {
+    "name": "crumb",
+    "outer": [
+     168,
+     178,
+     230
+    ],
+    "eligible": [
+     168,
+     178,
+     230
+    ]
+   },
+   "fa7b4735-957e-4fe2-b38c-bc4cfb27f2d2": {
+    "name": "i don't understand",
+    "outer": [
+     481,
+     489,
+     504,
+     516,
+     527,
+     538,
+     546,
+     558
+    ],
+    "eligible": [
+     481,
+     489,
+     504,
+     516,
+     527,
+     538,
+     546,
+     558
+    ]
+   },
+   "faa67ba3-5e68-4822-beac-2f41148ae9be": {
+    "name": "24 hour",
+    "outer": [
+     728,
+     731,
+     794
+    ],
+    "eligible": [
+     728,
+     731,
+     794
+    ]
+   },
+   "fb14418d-ed9c-4269-b577-98a4ea218e4f": {
+    "name": "challenge",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "fb1567a9-23be-46c7-af24-9648417845f7": {
+    "name": "jolt",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "fbafe75c-feb2-4f96-9101-9938932ed343": {
+    "name": "fragrant curl",
+    "outer": [
+     872
+    ],
+    "eligible": [
+     872
+    ]
+   },
+   "fd5242db-6ebe-4b07-af02-db94a2dd7eac": {
+    "name": "present",
+    "outer": [
+     821
+    ],
+    "eligible": [
+     821
+    ]
+   },
+   "fdd064a8-667f-4ed1-bb24-42b127b90ad6": {
+    "name": "infinity",
+    "outer": [
+     598,
+     633
+    ],
+    "eligible": [
+     598,
+     633
+    ]
+   }
+  }
+ },
+ "typed": {
+  "speech": {
+   "night2": {
+    "all_count": 165,
+    "maintenance_hits": 6,
+    "overall_order": "812804bd42d01f6a4106dd48663d018a681b62742c70a07e3834bb823e9a854b",
+    "conversation_order": "73a06aec3447eadcfbae746185f1d87c2be401d7fdfc5fa1bd6108e2979ab2ee",
+    "quotes": [
+     [
+      "assistant",
+      21
+     ],
+     [
+      "user",
+      17
+     ],
+     [
+      "assistant",
+      18
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 18,
+     "59": 13
+    }
+   },
+   "second": {
+    "all_count": 160,
+    "maintenance_hits": 6,
+    "overall_order": "3275a3729180ee91d9aaaeaea64a721709ad75def7d008a60d9e99768aea76c8",
+    "conversation_order": "56fe9e0ffc5a51b6555d2229b4122da26360e344955dfd58022a7c328bb04db9",
+    "quotes": [
+     [
+      "user",
+      61
+     ],
+     [
+      "user",
+      2
+     ],
+     [
+      "user",
+      80
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 138,
+     "59": 66
+    }
+   },
+   "broadcast": {
+    "all_count": 160,
+    "maintenance_hits": 2,
+    "overall_order": "aea72fdcc49e2659c42e5be605e2967295e382070402e54f74f9ab64190d9ade",
+    "conversation_order": "d38074c03bbc90e463b6209178802fa982a20e141a8f8e7a470de584eb2f5a5e",
+    "quotes": [
+     [
+      "user",
+      50
+     ],
+     [
+      "assistant",
+      51
+     ],
+     [
+      "assistant",
+      58
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 45,
+     "59": 48
+    }
+   },
+   "night1": {
+    "all_count": 159,
+    "maintenance_hits": 3,
+    "overall_order": "2892188bde16aa0ae3f3c53a4a42ffa3b04dfe7803de8cf3e0e76b3511e957a9",
+    "conversation_order": "8d1d016d404f57a92eaef82640f73bac0173c4e7eec0b4655542c173890ca349",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      17
+     ],
+     [
+      "user",
+      70
+     ]
+    ],
+    "direct": true,
+    "target_ranks": {
+     "17": 2
+    }
+   },
+   "night3": {
+    "all_count": 154,
+    "maintenance_hits": 1,
+    "overall_order": "67ce1ee77e874519cdfdd144c9554b006dd18112bc17bf9ce5a082cd12ade9a2",
+    "conversation_order": "98b439859eecf8ef24e277411e4bf1ce2f27033b0c0cc12ef826f15cd4eb51f9",
+    "quotes": [
+     [
+      "assistant",
+      18
+     ],
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      48
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 4
+    }
+   },
+   "night4": {
+    "all_count": 156,
+    "maintenance_hits": 2,
+    "overall_order": "92229e366a047eb6864b591f3750f123b9f6461bb0b9897c75915067e583cada",
+    "conversation_order": "27353cea8a90006998e3138b1c4b9b4b1dae3c21ed307cb59f9e719ae09c0301",
+    "quotes": [
+     [
+      "assistant",
+      21
+     ],
+     [
+      "user",
+      70
+     ],
+     [
+      "assistant",
+      3
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 25,
+     "21": 40
+    }
+   },
+   "night8": {
+    "all_count": 157,
+    "maintenance_hits": 1,
+    "overall_order": "6bb49bed9843a4a4ae88a96017240d8661e712018257bd322ee1a2bba1cb965c",
+    "conversation_order": "59171e0d15e3836707fdf565e3a58147244216b18b1c035bdb89ec0cefdf12aa",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      48
+     ],
+     [
+      "assistant",
+      51
+     ]
+    ],
+    "direct": true,
+    "target_ranks": {
+     "51": 1
+    }
+   },
+   "clock": {
+    "all_count": 159,
+    "maintenance_hits": 4,
+    "overall_order": "67545949efd9d660bdf056e9f72f92c667d158365c3c0ac7c6f8a0e1c425cc24",
+    "conversation_order": "0d84370d5611b63fd5b20763884559c994c5f6dd811d163036262235943fbd9c",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      53
+     ],
+     [
+      "assistant",
+      51
+     ]
+    ],
+    "direct": true,
+    "target_ranks": {
+     "51": 1
+    }
+   },
+   "unknown": {
+    "all_count": 155,
+    "maintenance_hits": 2,
+    "overall_order": "7f095d45c7a6d46487b7098c42a6cd7114992d90ef0efd3c9bfb3907681dbe23",
+    "conversation_order": "86361e6174efbafec6930c0985c6c5bb1e879fb8c47d5289ec7355f8356d4f21",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      5
+     ],
+     [
+      "assistant",
+      21
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "color": {
+    "all_count": 94,
+    "maintenance_hits": 2,
+    "overall_order": "b2193ea2464c20e12c34ffe757b32152a37db688cbe28fc2b217e62511fded37",
+    "conversation_order": "160a13a9d7b010f5c646fd393144260b8f4c54298c567a451e1b3712ce482f32",
+    "quotes": [
+     [
+      "assistant",
+      80
+     ],
+     [
+      "user",
+      2
+     ],
+     [
+      "assistant",
+      40
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "signal": {
+    "all_count": 168,
+    "maintenance_hits": 11,
+    "overall_order": "8bf859447c4a92bf011af7f218554848c727af8b5dad5a7847f4def76690c82a",
+    "conversation_order": "964d9794a0265834604d021080bef645aa694bacfabe7000532081e2e4c351c0",
+    "quotes": [
+     [
+      "assistant",
+      9
+     ],
+     [
+      "assistant",
+      60
+     ],
+     [
+      "assistant",
+      5
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "beverage": {
+    "all_count": 85,
+    "maintenance_hits": 3,
+    "overall_order": "a8eb9750da0c4fd51db0f0803780818363a6f621f75f6195b46c1ed9d5db1163",
+    "conversation_order": "b5f6066492e7e3eac46a71a3be30ad2e0cebc1aa852e7f8d0d3f2e10435e0b18",
+    "quotes": [
+     [
+      "assistant",
+      73
+     ],
+     [
+      "user",
+      74
+     ],
+     [
+      "user",
+      51
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "person": {
+    "all_count": 89,
+    "maintenance_hits": 2,
+    "overall_order": "92ba5db4ec5f3d4ed2a60b860ec550173d96de998d0b6317aa685b39a3f17f78",
+    "conversation_order": "a0fd736c282a75f22bc0241683bb00a52ad992128595bf0c5aa4b54e1440710b",
+    "quotes": [
+     [
+      "user",
+      11
+     ],
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      3
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "pathway": {
+    "all_count": 82,
+    "maintenance_hits": 4,
+    "overall_order": "134170fb95785f6844d3dae7202693c0e20d25992df71082b9692bc0be10b154",
+    "conversation_order": "d8e8920b35e3b833dc8a969c485be264537ea722f75671fe77b99a010b14c1b6",
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      67
+     ],
+     [
+      "user",
+      61
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "unseen": {
+    "all_count": 152,
+    "maintenance_hits": 0,
+    "overall_order": "d47fe98ad7356956640e31581f7c58f2a4b557638c0c22e970f1a2048290d1eb",
+    "conversation_order": "d47fe98ad7356956640e31581f7c58f2a4b557638c0c22e970f1a2048290d1eb",
+    "quotes": [
+     [
+      "user",
+      63
+     ],
+     [
+      "user",
+      60
+     ],
+     [
+      "assistant",
+      7
+     ]
+    ],
+    "direct": null,
+    "target_ranks": {}
+   },
+   "exact18": {
+    "all_count": 165,
+    "maintenance_hits": 5,
+    "overall_order": "854bc80f401d6fa31f16070af1ebc3aee6d56772167b0a0104951c333fe38628",
+    "conversation_order": "0a0b3d71b4489ea034b21af720d06ffdaef286e7c5d6ca623a3b42ec8a17606e",
+    "quotes": [
+     [
+      "user",
+      18
+     ],
+     [
+      "user",
+      59
+     ],
+     [
+      "assistant",
+      24
+     ]
+    ],
+    "direct": true,
+    "target_ranks": {
+     "18": 1
+    }
+   },
+   "original58": {
+    "all_count": 114,
+    "maintenance_hits": 0,
+    "overall_order": "61f628f8b3372cf62fc9ba93c71f6774945520ce70c1ea5a86b468d74cc11988",
+    "conversation_order": "61f628f8b3372cf62fc9ba93c71f6774945520ce70c1ea5a86b468d74cc11988",
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      17
+     ]
+    ],
+    "direct": false,
+    "target_ranks": {
+     "18": 92
+    }
+   }
+  },
+  "bindings": {
+   "00fd28f7-796d-4afd-bfc0-fb429d11f666": {
+    "name": "kitchen table",
+    "outer": [
+     582
+    ],
+    "eligible": [
+     582
+    ]
+   },
+   "028253d8-a9a6-4aa4-b88d-2ec301404ca4": {
+    "name": "sol",
+    "outer": [
+     240,
+     247,
+     257,
+     266,
+     276,
+     281,
+     290,
+     296,
+     302,
+     309,
+     317,
+     325,
+     334,
+     340,
+     346,
+     355,
+     362,
+     702,
+     710,
+     717,
+     723,
+     728,
+     731,
+     734,
+     737,
+     776,
+     987
+    ],
+    "eligible": [
+     240,
+     247,
+     257,
+     266,
+     276,
+     281,
+     290,
+     296,
+     302,
+     309,
+     317,
+     325,
+     334,
+     340,
+     346,
+     355,
+     362,
+     702,
+     710,
+     717,
+     723,
+     728,
+     731,
+     734,
+     737,
+     776
+    ]
+   },
+   "03969c8d-588d-4884-8322-999810359b75": {
+    "name": "infinitely many room",
+    "outer": [
+     590,
+     940
+    ],
+    "eligible": [
+     590
+    ]
+   },
+   "043e39ad-c316-4718-a7b7-c7a5ec3e6324": {
+    "name": "embroidery",
+    "outer": [
+     497,
+     566
+    ],
+    "eligible": [
+     497,
+     566
+    ]
+   },
+   "048b09aa-357d-4aeb-a7cf-a2ee52fed1bf": {
+    "name": "safety",
+    "outer": [
+     466,
+     489,
+     504,
+     538,
+     1007
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     538
+    ]
+   },
+   "04f4b7ef-d7ca-4a25-873c-eea54235ba5b": {
+    "name": "traveler",
+    "outer": [
+     456,
+     466,
+     474,
+     638,
+     652
+    ],
+    "eligible": [
+     456,
+     466,
+     474,
+     638,
+     652
+    ]
+   },
+   "051578d1-c1be-4b2a-82fe-0f408a3b02b2": {
+    "name": "community",
+    "outer": [
+     803,
+     809,
+     821,
+     917
+    ],
+    "eligible": [
+     803,
+     809,
+     821
+    ]
+   },
+   "064d1ac6-5f9f-455c-95b8-c4483618c4a2": {
+    "name": "celebration",
+    "outer": [
+     466,
+     474,
+     489,
+     504,
+     538
+    ],
+    "eligible": [
+     466,
+     474,
+     489,
+     504,
+     538
+    ]
+   },
+   "068b5a76-4de4-41a4-935e-1244ef435ae0": {
+    "name": "evening",
+    "outer": [
+     773,
+     1027
+    ],
+    "eligible": [
+     773
+    ]
+   },
+   "0717429a-85d4-4e0c-b2b8-fd1c09b9619e": {
+    "name": "observation",
+    "outer": [
+     773,
+     779,
+     918
+    ],
+    "eligible": [
+     773,
+     779
+    ]
+   },
+   "07a74fea-e414-4b9f-b2de-e11f7d6f9766": {
+    "name": "mara tower",
+    "outer": [
+     137
+    ],
+    "eligible": [
+     137
+    ]
+   },
+   "09a943c1-9676-44f4-9ba6-152f4a6551a0": {
+    "name": "bell",
+    "outer": [
+     48,
+     57,
+     77,
+     84,
+     87,
+     240,
+     247,
+     266,
+     276,
+     290,
+     302,
+     309,
+     317,
+     334,
+     399,
+     408,
+     414,
+     419,
+     428,
+     445,
+     566,
+     702,
+     710,
+     723,
+     749,
+     842,
+     845,
+     848,
+     851,
+     958
+    ],
+    "eligible": [
+     48,
+     57,
+     77,
+     84,
+     87,
+     240,
+     247,
+     266,
+     276,
+     290,
+     302,
+     309,
+     317,
+     334,
+     399,
+     408,
+     414,
+     419,
+     428,
+     445,
+     566,
+     702,
+     710,
+     723,
+     749,
+     842,
+     845,
+     848,
+     851
+    ]
+   },
+   "0a345351-e7b4-48a7-849c-63d53dbbad54": {
+    "name": "month",
+    "outer": [
+     818,
+     1013
+    ],
+    "eligible": [
+     818
+    ]
+   },
+   "0b248ba6-e23d-42d5-9c59-dbc30f372225": {
+    "name": "spare bed",
+    "outer": [
+     590
+    ],
+    "eligible": [
+     590
+    ]
+   },
+   "0b2669cf-79fc-4829-8284-2587d2d36952": {
+    "name": "station",
+    "outer": [
+     230
+    ],
+    "eligible": [
+     230
+    ]
+   },
+   "0b593969-954e-4ad5-bf14-b7444d540714": {
+    "name": "ground",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "0e114292-efbc-4ece-b2a0-8ee5b88e563c": {
+    "name": "ambient sound",
+    "outer": [
+     785,
+     969
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "0e88e3c3-250a-48d9-aef4-40a4fb51d256": {
+    "name": "jo",
+    "outer": [
+     872,
+     875,
+     878,
+     881,
+     884,
+     890,
+     893,
+     899,
+     986
+    ],
+    "eligible": [
+     872,
+     875,
+     878,
+     881,
+     884,
+     890,
+     893,
+     899
+    ]
+   },
+   "0ea3df1a-f221-4b25-b222-13e4a4e4a389": {
+    "name": "dot",
+    "outer": [
+     497
+    ],
+    "eligible": [
+     497
+    ]
+   },
+   "0edd32a7-1c2e-496e-acd6-4f2c62daf86f": {
+    "name": "red",
+    "outer": [
+     466,
+     489,
+     504,
+     516,
+     538,
+     991
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     516,
+     538
+    ]
+   },
+   "1082c23e-b248-4967-b8bb-a4ca02a58424": {
+    "name": "team",
+    "outer": [
+     375
+    ],
+    "eligible": [
+     375
+    ]
+   },
+   "127d3c48-cd3b-4b8f-a6d5-b5ede0ed3a62": {
+    "name": "understand i",
+    "outer": [
+     527
+    ],
+    "eligible": [
+     527
+    ]
+   },
+   "131e5417-07d1-4d79-af50-df90fee83023": {
+    "name": "rain",
+    "outer": [
+     355,
+     362,
+     384,
+     392
+    ],
+    "eligible": [
+     355,
+     362,
+     384,
+     392
+    ]
+   },
+   "13ae17b4-704b-404b-9daa-7db12aeea342": {
+    "name": "bowl of water",
+    "outer": [
+     414,
+     419
+    ],
+    "eligible": [
+     414,
+     419
+    ]
+   },
+   "1413601d-9630-4de7-ab3c-caebea56c41d": {
+    "name": "tap",
+    "outer": [
+     896,
+     899,
+     965
+    ],
+    "eligible": [
+     896,
+     899
+    ]
+   },
+   "14d68cd6-d7cf-472b-92a7-3b927c14ebfc": {
+    "name": "silence",
+    "outer": [
+     317,
+     346,
+     546,
+     558,
+     710,
+     770,
+     773,
+     779
+    ],
+    "eligible": [
+     317,
+     346,
+     546,
+     558,
+     710,
+     770,
+     773,
+     779
+    ]
+   },
+   "1535c08c-538e-4200-a55a-2df85d276d90": {
+    "name": "connection",
+    "outer": [
+     710,
+     935
+    ],
+    "eligible": [
+     710
+    ]
+   },
+   "15594881-d577-46ea-a9e5-ea790e20b128": {
+    "name": "infinite hotel",
+    "outer": [
+     615,
+     942
+    ],
+    "eligible": [
+     615
+    ]
+   },
+   "1586adc3-a4ea-4b55-8f77-65e10e6bfcc0": {
+    "name": "grandmother",
+    "outer": [
+     582,
+     1019
+    ],
+    "eligible": [
+     582
+    ]
+   },
+   "15fab88c-2a4b-4ace-a846-1a7c98f88dcf": {
+    "name": "tomorrow",
+    "outer": [
+     346
+    ],
+    "eligible": [
+     346
+    ]
+   },
+   "17ecb90a-b922-4731-af89-c9198409d01b": {
+    "name": "crew",
+    "outer": [
+     375
+    ],
+    "eligible": [
+     375
+    ]
+   },
+   "1932e25b-4e8a-4f76-a86b-08606ae399da": {
+    "name": "kit",
+    "outer": [
+     670,
+     678,
+     686,
+     694,
+     728,
+     740,
+     743,
+     770,
+     773,
+     776
+    ],
+    "eligible": [
+     670,
+     678,
+     686,
+     694,
+     728,
+     740,
+     743,
+     770,
+     773,
+     776
+    ]
+   },
+   "1a08e7ef-2ade-4b66-98ca-e6e3e416f955": {
+    "name": "collaboration",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "1a65969c-f49e-4572-9fe3-02c0497049e6": {
+    "name": "explanation",
+    "outer": [
+     702,
+     912
+    ],
+    "eligible": [
+     702
+    ]
+   },
+   "1b44818b-73db-475c-8520-0f1563faa23d": {
+    "name": "school",
+    "outer": [
+     48,
+     57,
+     77,
+     761,
+     806
+    ],
+    "eligible": [
+     48,
+     57,
+     77,
+     761,
+     806
+    ]
+   },
+   "1c8c66b1-2c3b-45d3-9305-0c0f41c641da": {
+    "name": "village postmaster",
+    "outer": [
+     481
+    ],
+    "eligible": [
+     481
+    ]
+   },
+   "1d64b66d-36f9-4562-8e73-6885ad219e6e": {
+    "name": "mara",
+    "outer": [
+     39,
+     84,
+     87,
+     95,
+     146,
+     355,
+     362,
+     670,
+     678,
+     686,
+     694,
+     812,
+     1055
+    ],
+    "eligible": [
+     39,
+     84,
+     87,
+     95,
+     146,
+     355,
+     362,
+     670,
+     678,
+     686,
+     694,
+     812
+    ]
+   },
+   "1df25c38-6a25-46a0-b799-d06885b58c5a": {
+    "name": "sleeper",
+    "outer": [
+     606,
+     615
+    ],
+    "eligible": [
+     606,
+     615
+    ]
+   },
+   "1e44053d-17f3-4d25-94a5-683766ec196f": {
+    "name": "1",
+    "outer": [
+     851,
+     998
+    ],
+    "eligible": [
+     851
+    ]
+   },
+   "1ef13d53-cf6e-4c5f-a9f6-7f565572a1da": {
+    "name": "yesterday bell",
+    "outer": [
+     740
+    ],
+    "eligible": [
+     740
+    ]
+   },
+   "1f6a53e4-8809-4fcf-a1ba-22b66ff4ad65": {
+    "name": "prize",
+    "outer": [
+     84
+    ],
+    "eligible": [
+     84
+    ]
+   },
+   "1fbc8aea-6bfe-4474-b63e-f465b2fddd4c": {
+    "name": "theoretical concept",
+    "outer": [
+     633,
+     943
+    ],
+    "eligible": [
+     633
+    ]
+   },
+   "2011482f-87da-4adb-be4c-d39aff03b65d": {
+    "name": "60 time",
+    "outer": [
+     791
+    ],
+    "eligible": [
+     791
+    ]
+   },
+   "21717e52-c0a9-4bd7-906b-ce70bb53d0d4": {
+    "name": "day",
+    "outer": [
+     794,
+     1016
+    ],
+    "eligible": [
+     794
+    ]
+   },
+   "238e1262-a3d4-437d-be11-ce7489642d9f": {
+    "name": "campana",
+    "outer": [
+     746,
+     749,
+     752
+    ],
+    "eligible": [
+     746,
+     749,
+     752
+    ]
+   },
+   "23a9be70-76b7-4eba-92ff-69ed06473c4c": {
+    "name": "weight",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "24429ef8-e42e-4029-8ffa-3c552589270c": {
+    "name": "clock error",
+    "outer": [
+     731
+    ],
+    "eligible": [
+     731
+    ]
+   },
+   "256ac781-6dbf-425d-b3c0-d260b296e399": {
+    "name": "vibration",
+    "outer": [
+     399,
+     408,
+     435,
+     445,
+     972
+    ],
+    "eligible": [
+     399,
+     408,
+     435,
+     445
+    ]
+   },
+   "260dd3d5-b72f-4bc9-adde-37aafc0ee30a": {
+    "name": "gangway",
+    "outer": [
+     827,
+     833,
+     845
+    ],
+    "eligible": [
+     827,
+     833,
+     845
+    ]
+   },
+   "268e717a-ac30-4b15-8b74-6f89dd43b90a": {
+    "name": "belonging",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "26b6f9f8-883e-4d66-8e6e-1cca6c1b4630": {
+    "name": "school bell",
+    "outer": [
+     818,
+     821
+    ],
+    "eligible": [
+     818,
+     821
+    ]
+   },
+   "27bc60d1-89df-4d28-b37a-fd2c2954c55d": {
+    "name": "museum label",
+    "outer": [
+     764
+    ],
+    "eligible": [
+     764
+    ]
+   },
+   "2a79ae7f-665b-4ee0-8454-a0d7662b4fea": {
+    "name": "original meaning",
+    "outer": [
+     527
+    ],
+    "eligible": [
+     527
+    ]
+   },
+   "2b158c37-04d5-4333-aa89-9ebd23862905": {
+    "name": "hospitality",
+    "outer": [
+     598
+    ],
+    "eligible": [
+     598
+    ]
+   },
+   "2bf7e10a-6a65-492c-844b-df7944e8c413": {
+    "name": "grater",
+    "outer": [
+     878,
+     881
+    ],
+    "eligible": [
+     878,
+     881
+    ]
+   },
+   "2ce9f2c0-8205-4578-8a4b-e58b1fc439ab": {
+    "name": "grandmother kitchen table",
+    "outer": [
+     574,
+     662
+    ],
+    "eligible": [
+     574,
+     662
+    ]
+   },
+   "2dfb6469-f97d-4055-9f54-f062775ec095": {
+    "name": "boat name",
+    "outer": [
+     764
+    ],
+    "eligible": [
+     764
+    ]
+   },
+   "2e61e3d4-90a1-450c-9099-e8fd280ab17a": {
+    "name": "flag",
+    "outer": [
+     456,
+     474,
+     566,
+     957
+    ],
+    "eligible": [
+     456,
+     474,
+     566
+    ]
+   },
+   "2ea7a708-ffe0-44ed-a0ec-3c890befca20": {
+    "name": "conversation",
+    "outer": [
+     558,
+     925
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "2eb0ed46-68ad-4362-a5c2-a61a56f128f8": {
+    "name": "sourdough starter",
+    "outer": [
+     812,
+     815
+    ],
+    "eligible": [
+     812,
+     815
+    ]
+   },
+   "2ede2651-513f-47f2-81b3-8f4bfd8aca82": {
+    "name": "history",
+    "outer": [
+     821,
+     916
+    ],
+    "eligible": [
+     821
+    ]
+   },
+   "2f6e2209-35d8-49fb-86bd-189b100dd997": {
+    "name": "different frequency",
+    "outer": [
+     222
+    ],
+    "eligible": [
+     222
+    ]
+   },
+   "31c65b35-a227-4c5a-8b08-151eb679a338": {
+    "name": "ringing of the bell",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "32757e93-c5a0-45e3-be8b-c02bbf66c00d": {
+    "name": "air",
+    "outer": [
+     408,
+     428,
+     435,
+     445,
+     466
+    ],
+    "eligible": [
+     408,
+     428,
+     435,
+     445,
+     466
+    ]
+   },
+   "32b88ecd-ee8b-4722-8a8c-492489ad1c38": {
+    "name": "lighthouse beam",
+    "outer": [
+     899
+    ],
+    "eligible": [
+     899
+    ]
+   },
+   "336fe531-5f74-4be0-9380-95fc0cc1e648": {
+    "name": "waves lapping at the shore",
+    "outer": [
+     797
+    ],
+    "eligible": [
+     797
+    ]
+   },
+   "35b86807-3c40-408e-ab54-2dd3318a4144": {
+    "name": "five-second gull call",
+    "outer": [
+     788,
+     964
+    ],
+    "eligible": [
+     788
+    ]
+   },
+   "35eee89f-1874-44f0-8abe-5d1ca4843a9e": {
+    "name": "sound installation",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "36e53e39-b623-4a77-b35d-4a0043b47994": {
+    "name": "house",
+    "outer": [
+     806,
+     1022
+    ],
+    "eligible": [
+     806
+    ]
+   },
+   "370983ec-6a17-4182-a024-9e6c7e11a5bd": {
+    "name": "hotel",
+    "outer": [
+     590,
+     638,
+     652,
+     1023
+    ],
+    "eligible": [
+     590,
+     638,
+     652
+    ]
+   },
+   "381c2bf8-455a-4efb-9fe0-28ac6a869ef5": {
+    "name": "smoother performance",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "38395a36-60d9-4a24-ab07-c9fab73733ea": {
+    "name": "la campana de ayer",
+    "outer": [
+     743
+    ],
+    "eligible": [
+     743
+    ]
+   },
+   "3a2586d0-a374-45d7-b125-5f95a074d061": {
+    "name": "mirror",
+    "outer": [
+     546
+    ],
+    "eligible": [
+     546
+    ]
+   },
+   "3a3b1b89-cffc-4e1d-901a-78cdaf0be348": {
+    "name": "kitchen",
+    "outer": [
+     678,
+     1035
+    ],
+    "eligible": [
+     678
+    ]
+   },
+   "3c4502d9-4734-479b-b1c6-7dc8acdfbbce": {
+    "name": "copper cove",
+    "outer": [
+     26,
+     122,
+     749,
+     767,
+     797,
+     902,
+     905
+    ],
+    "eligible": [
+     26,
+     122,
+     749,
+     767,
+     797,
+     902,
+     905
+    ]
+   },
+   "3d51539d-1e0a-416e-bb63-d5539aea7928": {
+    "name": "juicer",
+    "outer": [
+     878,
+     881
+    ],
+    "eligible": [
+     878,
+     881
+    ]
+   },
+   "3d9963be-21af-4b6d-9f8e-4079dd63d65f": {
+    "name": "peacock tail",
+    "outer": [
+     222,
+     230
+    ],
+    "eligible": [
+     222,
+     230
+    ]
+   },
+   "3ee4b463-e74a-4066-99bb-929067b3142d": {
+    "name": "performance",
+    "outer": [
+     887,
+     975
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "4044841a-45c7-44cd-8845-9853529d75a8": {
+    "name": "heron",
+    "outer": [
+     137,
+     146,
+     746,
+     758
+    ],
+    "eligible": [
+     137,
+     146,
+     746,
+     758
+    ]
+   },
+   "40e03d6f-0c54-4433-9881-aa8a91cea8ff": {
+    "name": "lin",
+    "outer": [
+     872,
+     875,
+     878,
+     881,
+     884,
+     890,
+     893,
+     899
+    ],
+    "eligible": [
+     872,
+     875,
+     878,
+     881,
+     884,
+     890,
+     893,
+     899
+    ]
+   },
+   "410ee973-85fd-427a-a33c-a9723c4b0138": {
+    "name": "word 'now",
+    "outer": [
+     686
+    ],
+    "eligible": [
+     686
+    ]
+   },
+   "41987988-04c9-4ae5-a9b2-8271108e559e": {
+    "name": "one-twelfth of a second",
+    "outer": [
+     791
+    ],
+    "eligible": [
+     791
+    ]
+   },
+   "41b3bce0-202c-499b-a698-9e3adc49da0e": {
+    "name": "carpenter",
+    "outer": [
+     818,
+     821
+    ],
+    "eligible": [
+     818,
+     821
+    ]
+   },
+   "426d4564-ebb0-4bae-9979-7e2d36be46e3": {
+    "name": "night two",
+    "outer": [
+     247,
+     257,
+     266,
+     276
+    ],
+    "eligible": [
+     247,
+     257,
+     266,
+     276
+    ]
+   },
+   "43666d4f-c37d-45a2-984f-ce74db9b5917": {
+    "name": "listening station",
+    "outer": [
+     770,
+     773
+    ],
+    "eligible": [
+     770,
+     773
+    ]
+   },
+   "4435eca2-4eb2-438f-966d-d08382682e2a": {
+    "name": "wood",
+    "outer": [
+     428,
+     435
+    ],
+    "eligible": [
+     428,
+     435
+    ]
+   },
+   "47289312-1e25-4ec8-b3be-1b3ef79e56ea": {
+    "name": "map",
+    "outer": [
+     168
+    ],
+    "eligible": [
+     168
+    ]
+   },
+   "49619dd3-8364-4f72-afc9-d7a386710b17": {
+    "name": "present moment",
+    "outer": [
+     694
+    ],
+    "eligible": [
+     694
+    ]
+   },
+   "49bdeac8-7568-4a69-9ffc-b03ac5443652": {
+    "name": "star",
+    "outer": [
+     686,
+     694
+    ],
+    "eligible": [
+     686,
+     694
+    ]
+   },
+   "4a0dc769-abcb-4e1d-9532-8dde3f62446f": {
+    "name": "fish",
+    "outer": [
+     57,
+     755,
+     758,
+     1037,
+     1038,
+     1039
+    ],
+    "eligible": [
+     57,
+     755,
+     758
+    ]
+   },
+   "4a6e6002-a1c8-4838-857f-674e865c7472": {
+    "name": "ferry",
+    "outer": [
+     678,
+     812,
+     878
+    ],
+    "eligible": [
+     678,
+     812,
+     878
+    ]
+   },
+   "4af492b1-cfb5-49ab-abaf-942ee3674477": {
+    "name": "lack of communication",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "4b0d1fe5-76c8-4af1-a851-af576c5d92cd": {
+    "name": "repetition",
+    "outer": [
+     761,
+     908
+    ],
+    "eligible": [
+     761
+    ]
+   },
+   "4b77cd03-d467-494e-a885-f4d48b3ea67b": {
+    "name": "group",
+    "outer": [
+     375
+    ],
+    "eligible": [
+     375
+    ]
+   },
+   "4c959b6e-83fd-49dc-b931-f7f42e3b1630": {
+    "name": "clear raincoat",
+    "outer": [
+     527
+    ],
+    "eligible": [
+     527
+    ]
+   },
+   "4d52b9b2-8458-48f7-92b2-85267c4b798f": {
+    "name": "evidence",
+    "outer": [
+     702,
+     913
+    ],
+    "eligible": [
+     702
+    ]
+   },
+   "4d6fe603-5a9d-4b3e-8958-cab05df28ee2": {
+    "name": "wooden pole",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "4e7b9825-08b0-4ae7-92fc-01e7f2e1db61": {
+    "name": "table",
+    "outer": [
+     428,
+     445
+    ],
+    "eligible": [
+     428,
+     445
+    ]
+   },
+   "4e87b9bb-4bc3-4b9d-a1ca-abff29d4812f": {
+    "name": "danger",
+    "outer": [
+     466,
+     489,
+     504,
+     538,
+     1006
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     538
+    ]
+   },
+   "4ec6a2d2-f698-4f4a-b668-f57c9b44f63b": {
+    "name": "hand",
+    "outer": [
+     408,
+     435
+    ],
+    "eligible": [
+     408,
+     435
+    ]
+   },
+   "4ef2b5c2-b4f3-4fd1-8ffe-8a466df3ce35": {
+    "name": "night",
+    "outer": [
+     247,
+     686,
+     1029
+    ],
+    "eligible": [
+     247,
+     686
+    ]
+   },
+   "4f431971-59eb-42b7-ac03-9fb686852c99": {
+    "name": "lighthouse keeper",
+    "outer": [
+     26,
+     95,
+     146
+    ],
+    "eligible": [
+     26,
+     95,
+     146
+    ]
+   },
+   "4fa018e1-b620-4315-9046-eb207e800638": {
+    "name": "sea",
+    "outer": [
+     384,
+     392,
+     758
+    ],
+    "eligible": [
+     384,
+     392,
+     758
+    ]
+   },
+   "4fdb22ac-73b1-4fbe-ad17-b76c156a1ddf": {
+    "name": "access",
+    "outer": [
+     652,
+     932
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "50957dbe-6a2f-4333-84e3-6dc89039d562": {
+    "name": "un reloj lento",
+    "outer": [
+     743
+    ],
+    "eligible": [
+     743
+    ]
+   },
+   "50db3cab-011c-4ef1-a932-29d1e07c44e5": {
+    "name": "distance",
+    "outer": [
+     839
+    ],
+    "eligible": [
+     839
+    ]
+   },
+   "51de0a9b-de72-4b94-a553-2b8321165624": {
+    "name": "path of stone",
+    "outer": [
+     137,
+     1041
+    ],
+    "eligible": [
+     137
+    ]
+   },
+   "52472f2e-8159-4a3a-bfe0-65d54cf2aa1a": {
+    "name": "photo",
+    "outer": [
+     77
+    ],
+    "eligible": [
+     77
+    ]
+   },
+   "52d08933-384d-4cd3-8966-72068dbe17ec": {
+    "name": "sophia",
+    "outer": [
+     905
+    ],
+    "eligible": [
+     905
+    ]
+   },
+   "5503307b-e611-4677-b1a3-d6846ade96a2": {
+    "name": "scale",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "554c9b1d-7821-4701-ae42-ad5108f1749b": {
+    "name": "visitor",
+    "outer": [
+     428,
+     435,
+     785
+    ],
+    "eligible": [
+     428,
+     435,
+     785
+    ]
+   },
+   "577cbf32-f9c1-41de-a37e-efdaa2dbc246": {
+    "name": "please touch",
+    "outer": [
+     770
+    ],
+    "eligible": [
+     770
+    ]
+   },
+   "5811a560-3f40-40f7-b62b-f0a759744868": {
+    "name": "station clock",
+    "outer": [
+     728,
+     731
+    ],
+    "eligible": [
+     728,
+     731
+    ]
+   },
+   "581a40ee-42bd-4550-a76c-79873b77785a": {
+    "name": "confusion",
+    "outer": [
+     466,
+     710
+    ],
+    "eligible": [
+     466,
+     710
+    ]
+   },
+   "58c2e5a9-b3a8-436b-a5c7-ece70fb5d593": {
+    "name": "traditions, memories, and connection",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "59af11e2-64ce-4c77-b20b-89ee0e8f468a": {
+    "name": "village",
+    "outer": [
+     456,
+     800,
+     806,
+     809,
+     1049,
+     1050,
+     1051,
+     1057
+    ],
+    "eligible": [
+     456,
+     800,
+     806,
+     809
+    ]
+   },
+   "5a44242f-5402-4e73-b68d-1927b7e4d859": {
+    "name": "safe",
+    "outer": [
+     546,
+     558,
+     924
+    ],
+    "eligible": [
+     546,
+     558
+    ]
+   },
+   "5aa682c7-b35d-48b9-aa17-42d9d11408aa": {
+    "name": "odd stair",
+    "outer": [
+     606,
+     615
+    ],
+    "eligible": [
+     606,
+     615
+    ]
+   },
+   "5ce235b4-2184-47a7-a874-02d0d5c161c8": {
+    "name": "head",
+    "outer": [
+     392
+    ],
+    "eligible": [
+     392
+    ]
+   },
+   "5ce2a03a-9a60-4d67-8d96-522110ca9f26": {
+    "name": "lift",
+    "outer": [
+     633,
+     652
+    ],
+    "eligible": [
+     633,
+     652
+    ]
+   },
+   "5d199aed-9ee9-4c89-b8ef-a9b3e2c8e47d": {
+    "name": "ship",
+    "outer": [
+     39,
+     95
+    ],
+    "eligible": [
+     39,
+     95
+    ]
+   },
+   "5de293ae-eb4a-412e-a9cb-f43fdae1b178": {
+    "name": "previous evening",
+    "outer": [
+     702
+    ],
+    "eligible": [
+     702
+    ]
+   },
+   "5ea69f79-a752-46fd-9abd-7d4fc807c317": {
+    "name": "squeezed half",
+    "outer": [
+     884
+    ],
+    "eligible": [
+     884
+    ]
+   },
+   "5ff6fa7c-21b7-4b6c-9a2e-443a4e34aece": {
+    "name": "color",
+    "outer": [
+     481,
+     566,
+     923
+    ],
+    "eligible": [
+     481,
+     566
+    ]
+   },
+   "606920e4-9525-416d-ae0e-1d5b3668024d": {
+    "name": "past",
+    "outer": [
+     694,
+     821
+    ],
+    "eligible": [
+     694,
+     821
+    ]
+   },
+   "61612b3a-e986-4361-a52d-3f162a8af68c": {
+    "name": "wave",
+    "outer": [
+     384,
+     800,
+     1002
+    ],
+    "eligible": [
+     384,
+     800
+    ]
+   },
+   "61626d63-613d-404c-b8d7-49191c567cfb": {
+    "name": "frequency",
+    "outer": [
+     212,
+     230
+    ],
+    "eligible": [
+     212,
+     230
+    ]
+   },
+   "62831be3-2cae-4ec7-98ae-5b0057ccc443": {
+    "name": "garden",
+    "outer": [
+     95,
+     161,
+     1036
+    ],
+    "eligible": [
+     95,
+     161
+    ]
+   },
+   "656a806a-d9a5-4018-bffb-8b104c16c9b5": {
+    "name": "again",
+    "outer": [
+     113,
+     761
+    ],
+    "eligible": [
+     113,
+     761
+    ]
+   },
+   "65fe4059-7745-4d9c-a338-bc401a73d962": {
+    "name": "el misterio de hoy",
+    "outer": [
+     743
+    ],
+    "eligible": [
+     743
+    ]
+   },
+   "6695b9c9-d521-4fe4-9a4c-817914b94a4e": {
+    "name": "path",
+    "outer": [
+     212
+    ],
+    "eligible": [
+     212
+    ]
+   },
+   "66c1c729-ff18-4338-82db-117eddbcb6bf": {
+    "name": "boat",
+    "outer": [
+     48,
+     57,
+     77,
+     806,
+     827,
+     833,
+     839,
+     842,
+     845,
+     860,
+     863
+    ],
+    "eligible": [
+     48,
+     57,
+     77,
+     806,
+     827,
+     833,
+     839,
+     842,
+     845,
+     860,
+     863
+    ]
+   },
+   "670caddb-6cd5-4509-84a8-d041ac6ea82c": {
+    "name": "complex piece",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "673a1b4b-aa86-4569-914d-e91bb85b1179": {
+    "name": "music",
+    "outer": [
+     884,
+     887
+    ],
+    "eligible": [
+     884,
+     887
+    ]
+   },
+   "688676cf-2838-4037-90f5-dc5c78294cd6": {
+    "name": "slow clock",
+    "outer": [
+     740
+    ],
+    "eligible": [
+     740
+    ]
+   },
+   "69502780-3401-4615-8b30-a9eda6d2af7c": {
+    "name": "sol weather report",
+    "outer": [
+     355,
+     1009
+    ],
+    "eligible": [
+     355
+    ]
+   },
+   "6962045d-fe91-40a6-b610-e82b3b184f08": {
+    "name": "exhibit",
+    "outer": [
+     770,
+     785
+    ],
+    "eligible": [
+     770,
+     785
+    ]
+   },
+   "6a030793-c338-4c97-9fb9-59632fe2e0e4": {
+    "name": "three five-second sound",
+    "outer": [
+     794
+    ],
+    "eligible": [
+     794
+    ]
+   },
+   "6c560235-4c02-4d17-a5f4-350245cd2f1a": {
+    "name": "rope",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "6e0b4180-f197-40a4-856b-6c2dae6c17e1": {
+    "name": "agreement",
+    "outer": [
+     558,
+     910
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "6e49a84f-45be-4c84-b07e-da0ac12c1f92": {
+    "name": "six-second meeting",
+    "outer": [
+     896,
+     962
+    ],
+    "eligible": [
+     896
+    ]
+   },
+   "6e5c0faf-8a03-4a84-ba77-b78b4e62aa28": {
+    "name": "green",
+    "outer": [
+     466,
+     489,
+     504,
+     516,
+     538,
+     546,
+     990
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     516,
+     538,
+     546
+    ]
+   },
+   "6ff50147-64e3-4f27-b741-6a0f4b3daf12": {
+    "name": "today mystery",
+    "outer": [
+     740
+    ],
+    "eligible": [
+     740
+    ]
+   },
+   "70547160-ff16-4ad1-bc3c-3f195363b8be": {
+    "name": "everyday situation",
+    "outer": [
+     558,
+     936
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "707c0d34-45f2-4394-a32b-aebaa46460e3": {
+    "name": "spoon",
+    "outer": [
+     890
+    ],
+    "eligible": [
+     890
+    ]
+   },
+   "71412d4f-83f0-4a60-9336-c2d01895a20e": {
+    "name": "gull call",
+    "outer": [
+     791,
+     963
+    ],
+    "eligible": [
+     791
+    ]
+   },
+   "71a280da-4aae-4158-a8a9-1cc806e721c4": {
+    "name": "night one",
+    "outer": [
+     240,
+     276
+    ],
+    "eligible": [
+     240,
+     276
+    ]
+   },
+   "71d2d500-7777-4c06-aabb-f61e0247bac9": {
+    "name": "sensory experience",
+    "outer": [
+     785,
+     968
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "72df09e2-caf8-433f-abd7-e7cee557b140": {
+    "name": "chemical signal",
+    "outer": [
+     178
+    ],
+    "eligible": [
+     178
+    ]
+   },
+   "73377eb6-66d2-478d-8e69-20602609bb98": {
+    "name": "display",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "734be508-d8f9-4a95-a1a6-e73099e8d011": {
+    "name": "stone path",
+    "outer": [
+     201,
+     1042
+    ],
+    "eligible": [
+     201
+    ]
+   },
+   "73c303e6-2823-4b2d-bb28-e025c33a8c1d": {
+    "name": "bet",
+    "outer": [
+     77
+    ],
+    "eligible": [
+     77
+    ]
+   },
+   "73ee4f0b-b9f9-4824-afba-fbad884012f2": {
+    "name": "cup",
+    "outer": [
+     582,
+     686
+    ],
+    "eligible": [
+     582,
+     686
+    ]
+   },
+   "749f3784-8982-487b-bac0-00c7af879f26": {
+    "name": "glass of juice",
+    "outer": [
+     872,
+     984
+    ],
+    "eligible": [
+     872
+    ]
+   },
+   "7546bc55-e592-4b4c-9320-fe5c69db9446": {
+    "name": "flash",
+    "outer": [
+     497,
+     1048
+    ],
+    "eligible": [
+     497
+    ]
+   },
+   "763f6d3b-c964-4d26-9d42-6a46efc3a4ab": {
+    "name": "school photo",
+    "outer": [
+     57
+    ],
+    "eligible": [
+     57
+    ]
+   },
+   "764d9c4c-6f71-424e-ab5e-7ce90ff1a937": {
+    "name": "second boat",
+    "outer": [
+     818,
+     821,
+     994
+    ],
+    "eligible": [
+     818,
+     821
+    ]
+   },
+   "76557e88-9eef-4c16-8460-75d7bb3d673a": {
+    "name": "assumption",
+    "outer": [
+     624,
+     911
+    ],
+    "eligible": [
+     624
+    ]
+   },
+   "76ffedb5-0305-43e6-a75d-1a41525ead6b": {
+    "name": "thing",
+    "outer": [
+     456
+    ],
+    "eligible": [
+     456
+    ]
+   },
+   "779b875b-eccb-4b6d-9159-bcfd9a77d7da": {
+    "name": "environment",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "77d17ad5-bfe7-4e6c-888f-6f213af3fab2": {
+    "name": "noise",
+    "outer": [
+     384,
+     974
+    ],
+    "eligible": [
+     384
+    ]
+   },
+   "7911b835-2e5e-4d15-b5e5-02c32c49fb66": {
+    "name": "fan",
+    "outer": [
+     212
+    ],
+    "eligible": [
+     212
+    ]
+   },
+   "79484c42-a4e2-4417-bb57-266af978b694": {
+    "name": "observatory",
+    "outer": [
+     686
+    ],
+    "eligible": [
+     686
+    ]
+   },
+   "79a2aafc-8e7d-40e8-82d2-4322ebfd664e": {
+    "name": "bell behavior",
+    "outer": [
+     710
+    ],
+    "eligible": [
+     710
+    ]
+   },
+   "7b16b44d-1d1f-4623-b90b-f2a273e47420": {
+    "name": "wind",
+    "outer": [
+     842,
+     845,
+     848,
+     1000
+    ],
+    "eligible": [
+     842,
+     845,
+     848
+    ]
+   },
+   "7b801baf-5d8d-4669-8fd2-641d58ae2371": {
+    "name": "dash",
+    "outer": [
+     497,
+     1047
+    ],
+    "eligible": [
+     497
+    ]
+   },
+   "7c63143d-b565-4adb-b4e1-ebdce838a09d": {
+    "name": "infinite set",
+    "outer": [
+     598,
+     941
+    ],
+    "eligible": [
+     598
+    ]
+   },
+   "7c6f01b9-050b-41b8-b140-4c49e6d01806": {
+    "name": "broadcast",
+    "outer": [
+     309,
+     317,
+     702,
+     949
+    ],
+    "eligible": [
+     309,
+     317,
+     702
+    ]
+   },
+   "7ce6293d-eb7a-439a-8196-e3412fc866f9": {
+    "name": "second evening",
+    "outer": [
+     770
+    ],
+    "eligible": [
+     770
+    ]
+   },
+   "7f7b3bdd-cdf1-4176-9c68-29d950fbecf2": {
+    "name": "musician",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "8021d8e0-368c-4515-ac38-5215695549d7": {
+    "name": "12 second",
+    "outer": [
+     893,
+     899
+    ],
+    "eligible": [
+     893,
+     899
+    ]
+   },
+   "814a4cc7-2427-4f59-bc93-3ad3a9813399": {
+    "name": "beam",
+    "outer": [
+     896,
+     954
+    ],
+    "eligible": [
+     896
+    ]
+   },
+   "821f1b6f-9d73-40d2-af30-c215443f4f6d": {
+    "name": "6 second",
+    "outer": [
+     893,
+     899
+    ],
+    "eligible": [
+     893,
+     899
+    ]
+   },
+   "82b2e78b-9c68-4214-af9c-c1115dc2cdaa": {
+    "name": "airflow",
+    "outer": [
+     212,
+     1053,
+     1054
+    ],
+    "eligible": [
+     212
+    ]
+   },
+   "84e2c7ce-2606-47e6-86be-703ffa4a58b2": {
+    "name": "tension",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "8862ecf5-fb00-4af6-a946-048af2e65ff5": {
+    "name": "million tiny foot",
+    "outer": [
+     606,
+     615
+    ],
+    "eligible": [
+     606,
+     615
+    ]
+   },
+   "89393e49-d27d-4ea5-b4ca-27887ea7619e": {
+    "name": "minute",
+    "outer": [
+     794,
+     1015
+    ],
+    "eligible": [
+     794
+    ]
+   },
+   "894c0de7-3076-4cc4-8e31-9dfd2a914b6c": {
+    "name": "comfort",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "89d9c4f4-5d9c-4398-b559-d9dc12f22d30": {
+    "name": "sister",
+    "outer": [
+     866
+    ],
+    "eligible": [
+     866
+    ]
+   },
+   "89e44988-5943-4416-8c01-83de9ac28191": {
+    "name": "quality",
+    "outer": [
+     435,
+     1010,
+     1011,
+     1012
+    ],
+    "eligible": [
+     435
+    ]
+   },
+   "8be9144f-1634-472c-a7e5-e2b1aafa2410": {
+    "name": "content",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "8cd4e644-d771-459b-af3e-d98ce73259d7": {
+    "name": "short and long flash",
+    "outer": [
+     481
+    ],
+    "eligible": [
+     481
+    ]
+   },
+   "8d9cd9f0-3f3a-4011-a950-ece81db9d1c3": {
+    "name": "cake",
+    "outer": [
+     872,
+     875,
+     881,
+     979
+    ],
+    "eligible": [
+     872,
+     875,
+     881
+    ]
+   },
+   "8e490aa6-47ac-46ce-96c9-c30efb3c74ee": {
+    "name": "bite",
+    "outer": [
+     755
+    ],
+    "eligible": [
+     755
+    ]
+   },
+   "8e689a1a-6e8e-4798-aa02-c1087d2f51ac": {
+    "name": "scenario",
+    "outer": [
+     558,
+     926
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "8ecb8a1f-535d-4ef5-b345-086ee16c41fb": {
+    "name": "night four",
+    "outer": [
+     257,
+     276
+    ],
+    "eligible": [
+     257,
+     276
+    ]
+   },
+   "8f31228e-0f1c-460d-8546-646bf8453285": {
+    "name": "sol prediction",
+    "outer": [
+     779,
+     1026
+    ],
+    "eligible": [
+     779
+    ]
+   },
+   "8fd334bb-8500-476e-b230-fa03862cf145": {
+    "name": "index",
+    "outer": [
+     770
+    ],
+    "eligible": [
+     770
+    ]
+   },
+   "8fe274fc-3dba-480b-be8c-248493cbb110": {
+    "name": "brightly colored flag",
+    "outer": [
+     466,
+     956
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "909bed27-670d-4176-9a1a-8f5064f79b3a": {
+    "name": "strength",
+    "outer": [
+     435,
+     1011
+    ],
+    "eligible": [
+     435
+    ]
+   },
+   "90d0e13b-e874-4c11-85df-71220e0ef854": {
+    "name": "sand",
+    "outer": [
+     414,
+     419
+    ],
+    "eligible": [
+     414,
+     419
+    ]
+   },
+   "90f82af7-817d-460f-8ae7-41dac4efb46b": {
+    "name": "crew of ant",
+    "outer": [
+     161
+    ],
+    "eligible": [
+     161
+    ]
+   },
+   "910ec32e-a218-4d7d-9976-7831f8b41c37": {
+    "name": "physical house",
+    "outer": [
+     809,
+     1021
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "910f3537-18ef-440e-a5c4-39fb58edd792": {
+    "name": "theme of communication",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "92d73816-d539-4c74-923d-f2f829f30981": {
+    "name": "space",
+    "outer": [
+     652,
+     933
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "9329e2a7-a37e-4d34-8eb1-db779fb59be8": {
+    "name": "captain mara",
+    "outer": [
+     161,
+     606,
+     1056
+    ],
+    "eligible": [
+     161,
+     606
+    ]
+   },
+   "93b86027-fe6b-4982-9b8f-08c2a58420e5": {
+    "name": "worst forecaster",
+    "outer": [
+     734
+    ],
+    "eligible": [
+     734
+    ]
+   },
+   "9483580c-5d3b-4ef4-85a0-88131b5d4720": {
+    "name": "weather condition",
+    "outer": [
+     833,
+     1008
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "96d92461-97b2-4be5-bc2e-97d56f3240ea": {
+    "name": "four",
+    "outer": [
+     497
+    ],
+    "eligible": [
+     497
+    ]
+   },
+   "973e8355-0d77-4d9a-8bf1-75be751a672f": {
+    "name": "docking maneuver",
+    "outer": [
+     860,
+     887
+    ],
+    "eligible": [
+     860,
+     887
+    ]
+   },
+   "97b5d79c-b6bb-4b3c-b2a3-499820dbc9b4": {
+    "name": "sharp jolt",
+    "outer": [
+     414
+    ],
+    "eligible": [
+     414
+    ]
+   },
+   "97fa0db3-2ea8-4284-8b08-c3012ab12d5a": {
+    "name": "spirit of the village",
+    "outer": [
+     803,
+     809
+    ],
+    "eligible": [
+     803,
+     809
+    ]
+   },
+   "9805a5e1-a655-4b4a-a735-cef2d88e060e": {
+    "name": "chao",
+    "outer": [
+     201
+    ],
+    "eligible": [
+     201
+    ]
+   },
+   "980eb34c-f42b-4a64-b9e4-196e544c61ff": {
+    "name": "water",
+    "outer": [
+     384,
+     428,
+     445,
+     755,
+     815,
+     863
+    ],
+    "eligible": [
+     384,
+     428,
+     445,
+     755,
+     815,
+     863
+    ]
+   },
+   "98334b94-ccec-4266-8da5-956f3faf300e": {
+    "name": "person",
+    "outer": [
+     582,
+     800,
+     985,
+     986,
+     987,
+     1018,
+     1019,
+     1055,
+     1056
+    ],
+    "eligible": [
+     582,
+     800
+    ]
+   },
+   "99d3611c-32e4-40b7-9bfb-f632c88af894": {
+    "name": "4",
+    "outer": [
+     851
+    ],
+    "eligible": [
+     851
+    ]
+   },
+   "9a47449b-7688-4d95-adba-1dfc57ea3a16": {
+    "name": "laughter of child playing in the street",
+    "outer": [
+     803
+    ],
+    "eligible": [
+     803
+    ]
+   },
+   "9ac23e2d-c73e-417b-acdb-ac139edaefba": {
+    "name": "taut cloth",
+    "outer": [
+     399
+    ],
+    "eligible": [
+     399
+    ]
+   },
+   "9c0480bd-2f4f-4aa0-a153-ffd9bbf882c0": {
+    "name": "texture",
+    "outer": [
+     399,
+     921
+    ],
+    "eligible": [
+     399
+    ]
+   },
+   "9c05f2ff-4a6b-4629-aa41-0377cfd6a879": {
+    "name": "gap",
+    "outer": [
+     186,
+     201,
+     839
+    ],
+    "eligible": [
+     186,
+     201,
+     839
+    ]
+   },
+   "9c1a98e5-8606-469b-a618-4ac093bddc10": {
+    "name": "historian",
+    "outer": [
+     734
+    ],
+    "eligible": [
+     734
+    ]
+   },
+   "9d4513c6-55b5-4adb-a3ca-7c75922537a3": {
+    "name": "villager",
+    "outer": [
+     466,
+     474,
+     803,
+     821
+    ],
+    "eligible": [
+     466,
+     474,
+     803,
+     821
+    ]
+   },
+   "9db7ae63-8df8-41e2-80db-d5e46eeaa100": {
+    "name": "stone",
+    "outer": [
+     168,
+     186,
+     201
+    ],
+    "eligible": [
+     168,
+     186,
+     201
+    ]
+   },
+   "9ef6492a-1eb0-4268-a05d-a444af44ee2b": {
+    "name": "practical constraint",
+    "outer": [
+     633,
+     937
+    ],
+    "eligible": [
+     633
+    ]
+   },
+   "9ef8aa0e-a4a8-44de-ad8e-7ab223cd259d": {
+    "name": "blue",
+    "outer": [
+     466,
+     489,
+     504,
+     516,
+     538,
+     989
+    ],
+    "eligible": [
+     466,
+     489,
+     504,
+     516,
+     538
+    ]
+   },
+   "9f68d5e7-6124-4a02-affa-f760b99af584": {
+    "name": "listener",
+    "outer": [
+     230,
+     950
+    ],
+    "eligible": [
+     230
+    ]
+   },
+   "a0035070-323b-441e-b29b-bde596079895": {
+    "name": "applause",
+    "outer": [
+     392
+    ],
+    "eligible": [
+     392
+    ]
+   },
+   "a0867f64-fe4b-4997-af97-2ddc798f9e1d": {
+    "name": "-.",
+    "outer": [
+     516
+    ],
+    "eligible": [
+     516
+    ]
+   },
+   "a134a552-9b52-4c54-b190-be54b69eb010": {
+    "name": "number above 99",
+    "outer": [
+     624
+    ],
+    "eligible": [
+     624
+    ]
+   },
+   "a1910bc0-2b09-443b-bae9-5bab6ed20edf": {
+    "name": "badge",
+    "outer": [
+     497,
+     785,
+     955
+    ],
+    "eligible": [
+     497,
+     785
+    ]
+   },
+   "a1f533c5-a6a7-4eee-aecb-964e03504b13": {
+    "name": "door",
+    "outer": [
+     57
+    ],
+    "eligible": [
+     57
+    ]
+   },
+   "a2448ec0-5b2e-4751-bb62-1c2a0d846dde": {
+    "name": "cloud",
+    "outer": [
+     466,
+     1001
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "a2e31c18-64e4-4440-8dee-1203e82bc3d6": {
+    "name": "mother",
+    "outer": [
+     812,
+     1018
+    ],
+    "eligible": [
+     812
+    ]
+   },
+   "a2fc70e5-fc46-4c5c-948a-d3dd7000d25d": {
+    "name": "umbrella",
+    "outer": [
+     392,
+     1044,
+     1045,
+     1046
+    ],
+    "eligible": [
+     392
+    ]
+   },
+   "a3173b42-b221-4f7c-a9fa-19530d215ea5": {
+    "name": "method",
+    "outer": [
+     334,
+     919
+    ],
+    "eligible": [
+     334
+    ]
+   },
+   "a4c66c8a-5bee-482a-be5a-17970cd0699b": {
+    "name": "experience of infinity",
+    "outer": [
+     652,
+     944
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "a4e2a4f2-0c12-4b90-ab8a-949417136401": {
+    "name": "finger",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "a69004dd-7eb3-46b5-ac1b-5cc015c64ebf": {
+    "name": "juice",
+    "outer": [
+     875,
+     881,
+     983
+    ],
+    "eligible": [
+     875,
+     881
+    ]
+   },
+   "a6dfdaf6-cbaa-4e49-bf62-cf9a84f2413c": {
+    "name": "misinterpretation",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "a8305180-2962-44e7-b513-86d9406d1433": {
+    "name": "extra cup",
+    "outer": [
+     574,
+     662,
+     678
+    ],
+    "eligible": [
+     574,
+     662,
+     678
+    ]
+   },
+   "a875bd84-1a09-4134-889a-86cc01159777": {
+    "name": "captain",
+    "outer": [
+     137,
+     146,
+     866,
+     890
+    ],
+    "eligible": [
+     137,
+     146,
+     866,
+     890
+    ]
+   },
+   "a92092c7-51c0-46f1-a17c-3bee797651b9": {
+    "name": "future prediction",
+    "outer": [
+     334
+    ],
+    "eligible": [
+     334
+    ]
+   },
+   "a9f2d15f-a626-47f9-affb-a98edb866340": {
+    "name": "vibrant life",
+    "outer": [
+     803
+    ],
+    "eligible": [
+     803
+    ]
+   },
+   "a9f4dff0-0bf9-4f01-9494-fbef91e2477f": {
+    "name": "harbor",
+    "outer": [
+     863,
+     993
+    ],
+    "eligible": [
+     863
+    ]
+   },
+   "ab279e5c-ce94-4711-8580-55ed81016b79": {
+    "name": "context",
+    "outer": [
+     474,
+     566,
+     922
+    ],
+    "eligible": [
+     474,
+     566
+    ]
+   },
+   "acbddb1d-072f-499b-ac81-90132585a6ad": {
+    "name": "night eight",
+    "outer": [
+     717,
+     723,
+     728,
+     731
+    ],
+    "eligible": [
+     717,
+     723,
+     728,
+     731
+    ]
+   },
+   "ae3b73b0-f6b5-466e-ba2b-5347991e5b8e": {
+    "name": "energy",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "ae65667c-5f79-4047-955c-5596d2506554": {
+    "name": "time",
+    "outer": [
+     694,
+     737,
+     890,
+     934
+    ],
+    "eligible": [
+     694,
+     737,
+     890
+    ]
+   },
+   "ae6a1931-df80-4970-a59d-3fff2853a5da": {
+    "name": "another port",
+    "outer": [
+     809,
+     995
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "aee0164b-0ff5-427e-9bb9-f1a14db6fe0a": {
+    "name": "reality",
+    "outer": [
+     694,
+     938
+    ],
+    "eligible": [
+     694
+    ]
+   },
+   "af550717-abcf-4c65-853a-9c6ff0b41898": {
+    "name": "scent",
+    "outer": [
+     178,
+     186,
+     201
+    ],
+    "eligible": [
+     178,
+     186,
+     201
+    ]
+   },
+   "af59be38-b21f-4253-b323-894f18d5f874": {
+    "name": "yellow umbrella",
+    "outer": [
+     137,
+     146,
+     355,
+     362,
+     375,
+     474,
+     1046
+    ],
+    "eligible": [
+     137,
+     146,
+     355,
+     362,
+     375,
+     474
+    ]
+   },
+   "afbdbe38-1412-484d-b90e-80f72d0571d4": {
+    "name": "pheromone",
+    "outer": [
+     178
+    ],
+    "eligible": [
+     178
+    ]
+   },
+   "aff0dbb9-d7da-4864-bb51-254a227ce578": {
+    "name": "yellow",
+    "outer": [
+     456,
+     992
+    ],
+    "eligible": [
+     456
+    ]
+   },
+   "b19886f8-bd16-4a19-b73e-15ae7483b0f8": {
+    "name": "bakery",
+    "outer": [
+     866
+    ],
+    "eligible": [
+     866
+    ]
+   },
+   "b19be7ec-5a52-4c5e-909e-d10e4fabb5c2": {
+    "name": "same game",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "b1e8a9f7-7dd4-4036-8571-8d92f5fd6bad": {
+    "name": "unsure",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "b2058617-716b-4b1b-81ff-5d953a23dd5e": {
+    "name": "sound",
+    "outer": [
+     384,
+     428,
+     435,
+     445,
+     785,
+     973
+    ],
+    "eligible": [
+     384,
+     428,
+     435,
+     445,
+     785
+    ]
+   },
+   "b22b56eb-7a43-4188-9454-cc12e936d5cb": {
+    "name": "visiting captain",
+    "outer": [
+     869
+    ],
+    "eligible": [
+     869
+    ]
+   },
+   "b310af31-77a7-4a0c-9f3e-73f32d18e3dc": {
+    "name": "postcard",
+    "outer": [
+     113,
+     456,
+     746
+    ],
+    "eligible": [
+     113,
+     456,
+     746
+    ]
+   },
+   "b37dc0f8-a08f-46f5-88b7-2673a87e64a2": {
+    "name": "festival",
+    "outer": [
+     474,
+     1052
+    ],
+    "eligible": [
+     474
+    ]
+   },
+   "b3d915fb-204e-40e0-95d4-12c42b1b0a27": {
+    "name": "important message",
+    "outer": [
+     474
+    ],
+    "eligible": [
+     474
+    ]
+   },
+   "b49760aa-53e9-43c8-ae3e-94d7c7664d94": {
+    "name": "obstacle",
+    "outer": [
+     833,
+     1004
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "b5443b7f-54ed-43fd-a6ca-2b49a6c33ba1": {
+    "name": "recorder",
+    "outer": [
+     281,
+     290
+    ],
+    "eligible": [
+     281,
+     290
+    ]
+   },
+   "b6e2ac1c-2476-45b5-bc36-89aa6dd68496": {
+    "name": "voice",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "ba707965-891d-4c07-8a3d-ddf07107e9e2": {
+    "name": "fruit",
+    "outer": [
+     881,
+     884,
+     978
+    ],
+    "eligible": [
+     881,
+     884
+    ]
+   },
+   "ba98d123-9513-49dd-9da5-1ab43c74af1e": {
+    "name": "flour",
+    "outer": [
+     815,
+     980
+    ],
+    "eligible": [
+     815
+    ]
+   },
+   "bae7f457-7791-4759-9c2f-1ad1dc020d02": {
+    "name": "visual element",
+    "outer": [
+     785
+    ],
+    "eligible": [
+     785
+    ]
+   },
+   "bb7766a5-5b17-431b-87a7-b74a8b052fbd": {
+    "name": "port",
+    "outer": [
+     806,
+     866,
+     996
+    ],
+    "eligible": [
+     806,
+     866
+    ]
+   },
+   "bc8f25a5-e572-4224-9846-f39c80964507": {
+    "name": "child",
+    "outer": [
+     806,
+     809,
+     827
+    ],
+    "eligible": [
+     806,
+     809,
+     827
+    ]
+   },
+   "bcbacd06-664e-435b-b25a-596fe41ce3ab": {
+    "name": "mathematician",
+    "outer": [
+     590,
+     606,
+     624
+    ],
+    "eligible": [
+     590,
+     606,
+     624
+    ]
+   },
+   "bd759a19-6554-4834-af52-90ff80e3499e": {
+    "name": "lack of understanding",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "bdec82b0-51ab-4b66-b2cb-6b9ce9630200": {
+    "name": "minnow",
+    "outer": [
+     65,
+     77,
+     767,
+     818,
+     821
+    ],
+    "eligible": [
+     65,
+     77,
+     767,
+     818,
+     821
+    ]
+   },
+   "bf33d9d4-cb5a-4bba-a95a-2cdf5da69639": {
+    "name": "uncertainty",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "bff4f76e-aee3-41ab-931f-378508cd75b2": {
+    "name": "pulse",
+    "outer": [
+     408,
+     971
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "c11b50fa-7b99-4760-8bc1-871db81ffc11": {
+    "name": "curl",
+    "outer": [
+     881
+    ],
+    "eligible": [
+     881
+    ]
+   },
+   "c2d28935-b6b5-4a2b-bf05-ea37f46a4515": {
+    "name": "hilbert hotel",
+    "outer": [
+     598,
+     633
+    ],
+    "eligible": [
+     598,
+     633
+    ]
+   },
+   "c3dc073b-c045-414c-a9f7-59c48546e924": {
+    "name": "prediction",
+    "outer": [
+     334,
+     710,
+     737,
+     773
+    ],
+    "eligible": [
+     334,
+     710,
+     737,
+     773
+    ]
+   },
+   "c3fc31e3-98a8-4ed1-88b1-6d77d6bd53f9": {
+    "name": "expedition",
+    "outer": [
+     375
+    ],
+    "eligible": [
+     375
+    ]
+   },
+   "c49b08d6-fb40-45b9-b7ac-332dc5b1e252": {
+    "name": "outcome",
+    "outer": [
+     281,
+     710,
+     976
+    ],
+    "eligible": [
+     281,
+     710
+    ]
+   },
+   "c4d502bf-f24c-4b10-9fb5-dab0b2a94af7": {
+    "name": "empty space",
+    "outer": [
+     803
+    ],
+    "eligible": [
+     803
+    ]
+   },
+   "c4d7d30d-b146-4427-93bf-52d1f5444e97": {
+    "name": "ten listener",
+    "outer": [
+     222
+    ],
+    "eligible": [
+     222
+    ]
+   },
+   "c587ab6d-2bbe-4676-84d5-78e72a37cfed": {
+    "name": "warning",
+    "outer": [
+     474,
+     1005
+    ],
+    "eligible": [
+     474
+    ]
+   },
+   "c58a2be7-0f72-4104-9056-5e96c33df445": {
+    "name": "specific location",
+    "outer": [
+     809
+    ],
+    "eligible": [
+     809
+    ]
+   },
+   "c5e88f28-b1f0-478a-ac37-114905b34df4": {
+    "name": "windowsill",
+    "outer": [
+     678,
+     952
+    ],
+    "eligible": [
+     678
+    ]
+   },
+   "c658e9b2-93b1-4ea2-a392-4b48583eccf5": {
+    "name": "new path",
+    "outer": [
+     201,
+     1043
+    ],
+    "eligible": [
+     201
+    ]
+   },
+   "c66621cb-64fc-4d5e-be4e-572816fc7154": {
+    "name": "real treasure",
+    "outer": [
+     755
+    ],
+    "eligible": [
+     755
+    ]
+   },
+   "c66e1720-afdf-4f11-a176-6d32212017a7": {
+    "name": "number",
+    "outer": [
+     633,
+     931
+    ],
+    "eligible": [
+     633
+    ]
+   },
+   "c7119d57-4bb1-41aa-9d85-f0c95f418924": {
+    "name": "hotel lift",
+    "outer": [
+     624
+    ],
+    "eligible": [
+     624
+    ]
+   },
+   "c750f629-e2b5-43cd-8383-ec0827c60165": {
+    "name": "walnut shell",
+    "outer": [
+     392
+    ],
+    "eligible": [
+     392
+    ]
+   },
+   "c803899a-2eba-4fab-a4fa-76bb4b796918": {
+    "name": "pattern",
+    "outer": [
+     334,
+     481,
+     920
+    ],
+    "eligible": [
+     334,
+     481
+    ]
+   },
+   "c817719d-4b44-4a2a-a4e2-00c0161029cb": {
+    "name": "ring",
+    "outer": [
+     281,
+     325,
+     334,
+     346,
+     770,
+     773,
+     966
+    ],
+    "eligible": [
+     281,
+     325,
+     334,
+     346,
+     770,
+     773
+    ]
+   },
+   "c91f7c01-db82-4a4b-89bf-7ae27fecf2c6": {
+    "name": "game",
+    "outer": [
+     806
+    ],
+    "eligible": [
+     806
+    ]
+   },
+   "c9b9d55c-a8bf-4558-a0c2-2ae1467c5d62": {
+    "name": "rim",
+    "outer": [
+     428
+    ],
+    "eligible": [
+     428
+    ]
+   },
+   "ca042da5-898f-42eb-ac49-82a971ac324b": {
+    "name": "cove",
+    "outer": [
+     113,
+     702,
+     710,
+     734,
+     785,
+     788,
+     1031,
+     1032
+    ],
+    "eligible": [
+     113,
+     702,
+     710,
+     734,
+     785,
+     788
+    ]
+   },
+   "ca28b1b7-f72c-405d-b4e1-048c7edabea9": {
+    "name": "old school bell",
+    "outer": [
+     39,
+     95
+    ],
+    "eligible": [
+     39,
+     95
+    ]
+   },
+   "ca33d4ea-e928-4c85-8c96-62d1c694475f": {
+    "name": "theoretical concept of infinity",
+    "outer": [
+     652,
+     945
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "cafd3b79-7a95-4c13-ba24-0f6fa53a98ce": {
+    "name": "1932",
+    "outer": [
+     65
+    ],
+    "eligible": [
+     65
+    ]
+   },
+   "cb77da2f-6271-416e-bf1f-1d01e35e85b1": {
+    "name": "movement points",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "cc134ea4-9ab2-46b6-99c3-d7f53efadb02": {
+    "name": "orange",
+    "outer": [
+     866,
+     869,
+     872,
+     875,
+     878,
+     881
+    ],
+    "eligible": [
+     866,
+     869,
+     872,
+     875,
+     878,
+     881
+    ]
+   },
+   "cc77308e-72ff-4791-8de4-b5f30c3fd81f": {
+    "name": "even number",
+    "outer": [
+     606
+    ],
+    "eligible": [
+     606
+    ]
+   },
+   "cd211ef8-532e-4687-befe-54ab98143a9a": {
+    "name": "shiny bell",
+    "outer": [
+     755
+    ],
+    "eligible": [
+     755
+    ]
+   },
+   "ce9084ba-e95b-48d0-a0cc-7d9a9744ae4f": {
+    "name": "old plank",
+    "outer": [
+     818,
+     821
+    ],
+    "eligible": [
+     818,
+     821
+    ]
+   },
+   "ceb6d274-fd69-425f-9b63-4af13983729d": {
+    "name": "tiny fish",
+    "outer": [
+     39,
+     1038
+    ],
+    "eligible": [
+     39
+    ]
+   },
+   "cf4ca1ad-9003-4314-b253-d3a660b0e366": {
+    "name": "sign",
+    "outer": [
+     57,
+     624,
+     633,
+     827,
+     959
+    ],
+    "eligible": [
+     57,
+     624,
+     633,
+     827
+    ]
+   },
+   "cf9c23db-9650-4169-a035-8c6a2586ffbc": {
+    "name": "two flash",
+    "outer": [
+     481
+    ],
+    "eligible": [
+     481
+    ]
+   },
+   "d0d448a5-d410-4406-a185-026c27d67678": {
+    "name": "dusk",
+    "outer": [
+     240,
+     1030
+    ],
+    "eligible": [
+     240
+    ]
+   },
+   "d25aa4e4-4877-4218-88e9-4aebe58bf1be": {
+    "name": "simple exercise",
+    "outer": [
+     887
+    ],
+    "eligible": [
+     887
+    ]
+   },
+   "d26041f0-6378-4e4f-84ab-aff9bcd0d273": {
+    "name": "brass",
+    "outer": [
+     752,
+     755
+    ],
+    "eligible": [
+     752,
+     755
+    ]
+   },
+   "d2733481-a386-4b8d-9e11-2022eaaaac5f": {
+    "name": "cluster of ant",
+    "outer": [
+     201
+    ],
+    "eligible": [
+     201
+    ]
+   },
+   "d3239882-6200-48a3-b9e7-7a1af708ffae": {
+    "name": "signal",
+    "outer": [
+     212,
+     230,
+     566,
+     953,
+     954,
+     955,
+     956,
+     957,
+     958,
+     959,
+     960,
+     1047,
+     1048,
+     1062
+    ],
+    "eligible": [
+     212,
+     230,
+     566
+    ]
+   },
+   "d3f44a3a-47c4-416f-9a91-6881592228e5": {
+    "name": "gathering",
+    "outer": [
+     662
+    ],
+    "eligible": [
+     662
+    ]
+   },
+   "d4a49e06-a3f6-4367-a7c3-e9e03991a6ed": {
+    "name": "winter",
+    "outer": [
+     678
+    ],
+    "eligible": [
+     678
+    ]
+   },
+   "d4bd8629-af0e-4fe5-9bc7-5313403ce198": {
+    "name": "sensation",
+    "outer": [
+     408,
+     967,
+     968,
+     969,
+     970,
+     971,
+     972,
+     973,
+     974
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "d59176f8-ba5a-45e5-8354-0eef4c7f19e6": {
+    "name": "2 second",
+    "outer": [
+     893,
+     899
+    ],
+    "eligible": [
+     893,
+     899
+    ]
+   },
+   "d6766e45-ed55-4448-bbe7-cd39c6e9fc57": {
+    "name": "stitch",
+    "outer": [
+     497,
+     566
+    ],
+    "eligible": [
+     497,
+     566
+    ]
+   },
+   "d6d37c0b-e371-40e6-be22-482c6751f2c6": {
+    "name": "rowan notebook",
+    "outer": [
+     590
+    ],
+    "eligible": [
+     590
+    ]
+   },
+   "d7fd9935-6934-4ae3-9cc4-b55b8047038e": {
+    "name": "eight light-year",
+    "outer": [
+     686,
+     694
+    ],
+    "eligible": [
+     686,
+     694
+    ]
+   },
+   "d9b59160-f568-4413-96cf-18402d41db4a": {
+    "name": "plank",
+    "outer": [
+     818
+    ],
+    "eligible": [
+     818
+    ]
+   },
+   "da9afd16-264c-4fb6-a90d-9663ba93ff99": {
+    "name": "pip",
+    "outer": [
+     240,
+     247,
+     257,
+     266,
+     276,
+     281,
+     290,
+     296,
+     302,
+     776
+    ],
+    "eligible": [
+     240,
+     247,
+     257,
+     266,
+     276,
+     281,
+     290,
+     296,
+     302,
+     776
+    ]
+   },
+   "dbc2e7dd-c017-443f-b71d-f4c495f4ee61": {
+    "name": "resource management",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "dbcec756-1094-4623-857c-208e6051a2c4": {
+    "name": "tower",
+    "outer": [
+     281,
+     290
+    ],
+    "eligible": [
+     281,
+     290
+    ]
+   },
+   "dbfefaf2-852e-4449-a698-b70262445ae9": {
+    "name": "fan shape",
+    "outer": [
+     222
+    ],
+    "eligible": [
+     222
+    ]
+   },
+   "dcb2ff09-1756-4494-8e85-5941877a704f": {
+    "name": "brass bell",
+    "outer": [
+     26,
+     95,
+     758,
+     785
+    ],
+    "eligible": [
+     26,
+     95,
+     758,
+     785
+    ]
+   },
+   "dd1b0f43-5fc0-4730-a650-bb5803154f80": {
+    "name": "hour",
+    "outer": [
+     794,
+     1014
+    ],
+    "eligible": [
+     794
+    ]
+   },
+   "dd467aea-3461-422f-8a11-24eb401b9fa5": {
+    "name": "radio station",
+    "outer": [
+     212,
+     948
+    ],
+    "eligible": [
+     212
+    ]
+   },
+   "de09e5d0-6b61-4840-b9e5-f70196a5a097": {
+    "name": "disengaged",
+    "outer": [
+     558
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "df26e53e-8cef-4cb0-8bab-ba77b7afb8c2": {
+    "name": "5",
+    "outer": [
+     851
+    ],
+    "eligible": [
+     851
+    ]
+   },
+   "dfa9489d-c0ce-49a4-975f-bbbcd8ab6f60": {
+    "name": "peel",
+    "outer": [
+     881
+    ],
+    "eligible": [
+     881
+    ]
+   },
+   "dfd5ff5a-a132-4d07-80e4-fa9fadc84e78": {
+    "name": "oar",
+    "outer": [
+     842
+    ],
+    "eligible": [
+     842
+    ]
+   },
+   "e23b864d-ee75-401a-8c89-7ca1ed4fff3b": {
+    "name": "thick fog",
+    "outer": [
+     466
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "e258618b-82c2-4975-a23e-93a7e851beaf": {
+    "name": "cove forecaster",
+    "outer": [
+     737
+    ],
+    "eligible": [
+     737
+    ]
+   },
+   "e2ae108f-27af-40a2-a35a-5a0b0a815530": {
+    "name": "3",
+    "outer": [
+     839,
+     851
+    ],
+    "eligible": [
+     839,
+     851
+    ]
+   },
+   "e32686bb-520a-4680-b709-31fef32e246f": {
+    "name": "wooden table",
+    "outer": [
+     414,
+     419,
+     435
+    ],
+    "eligible": [
+     414,
+     419,
+     435
+    ]
+   },
+   "e3919a1a-e25a-411f-a9d2-4e3ba71a2b90": {
+    "name": "island",
+    "outer": [
+     122
+    ],
+    "eligible": [
+     122
+    ]
+   },
+   "e48c82ec-7b62-4ccf-9313-42c188d555ee": {
+    "name": "colony",
+    "outer": [
+     178
+    ],
+    "eligible": [
+     178
+    ]
+   },
+   "e5a42f7d-69e0-44f2-9174-b9ac542401e3": {
+    "name": "tracing paper",
+    "outer": [
+     325
+    ],
+    "eligible": [
+     325
+    ]
+   },
+   "e793f0b7-721e-40ae-a212-9ff4d7b51635": {
+    "name": "question",
+    "outer": [
+     558,
+     927
+    ],
+    "eligible": [
+     558
+    ]
+   },
+   "e7f910d1-c932-448e-9e1f-f0496ff707ee": {
+    "name": "tabletop game",
+    "outer": [
+     833
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "e90fc3b3-eefc-4131-8040-3f3ae7b02191": {
+    "name": "tonight",
+    "outer": [
+     290,
+     325,
+     1028
+    ],
+    "eligible": [
+     290,
+     325
+    ]
+   },
+   "e93d6cb1-853e-47bb-b10c-733e0d31c85c": {
+    "name": "ant",
+    "outer": [
+     168,
+     178,
+     186,
+     201,
+     212,
+     230,
+     375,
+     392,
+     606,
+     615
+    ],
+    "eligible": [
+     168,
+     178,
+     186,
+     201,
+     212,
+     230,
+     375,
+     392,
+     606,
+     615
+    ]
+   },
+   "e99830e1-dff4-4999-8160-56f1af38ac6c": {
+    "name": "three known message",
+    "outer": [
+     481
+    ],
+    "eligible": [
+     481
+    ]
+   },
+   "e99c606d-91eb-48df-9d41-25f9609708fc": {
+    "name": "drum",
+    "outer": [
+     399
+    ],
+    "eligible": [
+     399
+    ]
+   },
+   "e9b6896f-902e-4913-b97c-518c205078dc": {
+    "name": "nature",
+    "outer": [
+     615,
+     930
+    ],
+    "eligible": [
+     615
+    ]
+   },
+   "ebac1424-a85c-4d4e-abe7-22c00ac2af68": {
+    "name": "five out of five",
+    "outer": [
+     317
+    ],
+    "eligible": [
+     317
+    ]
+   },
+   "ebce72ba-f3b0-4c85-a1d7-80dba36eb352": {
+    "name": "remote mountain village",
+    "outer": [
+     466,
+     1050
+    ],
+    "eligible": [
+     466
+    ]
+   },
+   "ec8a7b97-8ca1-4228-a18a-1ca79e2a1d8a": {
+    "name": "paper",
+    "outer": [
+     728
+    ],
+    "eligible": [
+     728
+    ]
+   },
+   "ecaee34d-5fdd-4025-b920-184c970af820": {
+    "name": "food",
+    "outer": [
+     230,
+     977,
+     978,
+     979,
+     980,
+     981
+    ],
+    "eligible": [
+     230
+    ]
+   },
+   "f02d81ba-bad0-4342-a0d4-8faa8c33fcd6": {
+    "name": "tide",
+    "outer": [
+     186
+    ],
+    "eligible": [
+     186
+    ]
+   },
+   "f0f3a74e-41c7-4e6b-a1ff-a721c6e4fa66": {
+    "name": "first night",
+    "outer": [
+     702
+    ],
+    "eligible": [
+     702
+    ]
+   },
+   "f16ff19c-87b1-4ac3-af14-874dc6128557": {
+    "name": "coincidence",
+    "outer": [
+     334,
+     909
+    ],
+    "eligible": [
+     334
+    ]
+   },
+   "f3781152-60f1-4d3e-a477-2c0c3b8ae277": {
+    "name": "path of sound travel",
+    "outer": [
+     435
+    ],
+    "eligible": [
+     435
+    ]
+   },
+   "f5cfbe51-25d2-4ab4-8c75-e3afe77e05fa": {
+    "name": "surface",
+    "outer": [
+     408,
+     1033,
+     1034
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "f6b94131-7d7d-436e-96f9-9591e0d98a14": {
+    "name": "tactile museum exhibit",
+    "outer": [
+     414
+    ],
+    "eligible": [
+     414
+    ]
+   },
+   "f7352c88-d4ef-4c96-a72d-820237275786": {
+    "name": "five-second",
+    "outer": [
+     791
+    ],
+    "eligible": [
+     791
+    ]
+   },
+   "f8519953-b54a-4d07-8169-5bc2741cb321": {
+    "name": "window",
+    "outer": [
+     896
+    ],
+    "eligible": [
+     896
+    ]
+   },
+   "f895afca-2046-47a5-b489-690fab04fbf8": {
+    "name": "infinite possibility",
+    "outer": [
+     652,
+     946
+    ],
+    "eligible": [
+     652
+    ]
+   },
+   "f92b5587-d7cb-410a-85e2-71351a4dbaa7": {
+    "name": "pip prediction",
+    "outer": [
+     779,
+     1025
+    ],
+    "eligible": [
+     779
+    ]
+   },
+   "f93b99f9-30de-4e76-b969-ccf4e19b34fb": {
+    "name": "message",
+    "outer": [
+     558,
+     566,
+     928
+    ],
+    "eligible": [
+     558,
+     566
+    ]
+   },
+   "f973a363-5d29-4787-be78-1a6b6de59b64": {
+    "name": "hum",
+    "outer": [
+     408,
+     414
+    ],
+    "eligible": [
+     408,
+     414
+    ]
+   },
+   "fa2fa95e-a0c3-46b1-a925-a04ffa0dad6b": {
+    "name": "crumb",
+    "outer": [
+     168,
+     178,
+     230
+    ],
+    "eligible": [
+     168,
+     178,
+     230
+    ]
+   },
+   "fa7b4735-957e-4fe2-b38c-bc4cfb27f2d2": {
+    "name": "i don't understand",
+    "outer": [
+     481,
+     489,
+     504,
+     516,
+     527,
+     538,
+     546,
+     558
+    ],
+    "eligible": [
+     481,
+     489,
+     504,
+     516,
+     527,
+     538,
+     546,
+     558
+    ]
+   },
+   "faa67ba3-5e68-4822-beac-2f41148ae9be": {
+    "name": "24 hour",
+    "outer": [
+     728,
+     731,
+     794,
+     1017
+    ],
+    "eligible": [
+     728,
+     731,
+     794
+    ]
+   },
+   "fb14418d-ed9c-4269-b577-98a4ea218e4f": {
+    "name": "challenge",
+    "outer": [
+     833,
+     1003
+    ],
+    "eligible": [
+     833
+    ]
+   },
+   "fb1567a9-23be-46c7-af24-9648417845f7": {
+    "name": "jolt",
+    "outer": [
+     408
+    ],
+    "eligible": [
+     408
+    ]
+   },
+   "fbafe75c-feb2-4f96-9101-9938932ed343": {
+    "name": "fragrant curl",
+    "outer": [
+     872
+    ],
+    "eligible": [
+     872
+    ]
+   },
+   "fd5242db-6ebe-4b07-af02-db94a2dd7eac": {
+    "name": "present",
+    "outer": [
+     821,
+     915
+    ],
+    "eligible": [
+     821
+    ]
+   },
+   "fdd064a8-667f-4ed1-bb24-42b127b90ad6": {
+    "name": "infinity",
+    "outer": [
+     598,
+     633,
+     929
+    ],
+    "eligible": [
+     598,
+     633
+    ]
+   }
+  }
+ },
+ "maintenance_control": {
+  "sequence": 958,
+  "cues": 6,
+  "recovered": true,
+  "same_conversation": false
+ }
+}

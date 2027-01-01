@@ -1,0 +1,628 @@
+{
+ "counts": {
+  "reused": 392,
+  "same_label": 351
+ },
+ "cases": [
+  {
+   "turn": 14,
+   "role": "assistant",
+   "proposed": "pheromone trail",
+   "stored": "pheromone",
+   "distance": 0.426044225692749,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 17,
+   "role": "user",
+   "proposed": "cove radio",
+   "stored": "cove",
+   "distance": 0.4572954475879669,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 18,
+   "role": "assistant",
+   "proposed": "night three",
+   "stored": "night two",
+   "distance": 0.38142573833465576,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 18,
+   "role": "user",
+   "proposed": "night three",
+   "stored": "night two",
+   "distance": 0.3815508186817169,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 19,
+   "role": "assistant",
+   "proposed": "night three",
+   "stored": "night two",
+   "distance": 0.38142573833465576,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 32,
+   "role": "assistant",
+   "proposed": "bright yellow flag",
+   "stored": "brightly colored flag",
+   "distance": 0.4487270064051714,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 39,
+   "role": "assistant",
+   "proposed": "misunderstanding",
+   "stored": "misinterpretation",
+   "distance": 0.4096764028072357,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 42,
+   "role": "assistant",
+   "proposed": "mathematic",
+   "stored": "mathematician",
+   "distance": 0.42721229791641235,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 43,
+   "role": "assistant",
+   "proposed": "mathematic",
+   "stored": "mathematician",
+   "distance": 0.4273051619529724,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 45,
+   "role": "assistant",
+   "proposed": "practical limitation",
+   "stored": "practical constraint",
+   "distance": 0.4944269359111786,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 45,
+   "role": "assistant",
+   "proposed": "stair",
+   "stored": "odd stair",
+   "distance": 0.4596184492111206,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 45,
+   "role": "user",
+   "proposed": "stair",
+   "stored": "odd stair",
+   "distance": 0.4595234990119934,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 47,
+   "role": "user",
+   "proposed": "rowan",
+   "stored": "rowan notebook",
+   "distance": 0.4261871874332428,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 48,
+   "role": "user",
+   "proposed": "mountain village",
+   "stored": "remote mountain village",
+   "distance": 0.37180304527282715,
+   "label": "alias",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 49,
+   "role": "assistant",
+   "proposed": "current evening",
+   "stored": "previous evening",
+   "distance": 0.42592158913612366,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 49,
+   "role": "assistant",
+   "proposed": "previous night event",
+   "stored": "previous evening",
+   "distance": 0.49119672179222107,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 50,
+   "role": "assistant",
+   "proposed": "night seven",
+   "stored": "night eight",
+   "distance": 0.37444567680358887,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 50,
+   "role": "user",
+   "proposed": "night seven",
+   "stored": "night eight",
+   "distance": 0.3743633939672044,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 54,
+   "role": "assistant",
+   "proposed": "rowan",
+   "stored": "rowan notebook",
+   "distance": 0.4263203740119934,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 54,
+   "role": "user",
+   "proposed": "rowan",
+   "stored": "rowan notebook",
+   "distance": 0.4261871874332428,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 56,
+   "role": "assistant",
+   "proposed": "fish on the brass bell",
+   "stored": "brass bell",
+   "distance": 0.4816863536834717,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 57,
+   "role": "assistant",
+   "proposed": "brass bell from copper cove",
+   "stored": "brass bell",
+   "distance": 0.3654072880744934,
+   "label": "alias",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 61,
+   "role": "user",
+   "proposed": "kit station",
+   "stored": "listening station",
+   "distance": 0.49120306968688965,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 62,
+   "role": "assistant",
+   "proposed": "bell ringing",
+   "stored": "ringing of the bell",
+   "distance": 0.41466209292411804,
+   "label": "alias",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 62,
+   "role": "assistant",
+   "proposed": "gull calls",
+   "stored": "gull call",
+   "distance": 0.10850723832845688,
+   "label": "alias",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 62,
+   "role": "user",
+   "proposed": "60 time speed",
+   "stored": "60 time",
+   "distance": 0.35150960087776184,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 63,
+   "role": "user",
+   "proposed": "gull",
+   "stored": "gull call",
+   "distance": 0.432816743850708,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 65,
+   "role": "assistant",
+   "proposed": "mara mother",
+   "stored": "mara",
+   "distance": 0.376215398311615,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 66,
+   "role": "assistant",
+   "proposed": "new boat",
+   "stored": "second boat",
+   "distance": 0.44798314571380615,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 66,
+   "role": "assistant",
+   "proposed": "original boat",
+   "stored": "second boat",
+   "distance": 0.438380628824234,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 69,
+   "role": "assistant",
+   "proposed": "2",
+   "stored": "3",
+   "distance": 0.4066507328637634,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 71,
+   "role": "assistant",
+   "proposed": "2",
+   "stored": "1",
+   "distance": 0.4709883907482997,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 77,
+   "role": "assistant",
+   "proposed": "two boat",
+   "stored": "second boat",
+   "distance": 0.3257010281085968,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 77,
+   "role": "user",
+   "proposed": "two boat",
+   "stored": "second boat",
+   "distance": 0.32565122842788696,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 78,
+   "role": "assistant",
+   "proposed": "3 second",
+   "stored": "2 second",
+   "distance": 0.3473544037359382,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 78,
+   "role": "user",
+   "proposed": "clap",
+   "stored": "applause",
+   "distance": 0.4508035182952881,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 79,
+   "role": "assistant",
+   "proposed": "3 second",
+   "stored": "2 second",
+   "distance": 0.3473723828792572,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "defer"
+   }
+  },
+  {
+   "turn": 79,
+   "role": "assistant",
+   "proposed": "clap",
+   "stored": "applause",
+   "distance": 0.4509885311126709,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 79,
+   "role": "user",
+   "proposed": "clap",
+   "stored": "applause",
+   "distance": 0.4508035182952881,
+   "label": "unrated",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 79,
+   "role": "user",
+   "proposed": "lighthouse",
+   "stored": "lighthouse keeper",
+   "distance": 0.4398004412651062,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  },
+  {
+   "turn": 79,
+   "role": "user",
+   "proposed": "three second",
+   "stored": "2 second",
+   "distance": 0.43929487466812134,
+   "label": "distinct",
+   "decision": {
+    "names": "defer",
+    "collision": "reuse"
+   }
+  }
+ ],
+ "bell": {
+  "source_turn": 19,
+  "proposal_sequence": 194,
+  "proposed": [
+   [
+    8,
+    "night one",
+    "RINGS_AT"
+   ],
+   [
+    9,
+    "night two",
+    "SILENT_AT"
+   ],
+   [
+    10,
+    "night three",
+    "RINGS_AT"
+   ],
+   [
+    11,
+    "night four",
+    "SILENT_AT"
+   ]
+  ],
+  "results": {
+   "recorded": {
+    "by_night": {
+     "night one": [
+      "RINGS_AT"
+     ],
+     "night two": [
+      "RINGS_AT",
+      "SILENT_AT"
+     ],
+     "night four": [
+      "SILENT_AT"
+     ]
+    },
+    "exact": [
+     "night one",
+     "night four"
+    ],
+    "conflicts": [
+     "night two"
+    ],
+    "missing": [
+     "night three"
+    ],
+    "absent_control": true
+   },
+   "names": {
+    "by_night": {
+     "night one": [
+      "RINGS_AT"
+     ],
+     "night two": [
+      "SILENT_AT"
+     ],
+     "night three": [
+      "RINGS_AT"
+     ],
+     "night four": [
+      "SILENT_AT"
+     ]
+    },
+    "exact": [
+     "night one",
+     "night two",
+     "night three",
+     "night four"
+    ],
+    "conflicts": [],
+    "missing": [],
+    "absent_control": true
+   },
+   "collision": {
+    "by_night": {
+     "night one": [
+      "RINGS_AT"
+     ],
+     "night two": [
+      "SILENT_AT"
+     ],
+     "night three": [
+      "RINGS_AT"
+     ],
+     "night four": [
+      "SILENT_AT"
+     ]
+    },
+    "exact": [
+     "night one",
+     "night two",
+     "night three",
+     "night four"
+    ],
+    "conflicts": [],
+    "missing": [],
+    "absent_control": true
+   },
+   "split_only": {
+    "by_night": {
+     "night one": [
+      "RINGS_AT"
+     ],
+     "night two": [
+      "SILENT_AT"
+     ],
+     "night three": [
+      "RINGS_AT"
+     ],
+     "night four": [
+      "SILENT_AT"
+     ]
+    },
+    "exact": [
+     "night one",
+     "night two",
+     "night three",
+     "night four"
+    ],
+    "conflicts": [],
+    "missing": [],
+    "absent_control": true
+   }
+  }
+ }
+}

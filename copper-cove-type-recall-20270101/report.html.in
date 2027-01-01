@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copper Cove · What reached the answer?</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f7f5ef;--ink:#14343b;--teal:#007571;--copper:#ae481d;--rule:#cad3cf}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.48 system-ui,sans-serif}
+main{width:min(92%,940px);margin:36px auto 72px}
+small,.eyebrow{font:600 .78rem/1.4 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding-bottom:12px;border-bottom:2px solid}
+h1,h2{font:normal clamp(2.7rem,6.2vw,4.8rem)/1.03 Georgia,serif;letter-spacing:-.035em;margin:.48em 0 .3em}
+h2{font-size:clamp(1.85rem,4vw,2.5rem);margin-top:0}
+p{max-width:77ch;margin:.7em 0 1.1em}
+.lede{font-size:1.16rem;max-width:67ch}
+section{border-top:1px solid var(--rule);margin-top:30px;padding:26px 0 0}
+input,button,select{font:inherit;accent-color:var(--teal)}
+button,select{border:1px solid var(--teal);background:transparent;border-radius:5px;color:var(--teal);padding:7px 14px;cursor:pointer;max-width:100%}
+button[aria-pressed=true]{background:var(--teal);color:white}
+.controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0 16px}
+#nights{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.card{padding:16px;background:white;border-top:4px solid var(--teal)}
+.card strong{display:block;font:normal 1.42rem Georgia,serif;margin-top:8px}
+.bad{color:var(--copper);border-color:var(--copper)}
+.good{color:var(--teal)}
+.note{font-size:.91rem;color:#41575c}
+svg{display:block;width:100%;background:#fff;border:1px solid var(--rule)}
+input[type=range]{display:block;width:100%;margin:14px auto;cursor:ew-resize}
+#cursor{border-left:3px solid var(--teal);background:#fff;padding:12px 16px;min-height:78px}
+#cursor p{margin:.2em 0}
+table{border-collapse:collapse;width:100%;font-size:.92rem}
+td,th{border-bottom:1px solid var(--rule);padding:8px 4px;text-align:left;vertical-align:top}
+th{font-size:.8rem}
+#scores{margin-top:22px}
+.bar{display:grid;grid-template-columns:minmax(120px,1fr) minmax(100px,2fr) 66px;gap:10px;align-items:center;margin:12px 0;font-size:.9rem}
+.track{height:12px;background:#dde2de}
+.fill{height:100%;background:var(--teal)}
+footer{margin-top:36px;padding:20px 0;border-top:1px solid var(--rule);font-size:.9rem}
+@media(max-width:640px){body{font-size:16px}main{margin-top:18px}#nights{grid-template-columns:1fr 1fr}.card{padding:12px}.card strong{font-size:1.18rem}td,th{overflow-wrap:anywhere}table{table-layout:fixed}.bar{grid-template-columns:118px 1fr 54px}}
+</style>
+<main>
+<header><small>LOGOS / Sophia &nbsp; · &nbsp; Copper Cove</small><small>Research note &nbsp; 01 Jan 2027</small></header>
+<h1>Where the third night went</h1>
+<p class="lede">The reply on turn 19 got the bell right. During graph ingestion, Sophia gave nights two and three the same identity. The ringing and the silence ended up on a single night.</p>
+<div class="controls" aria-label="Graph replay"><button id="stored" aria-pressed="true">Stored graph</button><button id="separate" aria-pressed="false">Separate night three</button></div>
+<div id="nights" aria-live="polite"></div>
+<p id="score" class="note"></p>
+<p>Hermes proposed four distinct outcomes on turn 19. Sophia reused the night-two node because its squared embedding distance from night three was 0.381, below the 0.50 cutoff. Separating that one endpoint tests the cause offline. The original records remain unchanged.</p>
+<section>
+<h2>Which memories were available?</h2>
+<p>Each line shows how many turns behind the current question the memory context was. The median gap across 79 supplied contexts was <b class="good">5 turns for associative memory</b> and <b class="bad">18 for the graph</b>.</p>
+<svg id="lag" viewBox="0 0 800 208" role="img" aria-label="Lag in turns for graph and associative memory across the dialogue"></svg>
+<label for="turn" class="eyebrow">Inspect a conversation turn</label>
+<input type="range" id="turn" min="1" max="80" value="58">
+<div id="cursor" aria-live="polite"></div>
+<p class="note">The full conversation history was separate. Turn 58 contained the correct observation in that history, yet the reply reversed the forecast and outcome. Turn 59 quoted the note again in the current question and the reply got it right.</p>
+</section>
+<section>
+<h2>When did the types help?</h2>
+<p>An explicit graph lookup classified the bell as a signal. Ordinary context retrieval returned identical evidence for all 358 item queries under learned, broad and shuffled memberships.</p>
+<p>In a separate experiment, a reader had one guess to find a different member of a specified set. It saw only the starting item. If a group had no other member, it fell back to the nearest embedding.</p>
+<div id="scores"></div>
+<div class="controls"><label for="case">Inspect an item</label><select id="case"></select></div>
+<div id="detail"></div>
+<p class="note">A miss means the returned name fell outside the preselected set. Other associations may still be reasonable. The sets were chosen after inspecting this conversation.</p>
+</section>
+<footer>One 80-turn dialogue · 906 original events · 156 maintenance events · No new model replies or changes to the recovered graph. The <a href="README.md">research note</a> describes the methods, controls and limitations.</footer>
+</main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+function nights(split){
+ const r=data.nights[split?'split_only':'recorded'];
+ el('stored').setAttribute('aria-pressed',String(!split));
+ el('separate').setAttribute('aria-pressed',String(split));
+ el('nights').innerHTML=['one','two','three','four'].map(n=>{
+   const items=r.by_night['night '+n]||[];
+   const text=items.length===0?'No record':items.length===2?'Ring + silence':items[0]==='RINGS_AT'?'Ring':'Silence';
+   return '<div class="card '+(items.length===1?'':'bad')+'"><small>Night '+n+'</small><strong>'+text+'</strong></div>'
+ }).join('');
+ el('score').textContent=r.exact.length+' of 4 outcomes match the original notes. '+(split?'Only the identifier for night three changed.':'Night two has two incompatible records, both at 0.9 confidence.');
+}
+el('stored').onclick=()=>nights(false);el('separate').onclick=()=>nights(true);nights(false);
+const x=t=>48+9.2*(t-1),y=v=>180-v*4;
+const grid=[0,10,20,30,40].map(v=>'<path d="M48 '+y(v)+'H778" stroke="#dce2de"/><text x="11" y="'+(y(v)+5)+'">'+v+'</text>').join('');
+const lines=['graph','am'].map((key,i)=>'<polyline fill="none" stroke="'+(i?'#007571':'#ae481d')+'" stroke-width="3" points="'+data.turns.slice(1).map(r=>x(r.turn)+','+y(r.turn-r[key])).join(' ')+'"/>').join('');
+function show(){
+ const t=Number(el('turn').value),r=data.turns[t-1];
+ el('lag').innerHTML=grid+lines+'<line x1="'+x(t)+'" x2="'+x(t)+'" y1="10" y2="183" stroke="#14343b" stroke-dasharray="4 3"/><text x="48" y="201">Turn 1</text><text x="716" y="201">Turn 80</text>';
+ el('cursor').innerHTML='<strong>Turn '+t+'</strong> · '+(t===1?'No prior context':('<span class="good">Memory from turn '+r.am+'</span> · <span class="bad">Graph from turn '+r.graph+'</span>'))+
+ (r.prepared?'<p>Quotes came from turns 5, 9 and 36. Neither conflicting edge appeared in the prepared context.</p>':'');
+}
+el('turn').oninput=show;show();
+const arms={vector:'Embedding',typed_fallback:'Learned types',hint_fallback:'Hermes hints',shuffled_fallback:'Shuffled types'};
+el('scores').innerHTML=Object.entries(arms).map(([k,label])=>{
+ const count=data.peers.filter(r=>r.score[k]==='hit').length;
+ return '<div class="bar"><span>'+label+'</span><div class="track"><div class="fill" style="width:'+count/data.peers.length*100+'%"></div></div><b>'+count+' / '+data.peers.length+'</b></div>';
+}).join('');
+for(const item of data.peers)el('case').add(new Option(item.anchor,item.anchor));
+function detail(){
+ const r=data.peers.find(a=>a.anchor===el('case').value);
+ el('detail').innerHTML='<p>Target set <b>'+esc(r.category)+'</b> · Direct parent <b>'+esc(r.parent)+'</b> · Original hint <b>'+esc(r.hint)+'</b></p>'+
+ '<table><thead><tr><th>Method</th><th>Returned item</th><th>Result</th></tr></thead><tbody>'+
+ Object.entries(arms).map(([k,label])=>'<tr><td>'+label+'</td><td>'+esc(r.choices[k])+'</td><td class="'+(r.score[k]==='hit'?'good':'bad')+'">'+r.score[k]+'</td></tr>').join('')+'</tbody></table>';
+}
+el('case').value='second boat';el('case').onchange=detail;detail();
+</script>
+</html>

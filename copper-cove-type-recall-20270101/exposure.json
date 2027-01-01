@@ -1,0 +1,466 @@
+{
+ "stats": {
+  "am": {
+   "available": 79,
+   "same_turn": 0,
+   "median_lag_turns": 5,
+   "max_lag_turns": 15,
+   "absent": 1
+  },
+  "graph": {
+   "available": 79,
+   "same_turn": 0,
+   "median_lag_turns": 18,
+   "max_lag_turns": 38,
+   "absent": 1
+  }
+ },
+ "turns": [
+  {
+   "turn": 1,
+   "am": null,
+   "graph": null
+  },
+  {
+   "turn": 2,
+   "am": 1,
+   "graph": 1
+  },
+  {
+   "turn": 3,
+   "am": 2,
+   "graph": 2
+  },
+  {
+   "turn": 4,
+   "am": 3,
+   "graph": 3
+  },
+  {
+   "turn": 5,
+   "am": 4,
+   "graph": 3
+  },
+  {
+   "turn": 6,
+   "am": 5,
+   "graph": 3
+  },
+  {
+   "turn": 7,
+   "am": 6,
+   "graph": 4
+  },
+  {
+   "turn": 8,
+   "am": 7,
+   "graph": 4
+  },
+  {
+   "turn": 9,
+   "am": 8,
+   "graph": 5
+  },
+  {
+   "turn": 10,
+   "am": 9,
+   "graph": 7
+  },
+  {
+   "turn": 11,
+   "am": 10,
+   "graph": 8
+  },
+  {
+   "turn": 12,
+   "am": 11,
+   "graph": 9
+  },
+  {
+   "turn": 13,
+   "am": 12,
+   "graph": 10
+  },
+  {
+   "turn": 14,
+   "am": 13,
+   "graph": 10
+  },
+  {
+   "turn": 15,
+   "am": 14,
+   "graph": 11
+  },
+  {
+   "turn": 16,
+   "am": 15,
+   "graph": 12
+  },
+  {
+   "turn": 17,
+   "am": 16,
+   "graph": 12
+  },
+  {
+   "turn": 18,
+   "am": 17,
+   "graph": 12
+  },
+  {
+   "turn": 19,
+   "am": 18,
+   "graph": 13
+  },
+  {
+   "turn": 20,
+   "am": 19,
+   "graph": 13
+  },
+  {
+   "turn": 21,
+   "am": 20,
+   "graph": 14
+  },
+  {
+   "turn": 22,
+   "am": 20,
+   "graph": 15
+  },
+  {
+   "turn": 23,
+   "am": 21,
+   "graph": 15
+  },
+  {
+   "turn": 24,
+   "am": 22,
+   "graph": 15
+  },
+  {
+   "turn": 25,
+   "am": 23,
+   "graph": 15
+  },
+  {
+   "turn": 26,
+   "am": 24,
+   "graph": 15
+  },
+  {
+   "turn": 27,
+   "am": 25,
+   "graph": 16
+  },
+  {
+   "turn": 28,
+   "am": 26,
+   "graph": 17
+  },
+  {
+   "turn": 29,
+   "am": 27,
+   "graph": 17
+  },
+  {
+   "turn": 30,
+   "am": 28,
+   "graph": 17
+  },
+  {
+   "turn": 31,
+   "am": 30,
+   "graph": 19
+  },
+  {
+   "turn": 32,
+   "am": 31,
+   "graph": 20
+  },
+  {
+   "turn": 33,
+   "am": 32,
+   "graph": 20
+  },
+  {
+   "turn": 34,
+   "am": 32,
+   "graph": 21
+  },
+  {
+   "turn": 35,
+   "am": 33,
+   "graph": 21
+  },
+  {
+   "turn": 36,
+   "am": 34,
+   "graph": 21
+  },
+  {
+   "turn": 37,
+   "am": 34,
+   "graph": 22
+  },
+  {
+   "turn": 38,
+   "am": 35,
+   "graph": 22
+  },
+  {
+   "turn": 39,
+   "am": 35,
+   "graph": 22
+  },
+  {
+   "turn": 40,
+   "am": 35,
+   "graph": 22
+  },
+  {
+   "turn": 41,
+   "am": 36,
+   "graph": 23
+  },
+  {
+   "turn": 42,
+   "am": 36,
+   "graph": 23
+  },
+  {
+   "turn": 43,
+   "am": 37,
+   "graph": 23
+  },
+  {
+   "turn": 44,
+   "am": 37,
+   "graph": 24
+  },
+  {
+   "turn": 45,
+   "am": 38,
+   "graph": 24
+  },
+  {
+   "turn": 46,
+   "am": 38,
+   "graph": 24
+  },
+  {
+   "turn": 47,
+   "am": 39,
+   "graph": 24
+  },
+  {
+   "turn": 48,
+   "am": 39,
+   "graph": 25
+  },
+  {
+   "turn": 49,
+   "am": 40,
+   "graph": 25
+  },
+  {
+   "turn": 50,
+   "am": 40,
+   "graph": 26
+  },
+  {
+   "turn": 51,
+   "am": 41,
+   "graph": 26
+  },
+  {
+   "turn": 52,
+   "am": 41,
+   "graph": 26
+  },
+  {
+   "turn": 53,
+   "am": 42,
+   "graph": 26
+  },
+  {
+   "turn": 54,
+   "am": 42,
+   "graph": 26
+  },
+  {
+   "turn": 55,
+   "am": 42,
+   "graph": 27
+  },
+  {
+   "turn": 56,
+   "am": 43,
+   "graph": 27
+  },
+  {
+   "turn": 57,
+   "am": 44,
+   "graph": 28
+  },
+  {
+   "turn": 58,
+   "am": 46,
+   "graph": 28,
+   "prepared": {
+    "historical_note": true,
+    "current_note": false,
+    "context_contains_night_two": false,
+    "context_contains_outcome_edges": false,
+    "recollections": [
+     [
+      "assistant",
+      5
+     ],
+     [
+      "user",
+      9
+     ],
+     [
+      "user",
+      36
+     ]
+    ],
+    "language_decision": "disabled",
+    "messages": 117,
+    "model": "gpt-4o-mini"
+   }
+  },
+  {
+   "turn": 59,
+   "am": 46,
+   "graph": 29,
+   "prepared": {
+    "historical_note": true,
+    "current_note": true,
+    "context_contains_night_two": false,
+    "context_contains_outcome_edges": false,
+    "recollections": [
+     [
+      "assistant",
+      5
+     ],
+     [
+      "user",
+      9
+     ],
+     [
+      "user",
+      36
+     ]
+    ],
+    "language_decision": "disabled",
+    "messages": 119,
+    "model": "gpt-4o-mini"
+   }
+  },
+  {
+   "turn": 60,
+   "am": 48,
+   "graph": 30
+  },
+  {
+   "turn": 61,
+   "am": 49,
+   "graph": 31
+  },
+  {
+   "turn": 62,
+   "am": 49,
+   "graph": 31
+  },
+  {
+   "turn": 63,
+   "am": 50,
+   "graph": 33
+  },
+  {
+   "turn": 64,
+   "am": 51,
+   "graph": 33
+  },
+  {
+   "turn": 65,
+   "am": 52,
+   "graph": 33
+  },
+  {
+   "turn": 66,
+   "am": 54,
+   "graph": 34
+  },
+  {
+   "turn": 67,
+   "am": 55,
+   "graph": 35
+  },
+  {
+   "turn": 68,
+   "am": 56,
+   "graph": 35
+  },
+  {
+   "turn": 69,
+   "am": 56,
+   "graph": 36
+  },
+  {
+   "turn": 70,
+   "am": 56,
+   "graph": 36
+  },
+  {
+   "turn": 71,
+   "am": 57,
+   "graph": 37
+  },
+  {
+   "turn": 72,
+   "am": 58,
+   "graph": 38
+  },
+  {
+   "turn": 73,
+   "am": 59,
+   "graph": 38
+  },
+  {
+   "turn": 74,
+   "am": 60,
+   "graph": 40
+  },
+  {
+   "turn": 75,
+   "am": 61,
+   "graph": 40
+  },
+  {
+   "turn": 76,
+   "am": 62,
+   "graph": 40
+  },
+  {
+   "turn": 77,
+   "am": 63,
+   "graph": 41
+  },
+  {
+   "turn": 78,
+   "am": 63,
+   "graph": 41
+  },
+  {
+   "turn": 79,
+   "am": 65,
+   "graph": 42
+  },
+  {
+   "turn": 80,
+   "am": 66,
+   "graph": 42
+  }
+ ]
+}

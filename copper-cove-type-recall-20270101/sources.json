@@ -1,0 +1,1289 @@
+{
+ "main": {
+  "night2": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      20
+     ]
+    ],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": false
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": false
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "second": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      49
+     ],
+     [
+      "user",
+      51
+     ]
+    ],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      58
+     ],
+     [
+      "assistant",
+      54
+     ],
+     [
+      "user",
+      58
+     ]
+    ],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      58
+     ],
+     [
+      "assistant",
+      54
+     ],
+     [
+      "user",
+      58
+     ]
+    ],
+    "direct": false
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      58
+     ],
+     [
+      "assistant",
+      54
+     ],
+     [
+      "user",
+      58
+     ]
+    ],
+    "direct": false
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      58
+     ],
+     [
+      "assistant",
+      54
+     ],
+     [
+      "user",
+      58
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "broadcast": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      21
+     ]
+    ],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      58
+     ]
+    ],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      58
+     ]
+    ],
+    "direct": false
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      58
+     ]
+    ],
+    "direct": false
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      58
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "night1": {
+   "words": {
+    "quotes": [
+     [
+      "user",
+      17
+     ],
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      19
+     ]
+    ],
+    "direct": true
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "user",
+      17
+     ],
+     [
+      "assistant",
+      17
+     ]
+    ],
+    "direct": true
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "user",
+      17
+     ],
+     [
+      "assistant",
+      17
+     ]
+    ],
+    "direct": true
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "user",
+      17
+     ],
+     [
+      "assistant",
+      17
+     ]
+    ],
+    "direct": true
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "user",
+      17
+     ],
+     [
+      "assistant",
+      17
+     ]
+    ],
+    "direct": true
+   }
+  },
+  "night3": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      21
+     ]
+    ],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      19
+     ]
+    ],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      19
+     ]
+    ],
+    "direct": false
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      19
+     ]
+    ],
+    "direct": false
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ],
+     [
+      "assistant",
+      19
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "night4": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      21
+     ]
+    ],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": false
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": false
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "night8": {
+   "words": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "user",
+      48
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": true
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      51
+     ]
+    ],
+    "direct": true
+   },
+   "hint": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      51
+     ]
+    ],
+    "direct": true
+   },
+   "typed": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      51
+     ]
+    ],
+    "direct": true
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      51
+     ]
+    ],
+    "direct": true
+   }
+  },
+  "clock": {
+   "words": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      51
+     ],
+     [
+      "user",
+      53
+     ]
+    ],
+    "direct": true
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      51
+     ],
+     [
+      "user",
+      53
+     ]
+    ],
+    "direct": true
+   },
+   "hint": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      51
+     ],
+     [
+      "user",
+      53
+     ]
+    ],
+    "direct": true
+   },
+   "typed": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      51
+     ],
+     [
+      "user",
+      53
+     ]
+    ],
+    "direct": true
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      51
+     ],
+     [
+      "user",
+      53
+     ]
+    ],
+    "direct": true
+   }
+  },
+  "unknown": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      21
+     ],
+     [
+      "assistant",
+      50
+     ]
+    ],
+    "direct": null
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ]
+    ],
+    "direct": null
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ]
+    ],
+    "direct": null
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ]
+    ],
+    "direct": null
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      17
+     ],
+     [
+      "assistant",
+      50
+     ],
+     [
+      "assistant",
+      18
+     ]
+    ],
+    "direct": null
+   }
+  },
+  "unseen": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      3
+     ],
+     [
+      "assistant",
+      5
+     ]
+    ],
+    "direct": null
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      3
+     ],
+     [
+      "assistant",
+      5
+     ]
+    ],
+    "direct": null
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      3
+     ],
+     [
+      "assistant",
+      5
+     ]
+    ],
+    "direct": null
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      3
+     ],
+     [
+      "assistant",
+      5
+     ]
+    ],
+    "direct": null
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      19
+     ],
+     [
+      "assistant",
+      3
+     ],
+     [
+      "assistant",
+      5
+     ]
+    ],
+    "direct": null
+   }
+  }
+ },
+ "category": {
+  "beverage": {
+   "words": {
+    "quotes": [],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "user",
+      75
+     ],
+     [
+      "assistant",
+      75
+     ],
+     [
+      "assistant",
+      76
+     ]
+    ],
+    "direct": true
+   },
+   "typed": {
+    "quotes": [
+     [
+      "user",
+      75
+     ],
+     [
+      "assistant",
+      75
+     ],
+     [
+      "assistant",
+      76
+     ]
+    ],
+    "direct": true
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "user",
+      3
+     ],
+     [
+      "assistant",
+      28
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "pathway": {
+   "words": {
+    "quotes": [],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      14
+     ]
+    ],
+    "direct": false
+   },
+   "typed": {
+    "quotes": [
+     [
+      "user",
+      11
+     ],
+     [
+      "assistant",
+      14
+     ]
+    ],
+    "direct": true
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "assistant",
+      14
+     ],
+     [
+      "assistant",
+      77
+     ],
+     [
+      "user",
+      79
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "color": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      32
+     ],
+     [
+      "assistant",
+      33
+     ],
+     [
+      "user",
+      34
+     ]
+    ],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      32
+     ],
+     [
+      "assistant",
+      33
+     ],
+     [
+      "user",
+      34
+     ]
+    ],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      32
+     ],
+     [
+      "user",
+      33
+     ],
+     [
+      "assistant",
+      33
+     ]
+    ],
+    "direct": true
+   },
+   "typed": {
+    "quotes": [
+     [
+      "assistant",
+      32
+     ],
+     [
+      "user",
+      33
+     ],
+     [
+      "assistant",
+      33
+     ]
+    ],
+    "direct": true
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "user",
+      17
+     ],
+     [
+      "assistant",
+      32
+     ],
+     [
+      "user",
+      33
+     ]
+    ],
+    "direct": true
+   }
+  },
+  "quantity": {
+   "words": {
+    "quotes": [],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "user",
+      22
+     ],
+     [
+      "user",
+      34
+     ],
+     [
+      "user",
+      35
+     ]
+    ],
+    "direct": false
+   },
+   "typed": {
+    "quotes": [
+     [
+      "user",
+      51
+     ],
+     [
+      "assistant",
+      51
+     ],
+     [
+      "user",
+      62
+     ]
+    ],
+    "direct": true
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "user",
+      20
+     ],
+     [
+      "user",
+      23
+     ],
+     [
+      "assistant",
+      23
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "signal": {
+   "words": {
+    "quotes": [
+     [
+      "assistant",
+      16
+     ],
+     [
+      "assistant",
+      40
+     ]
+    ],
+    "direct": false
+   },
+   "pairs": {
+    "quotes": [
+     [
+      "assistant",
+      16
+     ],
+     [
+      "assistant",
+      40
+     ]
+    ],
+    "direct": false
+   },
+   "hint": {
+    "quotes": [
+     [
+      "assistant",
+      13
+     ],
+     [
+      "user",
+      14
+     ],
+     [
+      "assistant",
+      14
+     ]
+    ],
+    "direct": false
+   },
+   "typed": {
+    "quotes": [
+     [
+      "user",
+      4
+     ],
+     [
+      "assistant",
+      4
+     ],
+     [
+      "assistant",
+      5
+     ]
+    ],
+    "direct": false
+   },
+   "shuffled": {
+    "quotes": [
+     [
+      "user",
+      11
+     ],
+     [
+      "assistant",
+      11
+     ],
+     [
+      "assistant",
+      12
+     ]
+    ],
+    "direct": false
+   }
+  },
+  "basalt": {
+   "words": {
+    "quotes": [],
+    "direct": null
+   },
+   "pairs": {
+    "quotes": [],
+    "direct": null
+   },
+   "hint": {
+    "quotes": [],
+    "direct": null
+   },
+   "typed": {
+    "quotes": [],
+    "direct": null
+   },
+   "shuffled": {
+    "quotes": [],
+    "direct": null
+   }
+  },
+  "saxophone": {
+   "words": {
+    "quotes": [],
+    "direct": null
+   },
+   "pairs": {
+    "quotes": [],
+    "direct": null
+   },
+   "hint": {
+    "quotes": [],
+    "direct": null
+   },
+   "typed": {
+    "quotes": [],
+    "direct": null
+   },
+   "shuffled": {
+    "quotes": [],
+    "direct": null
+   }
+  }
+ },
+ "original58": {
+  "words": {
+   "quotes": [
+    [
+     "assistant",
+     20
+    ],
+    [
+     "assistant",
+     17
+    ],
+    [
+     "assistant",
+     6
+    ]
+   ],
+   "direct": false
+  },
+  "pairs": {
+   "quotes": [
+    [
+     "assistant",
+     17
+    ],
+    [
+     "assistant",
+     29
+    ],
+    [
+     "assistant",
+     16
+    ]
+   ],
+   "direct": false
+  }
+ }
+}
